@@ -1,0 +1,48 @@
+COUVERTURE APRES P2b v1 — apertium-kab
+======================================
+couverture P0 (§8) : 25.02% (241790/966269 tokens)
+couverture P0+P2b v1 (§9e) : 28.69% (277242/966269 tokens)
+gain mesuré P2b v1 : +35452 tokens
+gain estimé §9c : +34081 tokens (3.53%)
+
+Top unknown après P2b v1 :
+  i	26791
+  s	13596
+  ay	11677
+  a	11513
+  yuba	8487
+  t	7515
+  ɣer	6831
+  as	6765
+  id	5632
+  is	5192
+  k	5112
+  tt	4626
+  la	4116
+  kan	3777
+  fell	3219
+  ten	3171
+  aya	3137
+  iw	3078
+  ass	2920
+  yid	2837
+  di	2788
+  ik	2786
+  tent	2753
+  maɣef	2701
+  ayen	2452
+  inu	2431
+  nnes	2328
+  win	2240
+  aɣ	2139
+  ak	2133
+  asen	2101
+  neɣ	2094
+  amek	1969
+  nekk	1963
+  mi	1881
+  nnek	1815
+  u	1799
+  nwen	1785
+  nsen	1711
+  da	1703

@@ -1,0 +1,14 @@
+RAPPORT VERBES v2 — apertium-kab (publiable)
+=============================================
+tokens corpus : 966269
+gain net toutes formes verbales (9b) : 216728 (22.43%)
+gain P2b v1 CORRIGÉ (ili + bɣu + ini, ni->ini, formes uniques) : 34081 (3.53%)
+  ili=16140, bɣu=5545, ini_corrigé=12396 (dont nni=7664)
+
+Corrections v2 vs v1 :
+  ɣer : 8204 -> 1373 (préposition exclue)
+  ekk : 2533 -> 570 (nekk exclu)
+  aru : 2197 -> 942 (tura exclu)
+  pattern_id : décodage base64 avec padding + double-décodage
+
+Fichier à publier : dev/verbs_clean_v2.tsv

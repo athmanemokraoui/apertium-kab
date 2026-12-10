@@ -1,0 +1,189 @@
+free	lemma	gender	number	proposed	status	note	review	verdict	corpus_form	evidence	example
+tafukt	tafukt	f	sg	tfukt	rule	single consonant: t-		conflict	tafukt	tafukt=31	Akal d yiwen seg yimtiwgen n Tafukt.
+aklan	akli	m	pl	uklan	rule	a + cluster: u-		conflict	waklan	waklan=3	Netta d mass n waklan akk.
+akud	akud	m	sg	ukud	check	u- or wa- is lexical		conflict	wakud	akud=1, ukud=1, wakud=199	Acku, ama d inehharen, ama d wid itteddun yid-sen, sɛeddayen azal n ɛecrin armi d asrag n wakud.
+asif	asif	m	sg	usif	check	u- or wa- is lexical		conflict	wasif	asif=6, wasif=86	A tiberrint n wasif, imawlan-im d at nnif.
+awalen	awal	m	pl	uwalen	check	u- or wa- is lexical		conflict	wawalen	awalen=1, wawalen=37	Llan aṭas n wawalen ur fhimeɣ ara.
+ayyur	ayyur	m	sg	uyyur	rule	a + cluster: u-		conflict	wayyur	ayyur=3, wayyur=63	A ṣṣifa n wayyur, mi zzin yetran.
+ayyuren	ayyur	m	pl	uyyuren	rule	a + cluster: u-		conflict	wayyuren	wayyuren=39	Ad neqqim din tlata n wayyuren.
+ccetwa	ccetwa	f	sg		manual	no rule for this shape		conflict	ccetwa	ccetwa=4	Deg ccetwa, ay ttbeccicen medden aṭas
+akraren	ikerri	m	pl	ukraren	rule	a + cluster: u-		conflict	wakraren	wakraren=8	Akked tassemt n wakraren.
+tamart	tamart	f	sg	tmart	rule	single consonant: t-		conflict	tamart	tamart=5	Kemm issuk-am-tt ɣef tamart, tajennit ad kem-tawi.
+tarda	tarda	f	sg	terda	rule	cluster: te-		conflict	tarda	tarda=24	Acḥal i d-tuɣeḍ tamacint-a n tarda?
+tizi	tizi	f	sg	tzi	check	single consonant: t-		conflict	tizi	tizi=125	"""Uffir""d tasfift tis ḥdac n ucennay Karim Xelfawi, ɣer tezrigin “El Vaz” n Tizi Uzzu."
+tiṭ	tiṭ	f	sg	tṭ	check	single consonant: t-		conflict	tiṭ	tiṭ=36	Kem d mummu n tiṭ-iw.
+allen	tiṭ	f	pl		manual	no rule for this shape		conflict	wallen	allen=8, wallen=59	Yessen ad yurar tiqemca n wallen
+abbu	abbu	m	sg	ubbu	rule	a + cluster: u-		conflict	wabbu	wabbu=3	Ad walin d acu d ssebba n wabbu-a i yeqqimen ugar n kraḍ n tsaɛtin yettali deg yigenni.
+aberkan	aberkan	m	sg	uberkan	check	u- or wa- is lexical		weak	uberkan	uberkan=1	Tesɛid akerbas-a deg uberkan?
+idurra	adar	m	pl	yidurra	rule	i- becomes yi-		weak	yidurra	yidurra=1	Ad d-rnuɣ sin n yidurra, berka-yi.
+afniq	afniq	m	sg	ufniq	rule	a + cluster: u-		weak	ufniq	ufniq=1, wefniq=1	I d-nejbed seg ufniq aspenyuli n Simancas.
+afrux	afrux	m	sg	ufrux	rule	a + cluster: u-		weak	ufrux	ufrux=1	Timura n ddunit akk n ufrux.
+ikabaren	akabar	m	pl	yikabaren	rule	i- becomes yi-		weak	yikabaren	yikabaren=1	D ayen yerzan isertayen n yikabaren, isegbaren inmettiyen, ineɣmasen, imsaɣen, wid yesfayaden neɣ iseqdacen.
+akli	akli	m	sg	ukli	rule	a + cluster: u-		weak	wakli	wakli=2	D kra n wakli kan ara d-yinin akken.
+ileɣman	alɣem	m	pl	yileɣman	rule	i- becomes yi-		weak	ileɣman	ileɣman=2	Negzet ɣef ileɣman-nwen.
+amdakkel	amdakkel	m	sg	umdakkel	rule	a + cluster: u-		weak	umdakkel	umdakkel=2	Swiɣ ayefki s cikula deg uxxam n umdakkel-iw.
+imdukkal	amdakkel	m	pl	yimdukkal	rule	i- becomes yi-		weak	yimdukkal	yimdukkal=1	ad tettunefk daɣen tegnit n tnagiyin d waktayen n yimdukkal-is d twcult-is.
+amnay	amnay	m	sg	umnay	rule	a + cluster: u-		weak	amnay	amnay=2, umnay=1, wemnay=1	Asaru n Amnay Aberkan mechuṛ aṭas.
+imnayen	amnay	m	pl	yimnayen	rule	i- becomes yi-		weak	yimnayen	yimnayen=1	Tfuk tallit n yimnayen.
+aneggaru	aneggaru	m	sg	uneggaru	check	u- or wa- is lexical		weak	uneggaru	uneggaru=1	Win izegren asif, ur d-iɛan deg uneggaru.
+aneɣmas	aneɣmas	m	sg	uneɣmas	check	u- or wa- is lexical		weak	uneɣmas	uneɣmas=1	Meɛtub d yiwen n uneɣmas, d yiwen n umeɣras daɣen.
+ineɣmasen	aneɣmas	m	pl	yineɣmasen	rule	i- becomes yi-		weak	yineɣmasen	yineɣmasen=1	Meɛna mazal yettili-d lḥers ɣef yineɣmasen.
+imɣan	imɣi	m	pl	yimɣan	rule	i- becomes yi-		weak	yimɣan	imɣan=1, yimɣan=2	Rnu i waya, lexsas n yimɣan d ṭṭjur, ladɣa deg temdint.
+izi	izi	m	sg	yizi	rule	i- becomes yi-		weak	yizi	yizi=1	Acu n yizi i tt-yeqqesen?
+tiktabin	taktabt	f	pl	tektabin	rule	cluster: te-		weak	tektabin	tektabin=2	Yeɣṛa aṭas n tektabin ɣef tseddast
+timizar	tamazirt	f	pl	tmizar	check	single consonant: t-		weak	tmizar	tmizar=1	Ṛbiɛ n tmizar weṛṛaɣ.
+tamcict	tamcict	f	sg	temcict	rule	cluster: te-		weak	temcict	temcict=1	Allen n temcict n Yuba d tiwraɣin.
+timcac	tamcict	f	pl	temcac	rule	cluster: te-		weak	temcac	temcac=1	Tiziri tesɛa snat n temcac.
+tiqbayliyin	taqbaylit	f	pl	teqbayliyin	rule	cluster: te-		weak	teqbayliyin	teqbayliyin=1	Anda ma tedda tettban si lebɛid s teksiwt-nni n teqbayliyin i as-yernan di thuski i tekseb.
+taseftit	taseftit	f	sg	tseftit	rule	single consonant: t-		weak	tseftit	tseftit=1	Tifelwiyin n tseftit di amyag.com
+uday	uday	m	sg	wuday	rule	u- becomes wu-		weak	wuday	wuday=1	Nemzazzal, iǧǧa-yi mmi-s n wuday.
+tiyemmatin	yemma	f	pl	tyemmatin	check	single consonant: t-		weak	tyemmatin	tyemmatin=2	Tura tirza akk d trezzaf d leḥram ɣef tyemmatin.
+acengu	acengu	m	sg	ucengu	check	u- or wa- is lexical		weak	ucengu	ucengu=2	Acengu n ucengu-inu d ameddakel-inu.
+timeṭṭutan	tameṭṭut	f	pl	tmeṭṭutan	check	single consonant: t-		no_data			
+abagus	abagus	m	sg	ubagus	check	u- or wa- is lexical		no_data			
+ibugas	abagus	m	pl	yibugas	rule	i- becomes yi-		no_data			
+adar	adar	m	sg	udar	check	u- or wa- is lexical		no_data			
+ifuyla	afaylu	m	pl	yifuyla	rule	i- becomes yi-		no_data			
+ifniqen	afniq	m	pl	yifniqen	rule	i- becomes yi-		no_data			
+afransis	afransis	m	sg	ufransis	rule	a + cluster: u-		no_data			
+ifransisen	afransis	m	pl	yifransisen	rule	i- becomes yi-		no_data			
+ikesman	aksum	m	pl	yikesman	rule	i- becomes yi-		no_data			
+akuden	akud	m	pl	ukuden	check	u- or wa- is lexical		no_data			
+amger	amger	m	sg	umger	rule	a + cluster: u-		no_data			
+imegran	amger	m	pl	yimegran	rule	i- becomes yi-		no_data			
+atmun	atmun	m	sg	utmun	rule	a + cluster: u-		no_data			
+itmunen	atmun	m	pl	yitmunen	rule	i- becomes yi-		no_data			
+iyuzaḍ	ayaziḍ	m	pl	yiyuzaḍ	rule	i- becomes yi-		no_data			
+ibabaten	baba	m	pl	yibabaten	rule	i- becomes yi-		no_data			
+cctawi	ccetwa	f	pl		manual	no rule for this shape		no_data			
+ibiw	ibiw	m	sg	yibiw	rule	i- becomes yi-		no_data			
+iṭijen	iṭij	m	pl	yiṭijen	rule	i- becomes yi-		no_data			
+lexlawi	lexla	m	pl	lexlawi	check	consonant-initial: assumed invariant		no_data			
+irebbiten	rebbi	m	pl	yirebbiten	rule	i- becomes yi-		no_data			
+tigersa	tagrest	f	pl	tgersa	check	single consonant: t-		no_data			
+taktabt	taktabt	f	sg	tektabt	rule	cluster: te-		no_data			
+tilila	talalit	f	pl	tlila	check	single consonant: t-		no_data			
+timira	tamart	f	pl	tmira	check	single consonant: t-		no_data			
+tardiwin	tarda	f	pl	terdiwin	rule	cluster: te-		no_data			
+taruka	taruka	f	sg	truka	rule	single consonant: t-		no_data			
+tirukwin	taruka	f	pl	trukwin	check	single consonant: t-		no_data			
+tiseftiyin	taseftit	f	pl	tseftiyin	check	single consonant: t-		no_data			
+taɣenjawt	taɣenjawt	f	sg	tɣenjawt	rule	single consonant: t-		no_data			
+tiɣenjawin	taɣenjawt	f	pl	tɣenjawin	check	single consonant: t-		no_data			
+tigemmiwin	tigemmi	f	pl	tgemmiwin	check	single consonant: t-		no_data			
+timenɣa	timenɣiwt	f	pl	tmenɣa	check	single consonant: t-		no_data			
+tizza	tizi	f	pl	tezza	rule	cluster: te-		no_data			
+tizit	tizit	f	sg	tzit	check	single consonant: t-		no_data			
+tizatin	tizit	f	pl	tzatin	check	single consonant: t-		no_data			
+tizitt	tizitt	f	sg	tzitt	check	single consonant: t-		no_data			
+tizatin	tizitt	f	pl	tzatin	check	single consonant: t-		no_data			
+tudayt	tudayt	f	sg	tudayt	rule	tu- is invariant		no_data			
+tudayin	tudayt	f	pl	tudayin	rule	tu- is invariant		no_data			
+ugel	ugel	m	sg	wugel	rule	u- becomes wu-		no_data			
+argaz	argaz	m	sg	urgaz	spec	form given in the spec		supported	urgaz	urgaz=59, wergaz=22	Acku mmi-s n leḥram-nni n urgaz-iw yettwaṭṭef mi d-tlul kan yelli.
+irgazen	argaz	m	pl	yirgazen	spec	form given in the spec		supported	yirgazen	irgazen=1, yirgazen=23, yergazen=10	Llan ṛebɛa n yirgazen akked tlata n tlawin deg uxxam-nneɣ.
+aqcic	aqcic	m	sg	uqcic	spec	form given in the spec		supported	uqcic	uqcic=20, weqcic=6	Amezgun yettrebbi yesnernay tizemmar n uqcic.
+taqcict	aqcic	f	sg	teqcict	spec	form given in the spec		supported	teqcict	teqcict=50	Layetmas d isem n teqcict.
+axxam	axxam	m	sg	uxxam	spec	form given in the spec		supported	uxxam	axxam=1, uxxam=978, wexxam=276	qqimeɣ deg uxxam
+ixxamen	axxam	m	pl	yixxamen	spec	form given in the spec		supported	yixxamen	yixxamen=20, yexxamen=11	Asmi ur d-leqqḍen ara aṭas n uzemmur, zemrent ad t-zḍent tlawin deg yixxamen-nsent.
+aqjun	aqjun	m	sg	uqjun	rule	a + cluster: u-		supported	uqjun	uqjun=6, weqjun=4	Ad k-wwteɣ tyita n uqjun di ṭṭlam!
+iqjan	aqjun	m	pl	yiqjan	rule	i- becomes yi-		supported	yiqjan	yiqjan=5, yeqjan=2	Sin n yiqjan yeḥqer-iten umcic.
+tamurt	tamurt	f	sg	tmurt	spec	form given in the spec		supported	tmurt	tmurt=487	ad idel wabbu-nsen tibḥrin n tmurt d wayen akk i d asent-id-yezzin
+timura	tamurt	f	pl	tmura	check	single consonant: t-		supported	tmura	tmura=40	Acḥal i nnuda n tmura!
+tameṭṭut	tameṭṭut	f	sg	tmeṭṭut	spec	form given in the spec		supported	tmeṭṭut	tmeṭṭut=90	Abṛaham iqqar ɣef tmeṭṭut-is Ṣara: D weltma.
+abrid	abrid	m	sg	ubrid	rule	a + cluster: u-		supported	ubrid	ubrid=213, webrid=21	Yerwel seg ubrid ar wexxam
+iberdan	abrid	m	pl	yiberdan	rule	i- becomes yi-		supported	yiberdan	iberdan=9, yiberdan=41	Acḥal n yiberdan i tɛeddaḍ s-ya?
+ibriden	abrid	m	pl	yibriden	rule	i- becomes yi-		supported	yibriden	yebriden=4	Aṭas n yebriden ay d-mazal medlen.
+taɣawsa	taɣawsa	f	sg	tɣawsa	rule	single consonant: t-		supported	tɣawsa	taɣawsa=1, tɣawsa=129	Ilaq ad ččeɣ kra n tɣawsa.
+tiɣawsiwin	taɣawsa	f	pl	tɣawsiwin	check	single consonant: t-		supported	tɣawsiwin	tɣawsiwin=40	Am wakken daɣen i d-yella ufraq n ddeqs n tɣawsiwin i yigerdan, leḥlawat, tičupiḍin.
+tafsut	tafsut	f	sg	tefsut	rule	cluster: te-		supported	tefsut	tefsut=59	Yemɣi-d ṛṛbiɛ n tefsut
+itri	itri	m	sg	yitri	rule	i- becomes yi-		supported	yitri	yitri=13, yetri=2	Ameɣras Laymac Aɛmaṛ, yellan deffir n tlalit n Yitri n Tefriqt n Ugafa.
+iberkanen	aberkan	m	pl	yiberkanen	rule	i- becomes yi-		supported	yiberkanen	yiberkanen=3	Asexdem n yiberkanen barra n lqanun d ufares deg-sen.
+adlis	adlis	m	sg	udlis	rule	a + cluster: u-		supported	udlis	adlis=2, udlis=63, wedlis=26	Lliɣ ttkemmileɣ i tɣuri n udlis-nni.
+idlisen	adlis	m	pl	yidlisen	rule	i- becomes yi-		supported	yidlisen	idlisen=5, yidlisen=63, yedlisen=54	Isdawanen d tesdawanin ur qqaren ara aṭas n yidlisen am zik.
+adrar	adrar	m	sg	udrar	spec	form given in the spec		supported	udrar	adrar=1, udrar=78, wedrar=16	Isagg-d seg tecwawt n udrar imlilli.
+idurar	adrar	m	pl	yidurar	rule	i- becomes yi-		supported	yidurar	idurar=14, yidurar=18	A wi yeqqlen d itbir yiwen wass, ad yerzu ɣef yidurar.
+afaylu	afaylu	m	sg	ufaylu	check	u- or wa- is lexical		supported	ufaylu	ufaylu=3	D acu yellan deg ufaylu-nni?
+ifrax	afrux	m	pl	yifrax	rule	i- becomes yi-		supported	yifrax	yifrax=1, yefrax=2	Ccnawi n yefrax, taḍsa n yigerdan, akk d tumert n umeɣbun.
+afus	afus	m	sg	ufus	spec	form given in the spec		supported	ufus	afus=1, ufus=230	Ṭṭfeɣ aɛekkaz deg ufus-iw
+ifassen	afus	m	pl	yifassen	rule	i- becomes yi-		supported	yifassen	ifassen=15, yifassen=42	"""Tullisin-a d-yeɣlin ger yifassen-nwen d inagan ɣef wayen yeḍran d wayen d-iḍerrun"" i d-yura Zimu."
+agrud	agrud	m	sg	ugrud	rule	a + cluster: u-		supported	ugrud	ugrud=4, wegrud=6	Ceyyben-iyi yisuɣan n wegrud-nni.
+igerdan	agrud	m	pl	yigerdan	rule	i- becomes yi-		supported	yigerdan	igerdan=3, yigerdan=40	Acḥal n yigerdan ay tesɛiḍ yagi?
+akabar	akabar	m	sg	ukabar	check	u- or wa- is lexical		supported	ukabar	ukabar=26	D aɛeggal n Ukabar n Uɣref Azzayri.
+aksum	aksum	m	sg	uksum	rule	a + cluster: u-		supported	uksum	aksum=1, uksum=18, weksum=6	A wid i tetten deg uksum-nsen.
+alɣem	alɣem	m	sg	ulɣem	rule	a + cluster: u-		supported	ulɣem	ulɣem=7, welɣem=1	Ad k-isserkeb ɣef ulɣem.
+amawal	amawal	m	sg	umawal	check	u- or wa- is lexical		supported	umawal	umawal=22	Kennu ulac-it deg umawal-nneɣ.
+imawalen	amawal	m	pl	yimawalen	rule	i- becomes yi-		supported	yimawalen	imawalen=1, yimawalen=5	Ila ugar n semmus n yimawalen.
+amcic	amcic	m	sg	umcic	rule	a + cluster: u-		supported	umcic	umcic=10, wemcic=15	D acu-t yini n wemcic-a?
+imcac	amcic	m	pl	yimcac	rule	i- becomes yi-		supported	yimcac	yimcac=7, yemcac=6	Acḥal n yimcac yellan deg uxxam-a?
+amdan	amdan	m	sg	umdan	rule	a + cluster: u-		supported	umdan	umdan=79, wemdan=19	Acampanzi d ibki-nni iqerben maḍi ɣer umdan deg adn-is.
+imdanen	amdan	m	pl	yimdanen	rule	i- becomes yi-		supported	yimdanen	yimdanen=43, yemdanen=28	Kra n yimdanen ittɣad-iten lḥal mi tteqfalen abrid wiyaḍ, dɣa ula d nutni qeflen-t.
+ameddakel	ameddakel	m	sg	umeddakel	check	u- or wa- is lexical		supported	umeddakel	umeddakel=23	Aqlih deg ubrid tedduɣ ɣer yiwen n umeddakel-iw.
+imeddukal	ameddakel	m	pl	yimeddukal	rule	i- becomes yi-		supported	yimeddukal	imeddukal=2, yimeddukal=56	Acḥal n yimeddukal ay tesɛam?
+amedya	amedya	m	sg	umedya	check	u- or wa- is lexical		supported	umedya	umedya=5	Mmuqqel ɣer Langliz, ɣef umedya.
+imedyaten	amedya	m	pl	yimedyaten	rule	i- becomes yi-		supported	yimedyaten	imedyaten=1, yimedyaten=3	Trennu aṭas n yimedyaten.
+amyag	amyag	m	sg	umyag	rule	a + cluster: u-		supported	umyag	amyag=3, umyag=5, wemyag=1	Ass-a neɣra tamsirt n umyag deg uɣerbaz.
+imyagen	amyag	m	pl	yimyagen	rule	i- becomes yi-		supported	yimyagen	yimyagen=3, yemyagen=2	Akken ad tlemmedeḍ tameslayt, ilaq ad tissineḍ taseftit n yimyagen.
+ineggura	aneggaru	m	pl	yineggura	rule	i- becomes yi-		supported	yineggura	yineggura=3	Anda tewweḍ teqbaylit n yimezwura, ad yaweḍ lɛar n yineggura.
+asefru	asefru	m	sg	usefru	check	u- or wa- is lexical		supported	usefru	usefru=43	Ad tt-steqsiḍ ɣef bab n usefru-nni.
+isefra	asefru	m	pl	yisefra	rule	i- becomes yi-		supported	yisefra	isefra=3, yisefra=26	Imi amur wis sin d tasleḍt n yisefra-ines, deg wayen yaɛnan amek yebna talɣa n yisefra-ines.
+aseggas	aseggas	m	sg	useggas	check	u- or wa- is lexical		supported	useggas	useggas=135	Lhan wussan n unebdu n useggas-a.
+iseggasen	aseggas	m	pl	yiseggasen	rule	i- becomes yi-		supported	yiseggasen	iseggasen=41, yiseggasen=185	sebɛa uɛecrin n yiseggasen i tedder
+asekkil	asekkil	m	sg	usekkil	check	u- or wa- is lexical		supported	usekkil	usekkil=5	Leɛyub n usekkil n taɛrabt ggten.
+isekkilen	asekkil	m	pl	yisekkilen	rule	i- becomes yi-		supported	yisekkilen	isekkilen=2, yisekkilen=5	Ilaq ad isɛu wawal uffir nnig n tmanya n yisekkilen.
+aselkim	aselkim	m	sg	uselkim	check	u- or wa- is lexical		supported	uselkim	uselkim=62	Wali lqem n uselkim
+iselkimen	aselkim	m	pl	yiselkimen	rule	i- becomes yi-		supported	yiselkimen	yiselkimen=27	Acḥal n yiselkimen ay d-tennam tlam?
+isaffen	asif	m	pl	yisaffen	rule	i- becomes yi-		supported	yisaffen	isaffen=1, yisaffen=4	Aman n yisaffen luɣen.
+awal	awal	m	sg	wawal	spec	form given in the spec		supported	wawal	awal=13, wawal=185	Ikemmel deg wawal-is: Ay abbuh!
+awanek	awanek	m	sg	uwanek	check	u- or wa- is lexical		supported	uwanek	uwanek=8	Acku asaḍuf neɣ aḍris unṣib n uwanek yuḥwaǧ asrusu-ines s tidet deg unnar.
+iwunak	awanek	m	pl	yiwunak	rule	i- becomes yi-		supported	yiwunak	yiwunak=8	Acḥal n yiwunak ay tesɛa Lhend?
+ayaziḍ	ayaziḍ	m	sg	uyaziḍ	check	u- or wa- is lexical		supported	uyaziḍ	uyaziḍ=7	A bu uqamum n uyaziḍ!
+aydi	aydi	m	sg	uydi	rule	a + cluster: u-		supported	uydi	uydi=44, weydi=4	Ay yejhed usseglef n uydi-a!
+iḍan	aydi	m	pl	yiḍan	rule	i- becomes yi-		supported	yiḍan	yiḍan=22	Aṭas seg yiḍan-nni ay mazal ddren.
+aɣyul	aɣyul	m	sg	uɣyul	rule	a + cluster: u-		supported	uɣyul	uɣyul=15, weɣyul=2	Isurifen n uɣyul almend uẓekkun i s-tefkiḍ.
+iɣyal	aɣyul	m	pl	yiɣyal	rule	i- becomes yi-		supported	yiɣyal	yiɣyal=2, yeɣyal=3	Ɛebban irden-nsen ɣef yeɣyal-nsen, dɣa ṛuḥen syenna.
+baba	baba	m	sg	baba	spec	invariant listed in the spec		supported	baba	baba=190	A wer ḥedṛeɣ i leḥzen ara d-iɣlin ɣef baba!
+ibawen	ibiw	m	pl	yibawen	rule	i- becomes yi-		supported	yibawen	yibawen=8	Aɛdaw n yibawen d buzeggaɣ.
+igenni	igenni	m	sg	yigenni	rule	i- becomes yi-		supported	yigenni	igenni=18, yigenni=66	A Ṛebbi efk-d ameččim, deg yigenni ad yegg iɛlawen.
+igenwan	igenni	m	pl	yigenwan	rule	i- becomes yi-		supported	yigenwan	igenwan=3, yigenwan=34	Ad d-rsent lemluk, yellan deg yigenwan.
+ikerri	ikerri	m	sg	yikerri	rule	i- becomes yi-		supported	yikerri	ikerri=1, yikerri=3	Ameksa yettnadi ɣef yikerri-nni iɛerqen.
+imɣi	imɣi	m	sg	yimɣi	rule	i- becomes yi-		supported	yimɣi	yimɣi=3	Azegḍuf d yiwen n yimɣi iteqsen.
+isem	isem	m	sg	yisem	spec	form given in the spec		supported	yisem	yisem=54	Ad cennuɣ dayem ɣef yisem-ik.
+ismawen	isem	m	pl	yismawen	rule	i- becomes yi-		supported	yismawen	ismawen=1, yismawen=5	Azɣal n wass-nni yettlaɛi-d ɣef yismawen.
+izan	izi	m	pl	yizan	rule	i- becomes yi-		supported	yizan	yizan=4	Acḥal n yizan ay tenɣiḍ?
+iṭij	iṭij	m	sg	yiṭij	rule	i- becomes yi-		supported	yiṭij	yiṭij=26	Agris-nni yefsi deg yiṭij.
+lexla	lexla	m	sg	lexla	check	consonant-initial: assumed invariant		supported	lexla	lexla=47	Ad fnun akken i tfennu ccbaḥa n lexla.
+lweqt	lweqt	m	sg	lweqt	check	consonant-initial: assumed invariant		supported	lweqt	lweqt=79	Cɛel aselkim-inek, trajuḍ kra n lweqt.
+lewqat	lweqt	m	pl	lewqat	check	consonant-initial: assumed invariant		supported	lewqat	lewqat=5	Ad ilint d limaṛat n lewqat, n wussan akked iseggasen.
+lḥebs	lḥebs	m	sg	lḥebs	check	consonant-initial: assumed invariant		supported	lḥebs	lḥebs=51	Acu n lḥebs anida yella?
+leḥbus	lḥebs	m	pl	leḥbus	check	consonant-initial: assumed invariant		supported	leḥbus	leḥbus=7	Isaragen d tejmilin i yuɣalen ladɣa i wid yettwaṭṭfen ɣer leḥbus lawan-nni.
+rebbi	rebbi	m	sg	rebbi	check	consonant-initial: assumed invariant		supported	rebbi	rebbi=40	imerkantiyen ttɛumun di rrbeḥ, ma d iẓawaliyen suturen tin n Rebbi
+tabrat	tabrat	f	sg	tebrat	rule	cluster: te-		supported	tebrat	tabrat=5, tebrat=8	Ad tafeḍ diɣen deg tebrat-a asefru « Ttarguɣ-kem » i uriɣ sendiḍelli kan.
+tibratin	tabrat	f	pl	tebratin	rule	cluster: te-		supported	tebratin	tebratin=3	Ahat yella wacu teẓriḍ ɣef tebratin n wassa.
+tagrest	tagrest	f	sg	tegrest	rule	cluster: te-		supported	tegrest	tegrest=38	Lliɣ ttɣilliɣ d idebbiwen kan i yegganen ɣef teɣzi n tegrest, maca tenna-d tselmat belli ula d ifekran kifkif.
+talalit	talalit	f	sg	tlalit	rule	single consonant: t-		supported	tlalit	tlalit=23	Ad sseddun deg usebter i yiman-is isallen-a: Isem, azemz d wadeg n tlalit, uṭṭun n tilifun.
+tamacint	tamacint	f	sg	tmacint	rule	single consonant: t-		supported	tmacint	tmacint=65	Ad neddut ɣer teɣsert n tmacint.
+timacinin	tamacint	f	pl	tmacinin	check	single consonant: t-		supported	tmacinin	tmacinin=3	Common Voice d asenfar i uselmed n tmacinin akken ad mmeslayent tutlayin n yimdanen.
+tamazirt	tamazirt	f	sg	tmazirt	rule	single consonant: t-		supported	tmazirt	tmazirt=5	Amɣid yettkel ɣef tmazirt-nnes.
+tamdint	tamdint	f	sg	temdint	rule	cluster: te-		supported	temdint	temdint=160	Kkiɣ-d akk tinedlisin n temdint.
+timdinin	tamdint	f	pl	temdinin	rule	cluster: te-		supported	temdinin	temdinin=6	Deg tikli-agi tis ɛecrin, nezmer ad d-nini hubben-d qeccuc meccuc ɣer temdinin n tmurt n Leqbayel.
+tamellalt	tamellalt	f	sg	tmellalt	rule	single consonant: t-		supported	tmellalt	tmellalt=6	Af ufaṛeẓ n tmellalt i ddreɣ.
+timellalin	tamellalt	f	pl	tmellalin	check	single consonant: t-		supported	tmellalin	timellalin=2, tmellalin=24	Acḥal n tmellalin ay neḥwaj?
+tanedlist	tanedlist	f	sg	tnedlist	rule	single consonant: t-		supported	tnedlist	tnedlist=19	Ddan ɣer tnedlist-nni.
+tinedlisin	tanedlist	f	pl	tnedlisin	check	single consonant: t-		supported	tnedlisin	tnedlisin=3	Acḥal n tnedlisin ayɣef terziḍ?
+taqbaylit	taqbaylit	f	sg	teqbaylit	rule	cluster: te-		supported	teqbaylit	taqbaylit=1, teqbaylit=234	qqaren-d dɣa aṭṭan n teqbaylit yebda seg wasmi tesbedd Fṛansa tinariyin tiɛrabin
+tasarut	tasarut	f	sg	tsarut	rule	single consonant: t-		supported	tsarut	tsarut=13	Inuda ɣef tsarut n tewwurt-nni.
+tisura	tasarut	f	pl	tsura	check	single consonant: t-		supported	tsura	tsura=5	Ass-nni, ssuffɣen yimezwura Fṛansa, ass-a, la ttnadin yineggura ɣef tsura n Tegduda.
+tigemmi	tigemmi	f	sg	tgemmi	check	single consonant: t-		supported	tgemmi	tgemmi=9	Asemt-d ɣer tgemmi.
+timenɣiwt	timenɣiwt	f	sg	tmenɣiwt	check	single consonant: t-		supported	tmenɣiwt	tmenɣiwt=26	Am yal aseggas, theyya-d tdukkla tadelsant Amgud tajmilt ilmend n usmekti n tmenɣiwt n Meɛtub Lwennas.
+tutlayt	tutlayt	f	sg	tutlayt	rule	tu- is invariant		supported	tutlayt	tutlayt=102	Acu n tutlayt heddren deg Maṣer?
+tutlayin	tutlayt	f	pl	tutlayin	rule	tu- is invariant		supported	tutlayin	tutlayin=40	Ittmeslay azal n 6 n tutlayin, ma d taqbaylit tezga tezdeɣ-as ul d wallaɣ.
+tuɣmest	tuɣmest	f	sg	tuɣmest	rule	tu- is invariant		supported	tuɣmest	tuɣmest=7	Akka i asen-yerra ddaw n tuɣmest.
+tuɣmas	tuɣmest	f	pl	tuɣmas	rule	tu- is invariant		supported	tuɣmas	tuɣmas=31	Ilaq ad teẓreḍ ṭṭbib n tuɣmas.
+uccen	uccen	m	sg	wuccen	spec	form given in the spec		supported	wuccen	uccen=4, wuccen=17	Amek armi yumen yizimer s tegmat n wuccen?
+uccanen	uccen	m	pl	wuccanen	rule	u- becomes wu-		supported	wuccanen	uccanen=1, wuccanen=6	Abernus ɣef tuyat, deg berra ala abeḥri d uskiɛu n wuccanen.
+udayen	uday	m	pl	wudayen	rule	u- becomes wu-		supported	wudayen	udayen=1, wudayen=6	Deg tallit-nni, imselmen zlan i tmen-mya n Wudayen deg yiwen n yiḍ.
+uglan	ugel	m	pl	wuglan	rule	u- becomes wu-		supported	wuglan	wuglan=5	Ad tebdu taḍsa n wuglan.
+ul	ul	m	sg	wul	spec	form given in the spec		supported	wul	ul=49, wul=187	A mmi a lwens n wul-iw.
+ulawen	ul	m	pl	wulawen	rule	u- becomes wu-		supported	wulawen	ulawen=13, wulawen=30	A yelli asmi tluleḍ, yers lxiq deg wulawen.
+yemma	yemma	f	sg	yemma	spec	invariant listed in the spec		supported	yemma	yemma=114	acu i k-yerran d gma a mmi-s n takna n yemma

@@ -1,0 +1,11 @@
+RAPPORT VERBES CORRIGÉ — apertium-kab P2b (ne pas publier l'ancien 27,15%)
+======================================================================
+verbes : 6198 (6066 lemmes uniques)
+formes attestées : 344745
+tokens corpus : 966269
+gain par FORMES UNIQUES (brut) : 262376 (27.15%)
+gain NET par formes uniques (après exclusion particules/homographes) : 216728 (22.43%) <- CHIFFRE PUBLIABLE
+ancien gain par lemme (borne sup, double-comptage) : 262376 (27.15%) <- NE PAS PUBLIER
+
+P2b v1 (3 verbes validés) : ili, bɣu, ini — étendre seulement après tests verts + relecture native.
+Fichiers : dev/verbs_forms.tsv (formes uniques), dev/verbs_clean.tsv (lemmes nettoyés), dev/verbs_prioritized.tsv (ancien, comparaison).

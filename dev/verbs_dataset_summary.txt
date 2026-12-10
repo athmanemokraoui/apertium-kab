@@ -1,0 +1,45 @@
+RAPPORT VERBES — taqbaylit/kabyle-verbs (CC-BY-4.0)
+===================================================
+verbes : 6198 (6066 lemmes uniques)
+formes attestées (variantes comprises) : 344745
+patterns : 135 purs/impurs → purs ≥95% : ['MTAwMg', 'MTU4NA', 'MTY', 'MjA0MA', 'MjA2Ng', 'NDk1MQ', 'NDkyNw', 'NTE5MQ', 'OTAx', 'OTE0', 'OTI4', 'OTMx', 'OTU3', 'OTUy', 'OTYy']
+verbes sans pattern : 176
+particule directionnelle : 8
+prétérit négatif == prétérit : 5064/6198
+verbes clés : ili→yella OK, bɣu→bɣiɣ OK, ini→yenna OK
+
+CROISEMENT CORPUS (réutilisé)
+tokens corpus : 966269 ; formes verbales dataset : 266568 (27.59%)
+nouveau gain si formes verbales reconnues : 262376 (27.15% de couverture potentielle)
+
+TOP 30 VERBES PAR GAIN CORPUS
+  1. ili             16140 tokens  pattern OTMz (ini) irrégulier : yella(4688), lliɣ(1793), tella(1758), llan(1222), telliḍ(883), yelli(819)
+  2. ay              14219 tokens  pattern Njg (aɣ) irrégulier : ay(11677), ayen(2452), tayeḍ(89), tay(1)
+  3. as              12332 tokens  pattern Nw (af) irrégulier : as(6765), asen(2101), asent(1434), yas(683), yusa(254), yasen(134)
+  4. ni               8211 tokens  pattern Njk2 (fi) : nni(7664), ini(474), inin(59), niɣ(9), ni(4), nin(1)
+  5. ɣer              8204 tokens  pattern MzI1NQ (sew) irrégulier : ɣer(6831), ɣreɣ(193), ɣriɣ(172), yeɣra(145), iɣer(107), teɣriḍ(72)
+  6. bɣu              5545 tokens  pattern MjQ5NQ (ndu) irrégulier : bɣiɣ(1805), yebɣa(1127), tebɣiḍ(651), tebɣa(352), bɣan(308), tebɣam(229)
+  7. ens              5277 tokens  pattern NTY1 (efk) irrégulier : nnes(2328), nsen(1711), nsent(744), ines(308), nseɣ(27), yensa(26)
+  8. ini              4718 tokens  pattern  () irrégulier : yenna(786), nniɣ(534), ini(474), iniɣ(337), tenna(316), nnan(314)
+  9. neɣ              4446 tokens  pattern MzI1NQ (sew) irrégulier : neɣ(2094), nneɣ(1408), yenɣa(200), nɣan(85), tenɣa(76), ineɣ(62)
+ 10. aɣ               4269 tokens  pattern  () irrégulier : aɣ(2139), naɣ(746), yuɣ(319), tuɣ(211), yaɣ(203), yuɣen(179)
+ 11. lli              4160 tokens  pattern NTYxMg (ɣli) : lliɣ(1793), telliḍ(883), yelli(819), telli(190), llin(108), nelli(104)
+ 12. zmer             3671 tokens  pattern MTI0Ng (krez) : zemreɣ(629), yezmer(487), zmireɣ(445), tzemreḍ(385), yezmir(251), nezmer(249)
+ 13. ẓer              3636 tokens  pattern MzI1NQ (sew) irrégulier : ẓriɣ(1142), ẓreɣ(332), yeẓra(267), teẓriḍ(224), iẓer(205), teẓra(132)
+ 14. sɛu              3511 tokens  pattern MjQ5NQ (ndu) irrégulier : sɛiɣ(674), yesɛa(635), tesɛa(360), tesɛiḍ(327), yesɛi(161), tesɛam(160)
+ 15. ḥemmel           3484 tokens  pattern NDk5Ng (welleh) : ḥemmleɣ(945), iḥemmel(742), ḥemmlen(414), tḥemmel(360), tḥemmleḍ(313), tḥemmlem(192)
+ 16. ddu              2999 tokens  pattern MjQ5NQ (ndu) irrégulier : dduɣ(365), yedda(309), yeddu(253), tedda(188), ddiɣ(176), neddu(149)
+ 17. awi              2759 tokens  pattern  () irrégulier : yewwi(379), awi(340), tewwi(207), yewwin(206), yawi(187), awiɣ(176)
+ 18. ak               2683 tokens  pattern Njg (aɣ) irrégulier : ak(2133), akent(330), yak(186), aken(25), tukeḍ(8), takemt(1)
+ 19. ekk              2533 tokens  pattern NTY1 (efk) irrégulier : nekk(1963), yekka(161), tekka(61), kkan(45), nekki(34), kkiɣ(32)
+ 20. err              2514 tokens  pattern NTY1 (efk) irrégulier : yerra(450), terra(277), err(223), rran(200), rriɣ(135), terriḍ(128)
+ 21. efk              2494 tokens  pattern  () irrégulier : yefka(362), efk(288), fkan(171), fkeɣ(165), tefka(158), fkiɣ(157)
+ 22. af               2434 tokens  pattern  () irrégulier : ufiɣ(331), yufa(297), tufiḍ(195), afeɣ(176), yufan(172), tufa(162)
+ 23. eg               2402 tokens  pattern  () irrégulier : iga(238), geɣ(236), yeg(215), gen(209), tga(126), tgeḍ(120)
+ 24. aru              2197 tokens  pattern  () irrégulier : tura(1255), yura(164), aruɣ(112), uriɣ(101), yuran(97), aru(86)
+ 25. ečč              2184 tokens  pattern NTY1 (efk) irrégulier : yečča(300), ččeɣ(207), yečč(205), ččiɣ(148), teččeḍ(145), teččiḍ(107)
+ 26. issin            2126 tokens  pattern  () irrégulier : yessen(315), ssneɣ(218), tessneḍ(198), tessen(148), ssineɣ(141), tessnem(132)
+ 27. xdem             2017 tokens  pattern MTI0Ng (krez) : xedmeɣ(357), yexdem(336), txedmeḍ(295), xedmen(156), ixedmen(124), nexdem(122)
+ 28. idir             1860 tokens  pattern  () irrégulier : yidir(1374), yedder(113), ddreɣ(56), ddren(51), tedder(40), nedder(38)
+ 29. qqim             1812 tokens  pattern  () : yeqqim(426), qqimeɣ(225), teqqim(183), qqim(162), teqqimeḍ(137), qqimen(124)
+ 30. eǧǧ              1791 tokens  pattern NTY1 (efk) irrégulier : yeǧǧa(298), eǧǧ(194), teǧǧa(193), ǧǧan(153), teǧǧiḍ(106), ǧǧiɣ(100)
