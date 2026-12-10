@@ -1,6 +1,6 @@
 forme	freq_corpus	lemmes	exclue_particule_ou_homographe
 ay	11677	ay	true
-nni	7664	ni	false
+nni	7664	ni	true
 ɣer	6831	ɣer	true
 as	6765	as	true
 yella	4688	ili	false
