@@ -142,7 +142,13 @@ EXTRA_DIST= \
 		$(BASENAME).$(LANG1).rlx	\
 		$(BASENAME).post-$(LANG1).dix	\
 		$(LANG1).prob			\
-		modes.xml
+		modes.xml			\
+		tests/run.py			\
+		tests/run_extra.py		\
+		tests/pairs.tsv		\
+		tests/analyze_only.tsv	\
+		tests/gold.tsv		\
+		tests/forbidden.tsv
 
 ###############################################################################
 ## Installation stuff
@@ -187,3 +193,4 @@ clean-local:
 
 test: all
 	python3 tests/run.py
+	python3 tests/run_extra.py
