@@ -1,20 +1,42 @@
-# Firstly, we need to define what tags should be considered sentence delimiters. For this example, only full stop is set as delimiter.
-DELIMITERS = "<.>" ;
+# Constraint Grammar kabyle — apertium-kab.kab.rlx
+# D-02 (partiel) : le gabarit anglais a ete retire.
+# Les deux regles gabarit (n s) / (v) / (cnjcoo) etaient inertes :
+# ces balises n'existent pas dans le .lexd (voir KAB-CG-01).
+#
+# AUCUNE regle de desambiguisation n'est ajoutee ici.
+# Raison (KAB-CG-02 / KAB-CG-03) : les ambiguites mesurees dans
+# tests/pairs.tsv (2047 surfaces ambigues sur 10139) ne sont pas
+# tranchables localement :
+#   - nini : ini<vblex><prs><p1><pl> vs ni<vblex><prs><p1><pl>
+#   - illi : ili<vblex> neg / past / prs <p3><sg><m>
+#   - telli : ili<vblex> impf / neg / past / prs <p3><sg><f>
+#   - baba : baba<n><m><sg> vs baba<n><m><sg><px><p1><sg>
+#   - clitiques : <iobj> vs <obj> (systematique, depend de la valence)
+# Ecrire un REMOVE / SELECT sur ces cas choisirait au hasard.
+# Chaque axe KAB-CG-03 attend un corpus de phrases attestees
+# pour sa regle + ses tests positif et negatif.
+# Ne pas ajouter de regle sans exemple atteste.
 
-# We can define sets for common tag clusters
-LIST Case = (n s) (n p) ; # A set that matches either a Noun Singular or a Noun Plural
+# Delimiteurs reels : le .lexd definit <sent> (9 occurrences).
+DELIMITERS = "<sent>" ;
+
+# Ensembles avec les balises REELLES du .lexd (KAB-CG-01).
+# Ils servent aux futures regles ; ils ne suppriment rien a eux seuls.
+LIST Vblex = (vblex) ;
+LIST Noun = (n) ;
+LIST Sg = (sg) ;
+LIST Pl = (pl) ;
+LIST Masc = (m) ;
+LIST Fem = (f) ;
+LIST Prs = (prs) ;
+LIST Past = (past) ;
+LIST Impf = (impf) ;
+LIST Neg = (neg) ;
+LIST Prn = (prn) ;
 
 SECTION
-# If there is a singular noun to the right, I cannot be a verb or noun.
-REMOVE (n) OR (v) IF (1 (n s)) ;
-
-# If there is a conjunction followed by a certain cohort of the same CASE as me, choose me.
-SELECT $$Case IF (1 (cnjcoo) LINK 1C $$Case) ;
-
-# Resources:
-# http://visl.sdu.dk/cg3.html
-# http://groups.google.com/group/constraint-grammar
-# http://kevindonnelly.org.uk/2010/05/constraint-grammar-tutorial/
-# http://wiki.apertium.org/wiki/Constraint_Grammar
-# http://wiki.apertium.org/wiki/Apertium_and_Constraint_Grammar
-
+# Aucune regle pour l'instant — voir l'en-tete ci-dessus.
+# Ajouter ici uniquement des regles avec :
+#   - ambiguite visee, lectures candidates, contexte de selection,
+#   - exemple kabyle atteste, explication,
+#   - un test positif et un test negatif (KAB-CG-02).
