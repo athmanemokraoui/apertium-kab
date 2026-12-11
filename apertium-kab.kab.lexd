@@ -248,9 +248,9 @@ LEXICON Verbes
 bɣu<vblex><impf>:beqqu
 bɣu<vblex><impf>:beqqumt
 bɣu<vblex><impf>:beqqun
-bɣu<vblex><impf>:beqqunt
+bɣu<vblex><impf><p3><pl><f>:beqqunt
 bɣu<vblex><impf>:beqqut
-bɣu<vblex><impf>:beqquɣ
+bɣu<vblex><impf><p1><sg>:beqquɣ
 bɣu<vblex><past><p3><pl><m>:bɣan
 bɣu<vblex><past><p3><pl><f>:bɣant
 bɣu<vblex><neg><p3><pl><m>:bɣin
@@ -332,9 +332,9 @@ ili<vblex><prs><p1><pl>:nelli
 ini<vblex><past><p1><pl>:nenna
 ini<vblex><neg><p1><pl>:nenni
 ini<vblex><pprs><neg>:nenni
-ini<vblex><impf>:neqqar
-ili<vblex><impf>:nettili
-ini<vblex><impf>:nettini
+ini<vblex><impf><p1><pl>:neqqar
+ili<vblex><impf><p1><pl>:nettili
+ini<vblex><impf><p1><pl>:nettini
 ili<vblex><prs><p1><pl>:nili
 ini<vblex><past><p3><pl><m>:nnan
 ini<vblex><past><p3><pl><f>:nnant
@@ -346,12 +346,12 @@ ili<vblex><impf>:ntelli
 ini<vblex><impf>:qqar
 ini<vblex><impf>:qqaremt
 ini<vblex><impf>:qqaren
-ini<vblex><impf>:qqarent
+ini<vblex><impf><p3><pl><f>:qqarent
 ini<vblex><impf>:qqaret
-ini<vblex><impf>:qqareɣ
+ini<vblex><impf><p1><sg>:qqareɣ
 bɣu<vblex><impf>:tbeqqu
-bɣu<vblex><impf>:tbeqqum
-bɣu<vblex><impf>:tbeqqumt
+bɣu<vblex><impf><p2><pl><m>:tbeqqum
+bɣu<vblex><impf><p2><pl><f>:tbeqqumt
 bɣu<vblex><impf>:tbeqquḍ
 bɣu<vblex><past><p3><sg><f>:tebɣa
 bɣu<vblex><past><p2><pl><m>:tebɣam
@@ -375,7 +375,7 @@ ili<vblex><prs><p3><sg><f>:telli
 ili<vblex><neg><p2><pl><m>:tellim
 ili<vblex><past><p2><pl><m>:tellim
 ili<vblex><prs><p2><pl><m>:tellim
-ili<vblex><impf>:tellimt
+ili<vblex><impf><p2><pl><f>:tellimt
 ili<vblex><neg><p2><pl><f>:tellimt
 ili<vblex><past><p2><pl><f>:tellimt
 ili<vblex><prs><p2><pl><f>:tellimt
@@ -395,16 +395,16 @@ ini<vblex><neg><p2><pl><f>:tennimt
 ini<vblex><neg><p2><sg>:tenniḍ
 ini<vblex><past><p2><sg>:tenniḍ
 ini<vblex><impf>:teqqar
-ini<vblex><impf>:teqqarem
-ini<vblex><impf>:teqqaremt
+ini<vblex><impf><p2><pl><m>:teqqarem
+ini<vblex><impf><p2><pl><f>:teqqaremt
 ini<vblex><impf>:teqqareḍ
 ili<vblex><impf>:tettili
-ili<vblex><impf>:tettilim
-ili<vblex><impf>:tettilimt
+ili<vblex><impf><p2><pl><m>:tettilim
+ili<vblex><impf><p2><pl><f>:tettilimt
 ili<vblex><impf>:tettiliḍ
 ini<vblex><impf>:tettini
-ini<vblex><impf>:tettinim
-ini<vblex><impf>:tettinimt
+ini<vblex><impf><p2><pl><m>:tettinim
+ini<vblex><impf><p2><pl><f>:tettinimt
 ini<vblex><impf>:tettiniḍ
 ili<vblex><prs><p3><sg><f>:tili
 ili<vblex><prs><p2><pl><m>:tilim
@@ -415,17 +415,17 @@ ini<vblex><prs><p2><pl><m>:tinim
 ini<vblex><prs><p2><pl><f>:tinimt
 ini<vblex><prs><p2><sg>:tiniḍ
 ili<vblex><impf>:ttelli
-ili<vblex><impf>:ttellim
-ili<vblex><impf>:ttellimt
+ili<vblex><impf><p2><pl><m>:ttellim
+ili<vblex><impf><p2><pl><f>:ttellimt
 ili<vblex><impf>:ttelliḍ
 ili<vblex><impf>:ttili
-ili<vblex><impf>:ttilimt
+ili<vblex><impf><p2><pl><f>:ttilimt
 ili<vblex><impf>:ttilin
 ili<vblex><impf>:ttilint
 ili<vblex><impf>:ttilit
 ili<vblex><impf>:ttiliɣ
 ini<vblex><impf>:ttini
-ini<vblex><impf>:ttinimt
+ini<vblex><impf><p2><pl><f>:ttinimt
 ini<vblex><impf>:ttinin
 ini<vblex><impf>:ttinint
 ini<vblex><impf>:ttinit
@@ -9814,14 +9814,14 @@ ini<vblex><impf><prn><iobj><p2><pl><f>:neqqar-awent
 ini<vblex><impf><prn><obj><p2><pl><f>:neqqar-awent
 ini<vblex><impf><prn><iobj><p1><pl>:neqqar-aɣ
 ini<vblex><impf><prn><obj><p1><pl>:neqqar-aɣ
-ini<vblex><impf><dir><prox>:neqqar-d
+ini<vblex><impf><p1><pl><dir><prox>:neqqar-d
 ini<vblex><impf><prn><obj><p2><sg><m>:neqqar-k
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:neqqar-k-d
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:neqqar-k-n
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:neqqar-kd
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:neqqar-kn
 ini<vblex><impf><prn><obj><p2><sg><f>:neqqar-m
-ini<vblex><impf><dir><dist>:neqqar-n
+ini<vblex><impf><p1><pl><dir><dist>:neqqar-n
 ini<vblex><impf><prn><obj><p3><sg>:neqqar-s
 ini<vblex><impf><prn><obj><p3><sg><m>:neqqar-t
 ini<vblex><impf><prn><obj><p3><sg><m><dir><prox>:neqqar-t-d
@@ -9846,14 +9846,14 @@ ini<vblex><impf><prn><iobj><p2><pl><f>:neqqarawent # Dir/LR
 ini<vblex><impf><prn><obj><p2><pl><f>:neqqarawent # Dir/LR
 ini<vblex><impf><prn><iobj><p1><pl>:neqqaraɣ # Dir/LR
 ini<vblex><impf><prn><obj><p1><pl>:neqqaraɣ # Dir/LR
-ini<vblex><impf><dir><prox>:neqqard # Dir/LR
+ini<vblex><impf><p1><pl><dir><prox>:neqqard # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><m>:neqqark # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:neqqark-d
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:neqqark-n
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:neqqarkd # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:neqqarkn # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><f>:neqqarm # Dir/LR
-ini<vblex><impf><dir><dist>:neqqarn # Dir/LR
+ini<vblex><impf><p1><pl><dir><dist>:neqqarn # Dir/LR
 ini<vblex><impf><prn><obj><p3><sg>:neqqars # Dir/LR
 ini<vblex><impf><prn><obj><p3><sg><m>:neqqart # Dir/LR
 ini<vblex><impf><prn><obj><p3><sg><m><dir><prox>:neqqart-d
@@ -9878,14 +9878,14 @@ ili<vblex><impf><prn><iobj><p2><pl><f>:nettili-awent
 ili<vblex><impf><prn><obj><p2><pl><f>:nettili-awent
 ili<vblex><impf><prn><iobj><p1><pl>:nettili-aɣ
 ili<vblex><impf><prn><obj><p1><pl>:nettili-aɣ
-ili<vblex><impf><dir><prox>:nettili-d
+ili<vblex><impf><p1><pl><dir><prox>:nettili-d
 ili<vblex><impf><prn><obj><p2><sg><m>:nettili-k
 ili<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettili-k-d
 ili<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettili-k-n
 ili<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettili-kd
 ili<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettili-kn
 ili<vblex><impf><prn><obj><p2><sg><f>:nettili-m
-ili<vblex><impf><dir><dist>:nettili-n
+ili<vblex><impf><p1><pl><dir><dist>:nettili-n
 ili<vblex><impf><prn><obj><p3><sg>:nettili-s
 ili<vblex><impf><prn><obj><p3><sg><m>:nettili-t
 ili<vblex><impf><prn><obj><p3><sg><m><dir><prox>:nettili-t-d
@@ -9921,14 +9921,14 @@ ili<vblex><impf><prn><iobj><p2><pl><f>:nettiliawent # Dir/LR
 ili<vblex><impf><prn><obj><p2><pl><f>:nettiliawent # Dir/LR
 ili<vblex><impf><prn><iobj><p1><pl>:nettiliaɣ # Dir/LR
 ili<vblex><impf><prn><obj><p1><pl>:nettiliaɣ # Dir/LR
-ili<vblex><impf><dir><prox>:nettilid # Dir/LR
+ili<vblex><impf><p1><pl><dir><prox>:nettilid # Dir/LR
 ili<vblex><impf><prn><obj><p2><sg><m>:nettilik # Dir/LR
 ili<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettilik-d
 ili<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettilik-n
 ili<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettilikd # Dir/LR
 ili<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettilikn # Dir/LR
 ili<vblex><impf><prn><obj><p2><sg><f>:nettilim # Dir/LR
-ili<vblex><impf><dir><dist>:nettilin # Dir/LR
+ili<vblex><impf><p1><pl><dir><dist>:nettilin # Dir/LR
 ili<vblex><impf><prn><obj><p3><sg>:nettilis # Dir/LR
 ili<vblex><impf><prn><obj><p3><sg><m>:nettilit # Dir/LR
 ili<vblex><impf><prn><obj><p3><sg><m><dir><prox>:nettilit-d
@@ -9964,14 +9964,14 @@ ini<vblex><impf><prn><iobj><p2><pl><f>:nettini-awent
 ini<vblex><impf><prn><obj><p2><pl><f>:nettini-awent
 ini<vblex><impf><prn><iobj><p1><pl>:nettini-aɣ
 ini<vblex><impf><prn><obj><p1><pl>:nettini-aɣ
-ini<vblex><impf><dir><prox>:nettini-d
+ini<vblex><impf><p1><pl><dir><prox>:nettini-d
 ini<vblex><impf><prn><obj><p2><sg><m>:nettini-k
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettini-k-d
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettini-k-n
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettini-kd
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettini-kn
 ini<vblex><impf><prn><obj><p2><sg><f>:nettini-m
-ini<vblex><impf><dir><dist>:nettini-n
+ini<vblex><impf><p1><pl><dir><dist>:nettini-n
 ini<vblex><impf><prn><obj><p3><sg>:nettini-s
 ini<vblex><impf><prn><obj><p3><sg><m>:nettini-t
 ini<vblex><impf><prn><obj><p3><sg><m><dir><prox>:nettini-t-d
@@ -10007,14 +10007,14 @@ ini<vblex><impf><prn><iobj><p2><pl><f>:nettiniawent # Dir/LR
 ini<vblex><impf><prn><obj><p2><pl><f>:nettiniawent # Dir/LR
 ini<vblex><impf><prn><iobj><p1><pl>:nettiniaɣ # Dir/LR
 ini<vblex><impf><prn><obj><p1><pl>:nettiniaɣ # Dir/LR
-ini<vblex><impf><dir><prox>:nettinid # Dir/LR
+ini<vblex><impf><p1><pl><dir><prox>:nettinid # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><m>:nettinik # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettinik-d
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettinik-n
 ini<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettinikd # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettinikn # Dir/LR
 ini<vblex><impf><prn><obj><p2><sg><f>:nettinim # Dir/LR
-ini<vblex><impf><dir><dist>:nettinin # Dir/LR
+ini<vblex><impf><p1><pl><dir><dist>:nettinin # Dir/LR
 ini<vblex><impf><prn><obj><p3><sg>:nettinis # Dir/LR
 ini<vblex><impf><prn><obj><p3><sg><m>:nettinit # Dir/LR
 ini<vblex><impf><prn><obj><p3><sg><m><dir><prox>:nettinit-d
@@ -20650,7 +20650,7 @@ yemma<n><f><sg><px><p3><pl>:yemmatsen # Dir/LR
 
 # === ni — être enfilé (scindé de ini, O-05, 2026-12-11) ===
 ni<vblex><impf>:ittnay
-ni<vblex><impf>:nettnay
+ni<vblex><impf><p1><pl>:nettnay
 ni<vblex><imp><p2><sg>:ni
 ni<vblex><imp><p2><pl><f>:nimt
 ni<vblex><neg><p3><pl><m>:nin
@@ -20726,14 +20726,14 @@ ni<vblex><impf><prn><iobj><p2><pl><f>:nettnay-awent
 ni<vblex><impf><prn><obj><p2><pl><f>:nettnay-awent
 ni<vblex><impf><prn><iobj><p1><pl>:nettnay-aɣ
 ni<vblex><impf><prn><obj><p1><pl>:nettnay-aɣ
-ni<vblex><impf><dir><prox>:nettnay-d
+ni<vblex><impf><p1><pl><dir><prox>:nettnay-d
 ni<vblex><impf><prn><obj><p2><sg><m>:nettnay-k
 ni<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettnay-k-d
 ni<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettnay-k-n
 ni<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettnay-kd
 ni<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettnay-kn
 ni<vblex><impf><prn><obj><p2><sg><f>:nettnay-m
-ni<vblex><impf><dir><dist>:nettnay-n
+ni<vblex><impf><p1><pl><dir><dist>:nettnay-n
 ni<vblex><impf><prn><obj><p3><sg>:nettnay-s
 ni<vblex><impf><prn><obj><p3><sg><m>:nettnay-t
 ni<vblex><impf><prn><obj><p3><sg><m><dir><prox>:nettnay-t-d
@@ -21723,10 +21723,10 @@ ni<vblex><impf><prn><obj><p1><sg>:yettnay-yi
 
 # === ni — suite (formes ttnay à suffixes/clitiques collés, O-05, étape 1b) ===
 ni<vblex><impf>:ittnayen
-ni<vblex><impf>:tettnayem
-ni<vblex><impf>:tettnayemt
+ni<vblex><impf><p2><pl><m>:tettnayem
+ni<vblex><impf><p2><pl><f>:tettnayemt
 ni<vblex><impf>:tettnayeḍ
-ni<vblex><impf>:ttnayemt
+ni<vblex><impf><p2><pl><f>:ttnayemt
 ni<vblex><impf>:ttnayen
 ni<vblex><impf>:ttnayent
 ni<vblex><impf>:ttnayet
@@ -21843,14 +21843,14 @@ ni<vblex><impf><prn><iobj><p2><pl><f>:nettnayawent # Dir/LR
 ni<vblex><impf><prn><obj><p2><pl><f>:nettnayawent # Dir/LR
 ni<vblex><impf><prn><iobj><p1><pl>:nettnayaɣ # Dir/LR
 ni<vblex><impf><prn><obj><p1><pl>:nettnayaɣ # Dir/LR
-ni<vblex><impf><dir><prox>:nettnayd # Dir/LR
+ni<vblex><impf><p1><pl><dir><prox>:nettnayd # Dir/LR
 ni<vblex><impf><prn><obj><p2><sg><m>:nettnayk # Dir/LR
 ni<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettnayk-d
 ni<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettnayk-n
 ni<vblex><impf><prn><obj><p2><sg><m><dir><prox>:nettnaykd # Dir/LR
 ni<vblex><impf><prn><obj><p2><sg><m><dir><dist>:nettnaykn # Dir/LR
 ni<vblex><impf><prn><obj><p2><sg><f>:nettnaym # Dir/LR
-ni<vblex><impf><dir><dist>:nettnayn # Dir/LR
+ni<vblex><impf><p1><pl><dir><dist>:nettnayn # Dir/LR
 ni<vblex><impf><prn><obj><p3><sg>:nettnays # Dir/LR
 ni<vblex><impf><prn><obj><p3><sg><m>:nettnayt # Dir/LR
 ni<vblex><impf><prn><obj><p3><sg><m><dir><prox>:nettnayt-d
