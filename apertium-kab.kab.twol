@@ -1,3 +1,17 @@
+! Apertium Kabyle — regles phonologiques (twol)
+! D-03 (partiel) : AUCUNE regle phonologique implementee.
+! Preuves (2026-12-11) :
+!   - <ann> n'apparait qu'une fois dans le .lexd, dans le commentaire
+!     d'en-tete. Aucune forme annexee (ex : wergaz / urgaz pour argaz).
+!   - Le README (README / README.md) n'annonce PAS l'annexion.
+!     L'allegation de la spec rev anterieure etait fausse.
+!   - Les u- initiaux (uday, ugel, ul) sont des lemmes en u-,
+!     pas des formes annexees.
+! L'annexion (alternance a- -> w- / u-, ta- -> t- selon l'etat libre /
+! annexe) attend : exemples sources dans une grammaire, paradigme complet
+! (m/f, sg/pl, avec / sans clitiques), tests. Ne pas inventer de regle.
+! La regle identite ci-dessous est un placeholder qui ne change rien.
+
 Alphabet
  A B C Č D Ḍ E Ɛ F G Ǧ Ɣ H Ḥ I J K L M N O P Q R Ṛ S Ṣ T Ṭ U V W X Y Z Ẓ
  a b c č d ḍ e ɛ f g ǧ ɣ h ḥ i j k l m n o p q r ṛ s ṣ t ṭ u v w x y z ẓ ;
