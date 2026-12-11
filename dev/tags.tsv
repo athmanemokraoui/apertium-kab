@@ -1,0 +1,39 @@
+tag	count	category	definition	ud	note
+vblex	14898	categorie	verbe lexical	VERB	Categorie principale des 4 lemmes verbaux
+n	5075	categorie	nom	NOUN	
+pr	5	categorie	preposition	ADP	Tres rare : 5 occurrences
+prt	4	categorie	particule		Tres rare : 4 occurrences
+adv	3	categorie	adverbe	ADV	Tres rare : 3 occurrences
+cnj	1	categorie	conjonction	CCONJ	Tres rare : 1 occurrence
+num	1	categorie	numeral	NUM	Tres rare : 1 occurrence
+prs	3203	temps/mode	theme aoriste / present	Mood=Sub|Tense=Pres	Voir dev/themes.tsv
+past	3309	temps/mode	preterit	Mood=Ind|Tense=Past	Voir dev/themes.tsv
+impf	4882	temps/mode	imperfectif		Sans equivalent UD direct ; voir D-03
+neg	2619	temps/mode	theme negatif	Negative=Yes	Voir dev/themes.tsv
+pprs	1131	temps/mode	participe present	VerbForm=Part|Tense=Pres	
+imp	885	temps/mode	imperatif	Mood=Imp	
+p1	4681	personne	1re personne	Person=1	
+p2	10296	personne	2e personne	Person=2	
+p3	10583	personne	3e personne	Person=3	
+sg	17411	nombre	singulier	Number=Sing	
+pl	13225	nombre	pluriel	Number=Plur	
+m	12356	genre	masculin	Gender=Masc	
+f	8121	genre	feminin	Gender=Fem	
+prn	13633	clitique	pronom clitique present	PRON	Voir D-07 : toujours un clitique en surface
+obj	7126	clitique	clitique objet direct		
+iobj	6503	clitique	clitique objet indirect		
+dir	4386	direction	particule directionnelle d/n		prox/dist ci-dessous
+prox	2945	direction	direction proximale (d)		
+dist	3321	direction	direction distale (n)		
+px	3006	possessif	suffixe possessif nominal		Ex. aberkan-iw, aberkan-ik
+dem	1880	demonstratif	suffixe demonstratif nominal	PronType=Dem	Ex. aberkan-a, aberkan-agi
+ann	1	annexion	etat annexe (etat construit)		Quasi absent : 1 occurrence, voir D-03
+sent	9	ponctuation	point final	PUNCT	Dans le .lexd : 9 occurrences
+cm	1	ponctuation	virgule	PUNCT	
+lpar	2	ponctuation	parenthese ouvrante	PUNCT	
+rpar	2	ponctuation	parenthese fermante	PUNCT	
+guio	2	ponctuation	tiret / guillemet	PUNCT	
+apos	1	ponctuation	apostrophe	PUNCT	
+quot	1	ponctuation	guillemet	PUNCT	
+lquot	2	ponctuation	guillemet ouvrant	PUNCT	
+rquot	2	ponctuation	guillemet fermant	PUNCT	
