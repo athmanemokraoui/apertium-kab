@@ -19,14 +19,6 @@
     </pipeline>
   </mode>
 
-  <mode name="kab-lexc" install="yes">
-    <pipeline>
-      <program name="hfst-lookup">
-        <file name=".deps/kab.LR.lexc.hfst"/>
-      </program>
-    </pipeline>
-  </mode>
-
   <mode name="kab-gener" install="yes">
     <pipeline>
       <program name="lt-proc -g">
