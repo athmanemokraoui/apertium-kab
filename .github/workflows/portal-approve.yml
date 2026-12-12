@@ -1,0 +1,55 @@
+name: Import approved portal entry
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  create-pr:
+    if: github.event.label.name == 'approved' || github.event.label.name == 'Approved'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Parse issue and update lexd
+        id: import
+        env:
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+        run: python3 scripts/import_portal_issue.py
+
+      - name: Run Apertium build/test (best effort)
+        id: test
+        continue-on-error: true
+        run: |
+          if [ -f Makefile ] || [ -f configure.ac ]; then
+            sudo apt-get update
+            sudo apt-get install -y apertium-all-dev lexd hfst || true
+            ./autogen.sh || true
+            make && make test
+          fi
+
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          base: master
+          branch: portal/issue-${{ steps.import.outputs.issue_number }}
+          commit-message: "feat(lexicon): add '${{ steps.import.outputs.lemma }}' (#${{ steps.import.outputs.issue_number }})"
+          title: "feat(lexicon): add '${{ steps.import.outputs.lemma }}' (#${{ steps.import.outputs.issue_number }})"
+          body: |
+            Proposition importée depuis l'issue #${{ steps.import.outputs.issue_number }}.
+
+            - **Lemme :** `${{ steps.import.outputs.lemma }}`
+            - **Statut `make && make test` :** `${{ steps.test.outcome }}`
+
+            Veuillez vérifier le placement dans le bon `LEXICON` et les formes flexionnelles avant de fusionner.
+
+            Closes #${{ steps.import.outputs.issue_number }}
+          draft: true
