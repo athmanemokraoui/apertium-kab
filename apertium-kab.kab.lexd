@@ -11,6 +11,8 @@ Kinship
 
 Fonct
 LEXICON Unreviewed
+tidet<n><f><sg>:tidet
+tidet<n><f><sg><ann>:tidet
 axxam<n><m><sg><ann>:uxxam
 argaz<n><m><sg><ann>:wergaz
 abrid<n><m><sg><ann>:ubrid
@@ -247,6 +249,10 @@ LEXICON Punctuation
 \/<sent>:\/
 
 LEXICON Fonct
+i<pr>:i
+ayen<prn>:ayen
+aya<prn>:aya
+win<prn>:win
 s<pr>:s
 ɣer<pr>:ɣer
 di<pr>:di

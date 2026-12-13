@@ -33,6 +33,8 @@ LIST Past = (past) ;
 LIST Impf = (impf) ;
 LIST Neg = (neg) ;
 LIST Prn = (prn) ;
+LIST Pr = (pr) ;
+LIST Ann = (ann) ;
 
 SECTION
 # Aucune regle pour l'instant — voir l'en-tete ci-dessus.
@@ -40,3 +42,6 @@ SECTION
 #   - ambiguite visee, lectures candidates, contexte de selection,
 #   - exemple kabyle atteste, explication,
 #   - un test positif et un test negatif (KAB-CG-02).
+
+# Regle attestee : "yuzen tabrat ɣer tmurt" (ɣer<pr> devant nom annexe <ann>, vs ɣer<vblex> "lire")
+SELECT Pr IF (0 ("ɣer")) (1 Ann) ;
