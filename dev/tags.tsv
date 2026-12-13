@@ -1,24 +1,24 @@
 tag	count	category	definition	ud	note
-vblex	7592	categorie	verbe lexical	VERB	Categorie principale des 4 lemmes verbaux
+vblex	8093	categorie	verbe lexical	VERB	Categorie principale des 4 lemmes verbaux
 n	2634	categorie	nom	NOUN	
 pr	5	categorie	preposition	ADP	Tres rare : 5 occurrences
 prt	4	categorie	particule		Tres rare : 4 occurrences
 adv	3	categorie	adverbe	ADV	Tres rare : 3 occurrences
 cnj	1	categorie	conjonction	CCONJ	Tres rare : 1 occurrence
 num	1	categorie	numeral	NUM	Tres rare : 1 occurrence
-prs	1646	temps/mode	theme aoriste / present	Mood=Sub|Tense=Pres	Voir dev/themes.tsv
-past	1682	temps/mode	preterit	Mood=Ind|Tense=Past	Voir dev/themes.tsv
-impf	2484	temps/mode	imperfectif		Sans equivalent UD direct ; voir D-03
-neg	1330	temps/mode	theme negatif	Negative=Yes	Voir dev/themes.tsv
+prs	1764	temps/mode	theme aoriste / present	Mood=Sub|Tense=Pres	Voir dev/themes.tsv
+past	1800	temps/mode	preterit	Mood=Ind|Tense=Past	Voir dev/themes.tsv
+impf	2595	temps/mode	imperfectif		Sans equivalent UD direct ; voir D-03
+neg	1448	temps/mode	theme negatif	Negative=Yes	Voir dev/themes.tsv
 pprs	575	temps/mode	participe present	VerbForm=Part|Tense=Pres	
-imp	450	temps/mode	imperatif	Mood=Imp	
-p1	2377	personne	1re personne	Person=1	
-p2	5191	personne	2e personne	Person=2	
-p3	5332	personne	3e personne	Person=3	
-sg	8802	nombre	singulier	Number=Sing	
-pl	6732	nombre	pluriel	Number=Plur	
-m	6276	genre	masculin	Gender=Masc	
-f	4128	genre	feminin	Gender=Fem	
+imp	486	temps/mode	imperatif	Mood=Imp	
+p1	2473	personne	1re personne	Person=1	
+p2	5371	personne	2e personne	Person=2	
+p3	5557	personne	3e personne	Person=3	
+sg	9039	nombre	singulier	Number=Sing	
+pl	6996	nombre	pluriel	Number=Plur	
+m	6465	genre	masculin	Gender=Masc	
+f	4284	genre	feminin	Gender=Fem	
 prn	6835	clitique	pronom clitique present	PRON	Voir D-07 : toujours un clitique en surface
 obj	3570	clitique	clitique objet direct		
 iobj	3261	clitique	clitique objet indirect		
