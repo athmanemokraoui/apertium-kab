@@ -253,6 +253,26 @@ LEXICON Punctuation
 \/<sent>:\/
 
 LEXICON Fonct
+ɣef<pr><px><p1><sg>:fell-i
+ɣef<pr><px><p2><sg><m>:fell-ak
+ɣef<pr><px><p2><sg><f>:fell-am
+ɣef<pr><px><p3><sg>:fell-as
+ɣef<pr><px><p1><pl>:fell-aɣ
+ɣef<pr><px><p2><pl><m>:fell-awen
+ɣef<pr><px><p2><pl><f>:fell-awent
+ɣef<pr><px><p3><pl><m>:fell-asen
+ɣef<pr><px><p3><pl><f>:fell-asent
+yid<pr><px><p1><sg>:yid-i
+yid<pr><px><p2><sg><m>:yid-k
+yid<pr><px><p2><sg><f>:yid-m
+yid<pr><px><p3><sg>:yid-s
+yid<pr><px><p1><pl>:yid-neɣ
+yid<pr><px><p2><pl><m>:yid-wen
+yid<pr><px><p2><pl><m>:yid-ken # Dir/LR
+yid<pr><px><p2><pl><f>:yid-went
+yid<pr><px><p2><pl><f>:yid-kent # Dir/LR
+yid<pr><px><p3><pl><m>:yid-sen
+yid<pr><px><p3><pl><f>:yid-sent
 nekk<prn><pers><p1><mf><sg>:nekk
 nekk<prn><pers><p1><mf><sg>:nekki # Dir/LR
 kečč<prn><pers><p2><m><sg>:kečč
