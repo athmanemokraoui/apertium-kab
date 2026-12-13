@@ -126,11 +126,14 @@ $(LANG1).zhfst: .deps/acceptor.default.hfst .deps/errmodel.default.hfst
 
 
 ###############################################################################
-## Unigram tagger
+## Tagger (HMM)
 ###############################################################################
 
-$(LANG1).prob: corpus/$(LANG1).tagged
-	apertium-tagger -s 0 -u 2 $@ $<
+.deps/$(LANG1).dic: $(LANG1).automorf.bin corpus/$(LANG1).txt .deps/.d
+	lt-proc -w $(LANG1).automorf.bin < corpus/$(LANG1).txt > $@
+
+$(LANG1).prob: .deps/$(LANG1).dic $(BASENAME).$(LANG1).tsx
+	apertium-tagger -t 1 .deps/$(LANG1).dic .deps/$(LANG1).dic $(BASENAME).$(LANG1).tsx $@
 
 ###############################################################################
 ## Distribution
