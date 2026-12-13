@@ -253,6 +253,34 @@ LEXICON Punctuation
 \/<sent>:\/
 
 LEXICON Fonct
+amek<adv>:amek
+acḥal<adv>:acḥal
+ala<adv>:ala
+akka<adv>:akka
+dakken<cnj>:dakken
+mačči<adv>:mačči
+ay<prt>:ay
+naɣ<adv>:naɣ
+iman<prn><px><p1><sg>:iman-iw
+iman<prn><px><p2><sg><m>:iman-ik
+iman<prn><px><p2><sg><f>:iman-im
+iman<prn><px><p3><sg>:iman-is
+iman<prn><px><p1><pl>:iman-nneɣ
+iman<prn><px><p2><pl><m>:iman-nwen
+iman<prn><px><p2><pl><f>:iman-nkent
+iman<prn><px><p2><pl><f>:iman-nwent # Dir/LR
+iman<prn><px><p3><pl><m>:iman-nsen
+iman<prn><px><p3><pl><f>:iman-nsent
+iman<prn><px><p1><sg>:yiman-iw # Dir/LR
+iman<prn><px><p2><sg><m>:yiman-ik # Dir/LR
+iman<prn><px><p2><sg><f>:yiman-im # Dir/LR
+iman<prn><px><p3><sg>:yiman-is # Dir/LR
+iman<prn><px><p1><pl>:yiman-nneɣ # Dir/LR
+iman<prn><px><p2><pl><m>:yiman-nwen # Dir/LR
+iman<prn><px><p2><pl><f>:yiman-nkent # Dir/LR
+iman<prn><px><p2><pl><f>:yiman-nwent # Dir/LR
+iman<prn><px><p3><pl><m>:yiman-nsen # Dir/LR
+iman<prn><px><p3><pl><f>:yiman-nsent # Dir/LR
 ɣef<pr><px><p1><sg>:fell-i
 ɣef<pr><px><p2><sg><m>:fell-ak
 ɣef<pr><px><p2><sg><f>:fell-am
