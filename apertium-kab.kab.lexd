@@ -11,6 +11,10 @@ Kinship
 
 Fonct
 LEXICON Unreviewed
+ass<n><m><sg>:ass
+ass<n><m><sg><ann>:wass
+ass<n><m><pl>:ussan
+ass<n><m><pl><ann>:wussan
 tidet<n><f><sg>:tidet
 tidet<n><f><sg><ann>:tidet
 axxam<n><m><sg><ann>:uxxam
@@ -249,6 +253,21 @@ LEXICON Punctuation
 \/<sent>:\/
 
 LEXICON Fonct
+nekk<prn><pers><p1><mf><sg>:nekk
+nekk<prn><pers><p1><mf><sg>:nekki # Dir/LR
+kečč<prn><pers><p2><m><sg>:kečč
+kečč<prn><pers><p2><m><sg>:kečči # Dir/LR
+kem<prn><pers><p2><f><sg>:kem
+kem<prn><pers><p2><f><sg>:kemm # Dir/LR
+netta<prn><pers><p3><m><sg>:netta
+nettat<prn><pers><p3><f><sg>:nettat
+nekni<prn><pers><p1><mf><pl>:nekni
+kunwi<prn><pers><p2><m><pl>:kunwi
+kunemti<prn><pers><p2><f><pl>:kunemti
+nutni<prn><pers><p3><m><pl>:nutni
+nutenti<prn><pers><p3><f><pl>:nutenti
+mi<cnj>:mi
+la<prt>:la
 i<pr>:i
 ayen<prn>:ayen
 aya<prn>:aya

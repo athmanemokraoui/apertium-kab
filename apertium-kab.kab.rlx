@@ -45,3 +45,6 @@ SECTION
 
 # Regle attestee : "yuzen tabrat ɣer tmurt" (ɣer<pr> devant nom annexe <ann>, vs ɣer<vblex> "lire")
 SELECT Pr IF (0 ("ɣer")) (1 Ann) ;
+
+# Regle attestee : "nekk d argaz" / "nekk xedmeɣ" (nekk<prn> devant d<prt> ou Vblex, vs ekk<vblex>)
+SELECT Prn IF (0 ("nekk")) (1 ("d" prt) OR Vblex) ;
