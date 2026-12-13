@@ -27,7 +27,6 @@ jobs:
 
       - name: Run Apertium build/test (best effort)
         id: test
-        continue-on-error: true
         run: |
           if [ -f Makefile ] || [ -f configure.ac ]; then
             sudo apt-get update
