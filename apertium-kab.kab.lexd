@@ -11,6 +11,34 @@ Kinship
 
 Fonct
 LEXICON Unreviewed
+ul<n><m><sg><ann>:wul
+aseggas<n><m><pl><ann>:yiseggasen
+lḥal<n><m><sg>:lḥal
+lḥal<n><m><sg><ann>:lḥal
+idrimen<n><m><pl>:idrimen
+idrimen<n><m><pl><ann>:yedrimen
+taxxamt<n><f><sg>:taxxamt
+taxxamt<n><f><sg><ann>:texxamt
+tudert<n><f><sg>:tudert
+tudert<n><f><sg><ann>:tudert
+axeddim<n><m><sg>:axeddim
+axeddim<n><m><sg><ann>:uxeddim
+aman<n><m><pl>:aman
+aman<n><m><pl><ann>:waman
+tikkelt<n><f><sg>:tikkelt
+tikkelt<n><f><sg><ann>:tikkelt
+takeṛṛust<n><f><sg>:takeṛṛust
+takeṛṛust<n><f><sg><ann>:tkeṛṛust
+aɣilif<n><m><sg>:aɣilif
+aɣilif<n><m><sg><ann>:uɣilif
+iḍ<n><m><sg>:iḍ
+iḍ<n><m><sg><ann>:yiḍ
+tawwurt<n><f><sg>:tawwurt
+tawwurt<n><f><sg><ann>:tewwurt
+tameddit<n><f><sg>:tameddit
+tameddit<n><f><sg><ann>:tmeddit
+aɣerbaz<n><m><sg>:aɣerbaz
+aɣerbaz<n><m><sg><ann>:uɣerbaz
 ass<n><m><sg>:ass
 ass<n><m><sg><ann>:wass
 ass<n><m><pl>:ussan
@@ -253,6 +281,38 @@ LEXICON Punctuation
 \/<sent>:\/
 
 LEXICON Fonct
+belli<cnj>:belli
+ɣur<pr>:ɣur
+ar<pr>:ar
+din<adv>:din
+dagi<adv>:dagi
+ugar<adv>:ugar
+imi<cnj>:imi
+yakan<adv>:yakan
+ula<adv>:ula
+maca<cnj>:maca
+akked<pr>:akked
+zik<adv>:zik
+gar<pr>:gar
+ḥedd<prn>:ḥedd
+iḍelli<adv>:iḍelli
+azekka<adv>:azekka
+deffir<pr>:deffir
+mazal<adv>:mazal
+dima<adv>:dima
+uqbel<pr>:uqbel
+armi<pr>:armi
+si<pr>:si
+daɣen<adv>:daɣen
+uhu<adv>:uhu
+melmi<adv>:melmi
+sin<num><sp>:sin
+snat<num><sp>:snat
+tlata<num><sp>:tlata
+ayen<prn>:wayen # Dir/LR
+aya<prn>:waya # Dir/LR
+anwa<prn>:anwa
+wid<prn>:wid
 amek<adv>:amek
 acḥal<adv>:acḥal
 ala<adv>:ala
