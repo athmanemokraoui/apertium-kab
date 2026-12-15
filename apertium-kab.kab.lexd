@@ -17388,6 +17388,48 @@ Verbs_HF_Base ProtoDirD
 Verbs_HF_Base ProtoIO ProtoDirD
 
 LEXICON Verbs_HF
+rwi<vblex><imp><p2><sg>:rwi
+rwi<vblex><imp><p2><pl><m>:rwit
+rwi<vblex><imp><p2><pl><f>:rwimt
+rwi<vblex><prs><p1><sg>:rwiɣ
+rwi<vblex><prs><p2><sg>:terwiḍ
+rwi<vblex><prs><p3><sg><m>:yerwi
+rwi<vblex><prs><p3><sg><m>:irwi # Dir/LR
+rwi<vblex><prs><p3><sg><f>:terwi
+rwi<vblex><prs><p1><pl>:nerwi
+rwi<vblex><prs><p2><pl><m>:terwim
+rwi<vblex><prs><p2><pl><f>:terwimt
+rwi<vblex><prs><p3><pl><m>:rwin
+rwi<vblex><prs><p3><pl><f>:rwint
+rwi<vblex><past><p1><sg>:rwiɣ
+rwi<vblex><past><p2><sg>:terwiḍ
+rwi<vblex><past><p3><sg><m>:yerwi
+rwi<vblex><past><p3><sg><m>:irwi # Dir/LR
+rwi<vblex><past><p3><sg><f>:terwi
+rwi<vblex><past><p1><pl>:nerwi
+rwi<vblex><past><p2><pl><m>:terwim
+rwi<vblex><past><p2><pl><f>:terwimt
+rwi<vblex><past><p3><pl><m>:rwin
+rwi<vblex><past><p3><pl><f>:rwint
+rwi<vblex><neg><p1><sg>:rwiɣ
+rwi<vblex><neg><p2><sg>:terwiḍ
+rwi<vblex><neg><p3><sg><m>:yerwi
+rwi<vblex><neg><p3><sg><m>:irwi # Dir/LR
+rwi<vblex><neg><p3><sg><f>:terwi
+rwi<vblex><neg><p1><pl>:nerwi
+rwi<vblex><neg><p2><pl><m>:terwim
+rwi<vblex><neg><p2><pl><f>:terwimt
+rwi<vblex><neg><p3><pl><m>:rwin
+rwi<vblex><neg><p3><pl><f>:rwint
+rwi<vblex><impf><p1><sg>:reggiɣ
+rwi<vblex><impf><p2><sg>:treggiḍ
+rwi<vblex><impf><p3><sg><m>:ireggi
+rwi<vblex><impf><p3><sg><f>:treggi
+rwi<vblex><impf><p1><pl>:nreggi
+rwi<vblex><impf><p2><pl><m>:treggim
+rwi<vblex><impf><p2><pl><f>:treggimt
+rwi<vblex><impf><p3><pl><m>:reggin
+rwi<vblex><impf><p3><pl><f>:reggint
 ett<vblex><imp><p2><sg>:ett
 ett<vblex><imp><p2><pl><m>:ttet
 ett<vblex><imp><p2><pl><f>:ttemt
