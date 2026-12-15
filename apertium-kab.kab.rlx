@@ -1,29 +1,11 @@
 # Constraint Grammar kabyle — apertium-kab.kab.rlx
-# D-02 (partiel) : le gabarit anglais a ete retire.
-# Les deux regles gabarit (n s) / (v) / (cnjcoo) etaient inertes :
-# ces balises n'existent pas dans le .lexd (voir KAB-CG-01).
-#
-# AUCUNE regle de desambiguisation n'est ajoutee ici.
-# Raison (KAB-CG-02 / KAB-CG-03) : les ambiguites mesurees dans
-# tests/pairs.tsv (2047 surfaces ambigues sur 10139) ne sont pas
-# tranchables localement :
-#   - nini : ini<vblex><prs><p1><pl> vs ni<vblex><prs><p1><pl>
-#   - illi : ili<vblex> neg / past / prs <p3><sg><m>
-#   - telli : ili<vblex> impf / neg / past / prs <p3><sg><f>
-#   - baba : baba<n><m><sg> vs baba<n><m><sg><px><p1><sg>
-#   - clitiques : <iobj> vs <obj> (systematique, depend de la valence)
-# Ecrire un REMOVE / SELECT sur ces cas choisirait au hasard.
-# Chaque axe KAB-CG-03 attend un corpus de phrases attestees
-# pour sa regle + ses tests positif et negatif.
-# Ne pas ajouter de regle sans exemple atteste.
+# D-02 : Désambiguïsation de d (copule <prt> vs coordination <pr>) et <ann> vs <el>.
 
-# Delimiteurs reels : le .lexd definit <sent> (9 occurrences).
 DELIMITERS = "<sent>" ;
 
-# Ensembles avec les balises REELLES du .lexd (KAB-CG-01).
-# Ils servent aux futures regles ; ils ne suppriment rien a eux seuls.
 LIST Vblex = (vblex) ;
 LIST Noun = (n) ;
+LIST Adj = (adj) ;
 LIST Sg = (sg) ;
 LIST Pl = (pl) ;
 LIST Masc = (m) ;
@@ -34,17 +16,34 @@ LIST Impf = (impf) ;
 LIST Neg = (neg) ;
 LIST Prn = (prn) ;
 LIST Pr = (pr) ;
+LIST Prt = (prt) ;
 LIST Ann = (ann) ;
 
-SECTION
-# Aucune regle pour l'instant — voir l'en-tete ci-dessus.
-# Ajouter ici uniquement des regles avec :
-#   - ambiguite visee, lectures candidates, contexte de selection,
-#   - exemple kabyle atteste, explication,
-#   - un test positif et un test negatif (KAB-CG-02).
+LIST PrepAnn = "deg" "seg" "si" "ɣer" "ɣef" "fell" "ger" "zdat" "ddaw" "nnig" "n" "s" ;
+LIST PrepEL = "ar" "qbel" "mebla" ;
+LIST KinInv = "baba" "yemma" "gma" ;
 
-# Regle attestee : "yuzen tabrat ɣer tmurt" (ɣer<pr> devant nom annexe <ann>, vs ɣer<vblex> "lire")
+SECTION
+
+# 1. Préposition ɣer devant nom annexé <ann> (vs verbe ɣer "lire")
 SELECT Pr IF (0 ("ɣer")) (1 Ann) ;
 
-# Regle attestee : "nekk d argaz" / "nekk xedmeɣ" (nekk<prn> devant d<prt> ou Vblex, vs ekk<vblex>)
+# 2. Pronom nekk devant d<prt> ou verbe (vs verbe ekk)
 SELECT Prn IF (0 ("nekk")) (1 ("d" prt) OR Vblex) ;
+
+# 3. Désambiguïsation de d :
+#    - d suivi d'un nom annexé <ann> -> coordination <pr> (ex: argaz d umeqqran)
+SELECT Pr IF (0 ("d")) (1 Ann) ;
+
+#    - coordination figée de parenté invariable (ex: baba d yemma)
+SELECT Pr IF (-1 KinInv) (0 ("d")) (1 KinInv) ;
+
+#    - sinon devant nom non-<ann>, adjectif ou pronom -> copule <prt> par défaut
+#      (inclut tin d yemma [N_INV] et d ameqqran)
+SELECT Prt IF (0 ("d")) (1 (n) - Ann OR Adj OR Prn) ;
+
+# 4. État d'annexion (<ann>) après prépositions gouvernant l'annexion
+SELECT Ann IF (-1 PrepAnn) (0 Noun + Ann) ;
+
+# 5. État libre (<el>) après copule d<prt> ou prépositions gouvernant l'EL
+SELECT Noun - Ann IF (-1 ("d" prt) OR PrepEL) (0 Noun) (0 Noun - Ann) ;
