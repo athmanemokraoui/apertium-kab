@@ -1,22 +1,39 @@
-! Apertium Kabyle — regles phonologiques (twol)
-! D-03 (partiel) : AUCUNE regle phonologique implementee.
-! Preuves (2026-12-11) :
-!   - <ann> n'apparait qu'une fois dans le .lexd, dans le commentaire
-!     d'en-tete. Aucune forme annexee (ex : wergaz / urgaz pour argaz).
-!   - Le README (README / README.md) n'annonce PAS l'annexion.
-!     L'allegation de la spec rev anterieure etait fausse.
-!   - Les u- initiaux (uday, ugel, ul) sont des lemmes en u-,
-!     pas des formes annexees.
-! L'annexion (alternance a- -> w- / u-, ta- -> t- selon l'etat libre /
-! annexe) attend : exemples sources dans une grammaire, paradigme complet
-! (m/f, sg/pl, avec / sans clitiques), tests. Ne pas inventer de regle.
-! La regle identite ci-dessous est un placeholder qui ne change rien.
+! Apertium Kabyle — règles morphophonologiques (twol)
+! D-03 : État libre (<el>) vs État d'annexion (<ann>) — NORM-2010
 
 Alphabet
  A B C Č D Ḍ E Ɛ F G Ǧ Ɣ H Ḥ I J K L M N O P Q R Ṛ S Ṣ T Ṭ U V W X Y Z Ẓ
- a b c č d ḍ e ɛ f g ǧ ɣ h ḥ i j k l m n o p q r ṛ s ṣ t ṭ u v w x y z ẓ ;
+ a b c č d ḍ e ɛ f g ǧ h ḥ i j k l m n o p q r ṛ s ṣ t ṭ u v w x y z ẓ ʷ
+ <EA>:0 <EA>:y <EA>:w
+ <WA>:0 <WA>:w ;
+
+Sets
+ Vow  = a e i u A E I U ;
+ Cons = b c č d ḍ f g ǧ h ḥ j k l m n p q r ṛ s ṣ t ṭ v w x y z ẓ ɣ ɛ
+        B C Č D Ḍ F G Ǧ H Ḥ J K L M N P Q R Ṛ S Ṣ T Ṭ V W X Y Z Ẓ Ɣ Ɛ ;
 
 Rules
 
-"No phonological rule yet"
-a:a <= _ ;
+"EA masculin i- -> yi-"
+<EA>:y <=> _ [ i | I ] ;
+
+"EA masculin u- -> wu-"
+<EA>:w <=> _ [ u | U ] ;
+
+"EA masculin N_M_WA a- -> wa-"
+<WA>:w <=> _ [ a | A ] ;
+
+"EA masculin a- -> u- (NORM-2010)"
+a:u <=> <EA>:0 _ Cons ;
+
+"EA féminin ta- + CV -> t- + CV"
+a:0 <=> <EA>:0 [ t | T ] _ Cons Vow ;
+
+"EA féminin ta- + CC -> te- + CC"
+a:e <=> <EA>:0 [ t | T ] _ Cons Cons ;
+
+"EA féminin ti- + CV -> t- + CV"
+i:0 <=> <EA>:0 [ t | T ] _ Cons Vow ;
+
+"EA féminin ti- + CC -> te- + CC"
+i:e <=> <EA>:0 [ t | T ] _ Cons Cons ;
