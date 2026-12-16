@@ -11930,6 +11930,7 @@ ini<vblex><pprs><prs><prn><iobj><p1><sg>:yinin-yi
 ini<vblex><pprs><prs><prn><obj><p1><sg>:yinin-yi
 
 LEXICON Kinship
+baba<n><m><sg>:baba
 baba<n><m><sg><px><p1><sg>:baba
 baba<n><m><sg><px><p2><sg><m>:baba-k
 baba<n><m><sg><px><p2><sg><f>:baba-m
@@ -11938,6 +11939,7 @@ baba<n><m><sg><px><p1><pl>:baba-tneɣ
 baba<n><m><sg><px><p2><pl><m>:baba-twen
 baba<n><m><sg><px><p2><pl><f>:baba-tkent
 baba<n><m><sg><px><p3><pl>:baba-tsen
+yemma<n><f><sg>:yemma
 yemma<n><f><sg><px><p1><sg>:yemma
 yemma<n><f><sg><px><p2><sg><m>:yemma-k
 yemma<n><f><sg><px><p2><sg><f>:yemma-m
@@ -13735,7 +13737,6 @@ aɣyul<n><m><pl>:iɣyal
 aɣyul<n><m><sg>:aɣyul
 aḍar<n><m><sg>:aḍar
 baba<n><m><pl>:ibabaten
-baba<n><m><sg>:baba
 ccetwa<n><f><pl>:cctawi
 ccetwa<n><f><sg>:ccetwa
 ccɣel<n><m><sg>:ccɣel
@@ -13857,7 +13858,6 @@ ugur<n><m><sg>:ugur
 ul<n><m><pl>:ulawen
 ul<n><m><sg>:ul
 yemma<n><f><pl>:tiyemmatin
-yemma<n><f><sg>:yemma
 
 LEXICON ProtoNomAff
 <px><p1><sg>:-iw
