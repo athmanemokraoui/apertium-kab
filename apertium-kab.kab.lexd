@@ -191,6 +191,8 @@ argaz<n><m><sg>:argaz
 argaz<n><m><pl>:irgazen
 aqcic<n><m><sg>:aqcic
 aqcic<n><f><sg>:taqcict
+aqcic<n><m><pl>:arrac
+aqcic<n><m><pl><ann>:warrac
 axxam<n><m><sg>:axxam
 axxam<n><m><pl>:ixxamen
 aqjun<n><m><sg>:aqjun
@@ -205,6 +207,7 @@ taɣawsa<n><f><sg>:taɣawsa
 taɣawsa<n><f><pl>:tiɣawsiwin
 tafsut<n><f><sg>:tafsut
 itri<n><m><sg>:itri
+itri<n><m><pl>:itran
 aberkan<n><m><pl>:iberkanen
 adlis<n><m><sg>:adlis
 adlis<n><m><pl>:idlisen
