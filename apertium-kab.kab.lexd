@@ -81993,3 +81993,89 @@ tadyant<n><f><sg><ann>:<EA>tadyant
 aḍad<n><m><sg><ann>:<EA>aḍad
 aḍu<n><m><sg><ann>:<WA>aḍu
 ifadden<n><m><pl><ann>:<EA>ifadden
+
+ttxil<prt>:ttxil-k
+ih<ij>:ih
+qrib<adv>:qrib
+acuɣer<adv><itg>:acuɣer
+acuɣeṛ<adv><itg>:acuɣeṛ
+tikwal<adv>:tikwal
+wakka<adv>:wakka
+bezzaf<adv>:bezzaf
+ass-a<adv>:ass-a
+imir-a<adv>:imir-a
+imir-n<adv>:imir-n
+weḥd<adv>:weḥd-i
+weḥd<adv>:weḥd-k
+weḥd<adv>:weḥd-m
+weḥd<adv>:weḥd-s
+weḥd<adv>:weḥd-nneɣ
+weḥd<adv>:weḥd-nwen
+weḥd<adv>:weḥd-nsen
+weḥd<adv>:weḥd-nsent
+war<pr>:war
+ɣur<pr><px><p1><sg>:ɣur-i
+ɣur<pr><px><p2><sg><m>:ɣur-k
+ɣur<pr><px><p2><sg><f>:ɣur-m
+ɣur<pr><px><p3><sg>:ɣur-s
+ɣur<pr><px><p1><pl>:ɣur-nneɣ
+ɣur<pr><px><p2><pl><m>:ɣur-nwen
+ɣur<pr><px><p2><pl><f>:ɣur-nkent
+ɣur<pr><px><p3><pl><m>:ɣur-nsen
+ɣur<pr><px><p3><pl><f>:ɣur-nsent
+deg<pr><px><p1><sg>:deg-i
+deg<pr><px><p2><sg><m>:deg-k
+deg<pr><px><p2><sg><f>:deg-m
+deg<pr><px><p3><sg>:deg-s
+deg<pr><px><p1><pl>:deg-nneɣ
+deg<pr><px><p2><pl><m>:deg-nwen
+deg<pr><px><p2><pl><f>:deg-nkent
+deg<pr><px><p3><pl><m>:deg-nsen
+deg<pr><px><p3><pl><f>:deg-nsent
+iteddun<n><m><pl>:iteddun
+yigerdan<n><m><pl>:yigerdan
+warrac<n><m><pl>:warrac
+iselman<n><m><pl>:iselman
+tawwurt<n><f><sg><dem>:tawwurt-nni
+annect-a<prn><dem>:annect-a
+annect-nni<prn><dem>:annect-nni
+0<num>:0
+1<num>:1
+2<num>:2
+3<num>:3
+4<num>:4
+5<num>:5
+6<num>:6
+7<num>:7
+8<num>:8
+9<num>:9
+10<num>:10
+20<num>:20
+100<num>:100
+1000<num>:1000
+
+PATTERNS # Dir/LR
+Proclit # Dir/LR
+
+LEXICON Proclit # Dir/LR
+yi<prn><obj><p1><sg>:yi # Dir/LR
+aɣ<prn><obj><p1><pl>:aɣ # Dir/LR
+yaɣ<prn><obj><p1><pl>:yaɣ # Dir/LR
+k<prn><obj><p2><sg><m>:k # Dir/LR
+kem<prn><obj><p2><sg><f>:kem # Dir/LR
+ken<prn><obj><p2><pl><m>:ken # Dir/LR
+kent<prn><obj><p2><pl><f>:kent # Dir/LR
+t<prn><obj><p3><sg><m>:t # Dir/LR
+tt<prn><obj><p3><sg><f>:tt # Dir/LR
+ten<prn><obj><p3><pl><m>:ten # Dir/LR
+tent<prn><obj><p3><pl><f>:tent # Dir/LR
+yi<prn><iobj><p1><sg>:yi # Dir/LR
+aɣ<prn><iobj><p1><pl>:aɣ # Dir/LR
+ak<prn><iobj><p2><sg><m>:ak # Dir/LR
+am<prn><iobj><p2><sg><f>:am # Dir/LR
+awen<prn><iobj><p2><pl><m>:awen # Dir/LR
+awent<prn><iobj><p2><pl><f>:awent # Dir/LR
+as<prn><iobj><p3><sg>:as # Dir/LR
+s<prn><iobj><p3><sg>:s # Dir/LR
+asen<prn><iobj><p3><pl><m>:asen # Dir/LR
+asent<prn><iobj><p3><pl><f>:asent # Dir/LR
