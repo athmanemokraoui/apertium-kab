@@ -224,10 +224,7 @@ bɣut	bɣu<vblex><imp><p2><pl><m>
 bɣuɣ	bɣu<vblex><prs><p1><sg>
 ibeqqu	bɣu<vblex><impf>
 ibeqqun	bɣu<vblex><impf>
-ibɣa	bɣu<vblex><past><p3><sg><m>
 ibɣan	bɣu<vblex><pprs><past>
-ibɣi	bɣu<vblex><neg><p3><sg><m>
-ibɣu	bɣu<vblex><prs><p3><sg><m>
 ibɣun	bɣu<vblex><pprs><prs>
 ili	ili<vblex><imp><p2><sg>
 ilimt	ili<vblex><imp><p2><pl><f>
@@ -235,17 +232,12 @@ ilin	ili<vblex><prs><p3><pl><m>
 ilint	ili<vblex><prs><p3><pl><f>
 ilit	ili<vblex><imp><p2><pl><m>
 iliɣ	ili<vblex><prs><p1><sg>
-illa	ili<vblex><past><p3><sg><m>
 illan	ili<vblex><pprs><past>
 illi	ili<vblex><neg><p3><sg><m>
-illi	ili<vblex><past><p3><sg><m>
-illi	ili<vblex><prs><p3><sg><m>
 illin	ili<vblex><pprs><past>
 illin	ili<vblex><pprs><prs>
 ini	ini<vblex><imp><p2><sg>
 ini	ini<vblex><neg><p3><sg><m>
-ini	ini<vblex><past><p3><sg><m>
-ini	ini<vblex><prs><p3><sg><m>
 inimt	ini<vblex><imp><p2><pl><f>
 inin	ini<vblex><pprs><past>
 inin	ini<vblex><pprs><prs>
@@ -253,7 +245,6 @@ inin	ini<vblex><prs><p3><pl><m>
 inint	ini<vblex><prs><p3><pl><f>
 init	ini<vblex><imp><p2><pl><m>
 iniɣ	ini<vblex><prs><p1><sg>
-inna	ini<vblex><past><p3><sg><m>
 innan	ini<vblex><pprs><past>
 inni	ini<vblex><neg><p3><sg><m>
 iqqar	ini<vblex><impf>
@@ -268,18 +259,15 @@ ittnay	ni<vblex><impf>
 ittnayen	ni<vblex><impf>
 llan	ili<vblex><past><p3><pl><m>
 llant	ili<vblex><past><p3><pl><f>
-lli	ili<vblex><imp><p2><sg>
 llimt	ili<vblex><imp><p2><pl><f>
 llin	ili<vblex><neg><p3><pl><m>
 llin	ili<vblex><past><p3><pl><m>
-llin	ili<vblex><prs><p3><pl><m>
 llint	ili<vblex><neg><p3><pl><f>
 llint	ili<vblex><past><p3><pl><f>
 llint	ili<vblex><prs><p3><pl><f>
 llit	ili<vblex><imp><p2><pl><m>
 lliɣ	ili<vblex><neg><p1><sg>
 lliɣ	ili<vblex><past><p1><sg>
-lliɣ	ili<vblex><prs><p1><sg>
 nbeqqu	bɣu<vblex><impf>
 nebɣa	bɣu<vblex><past><p1><pl>
 nebɣi	bɣu<vblex><neg><p1><pl>
@@ -289,7 +277,6 @@ nella	ili<vblex><past><p1><pl>
 nelli	ili<vblex><neg><p1><pl>
 nelli	ili<vblex><past><p1><pl>
 nelli	ili<vblex><pprs><neg>
-nelli	ili<vblex><prs><p1><pl>
 nenna	ini<vblex><past><p1><pl>
 nenni	ini<vblex><neg><p1><pl>
 nenni	ini<vblex><pprs><neg>
@@ -346,8 +333,6 @@ tellam	ili<vblex><past><p2><pl><m>
 tellamt	ili<vblex><past><p2><pl><f>
 telli	ili<vblex><impf>
 telli	ili<vblex><neg><p3><sg><f>
-telli	ili<vblex><past><p3><sg><f>
-telli	ili<vblex><prs><p3><sg><f>
 tellim	ili<vblex><neg><p2><pl><m>
 tellim	ili<vblex><past><p2><pl><m>
 tellim	ili<vblex><prs><p2><pl><m>
@@ -361,7 +346,6 @@ tellit	ili<vblex><impf>
 telliɣ	ili<vblex><impf>
 telliḍ	ili<vblex><neg><p2><sg>
 telliḍ	ili<vblex><past><p2><sg>
-telliḍ	ili<vblex><prs><p2><sg>
 tenna	ini<vblex><past><p3><sg><f>
 tennam	ini<vblex><past><p2><pl><m>
 tennamt	ini<vblex><past><p2><pl><f>
@@ -436,8 +420,6 @@ yebɣun	bɣu<vblex><pprs><prs>
 yella	ili<vblex><past><p3><sg><m>
 yellan	ili<vblex><pprs><past>
 yelli	ili<vblex><neg><p3><sg><m>
-yelli	ili<vblex><past><p3><sg><m>
-yelli	ili<vblex><prs><p3><sg><m>
 yellin	ili<vblex><pprs><past>
 yellin	ili<vblex><pprs><prs>
 yenna	ini<vblex><past><p3><sg><m>
@@ -10246,7 +10228,6 @@ zemremt	zmer<vblex><imp><p2><pl><f>
 zemreɣ	zmer<vblex><prs><p1><sg>
 tzemreḍ	zmer<vblex><prs><p2><sg>
 yezmer	zmer<vblex><prs><p3><sg><m>
-izmer	zmer<vblex><prs><p3><sg><m>
 tezmer	zmer<vblex><prs><p3><sg><f>
 nezmer	zmer<vblex><prs><p1><pl>
 tzemrem	zmer<vblex><prs><p2><pl><m>
@@ -10266,7 +10247,6 @@ zemrent	zmer<vblex><past><p3><pl><f>
 zmireɣ	zmer<vblex><neg><p1><sg>
 tezmireḍ	zmer<vblex><neg><p2><sg>
 yezmir	zmer<vblex><neg><p3><sg><m>
-izmir	zmer<vblex><neg><p3><sg><m>
 tezmir	zmer<vblex><neg><p3><sg><f>
 nezmir	zmer<vblex><neg><p1><pl>
 tezmirem	zmer<vblex><neg><p2><pl><m>
@@ -10423,7 +10403,6 @@ ffɣent	ffeɣ<vblex><prs><p3><pl><f>
 ffɣeɣ	ffeɣ<vblex><past><p1><sg>
 teffɣeḍ	ffeɣ<vblex><past><p2><sg>
 yeffeɣ	ffeɣ<vblex><past><p3><sg><m>
-iffeɣ	ffeɣ<vblex><past><p3><sg><m>
 teffeɣ	ffeɣ<vblex><past><p3><sg><f>
 neffeɣ	ffeɣ<vblex><past><p1><pl>
 teffɣem	ffeɣ<vblex><past><p2><pl><m>
@@ -10537,7 +10516,6 @@ zedɣemt	zdeɣ<vblex><imp><p2><pl><f>
 zedɣeɣ	zdeɣ<vblex><prs><p1><sg>
 tzedɣeḍ	zdeɣ<vblex><prs><p2><sg>
 yezdeɣ	zdeɣ<vblex><prs><p3><sg><m>
-izdeɣ	zdeɣ<vblex><prs><p3><sg><m>
 tezdeɣ	zdeɣ<vblex><prs><p3><sg><f>
 nezdeɣ	zdeɣ<vblex><prs><p1><pl>
 tzedɣem	zdeɣ<vblex><prs><p2><pl><m>
@@ -10547,7 +10525,6 @@ zedɣent	zdeɣ<vblex><prs><p3><pl><f>
 zedɣeɣ	zdeɣ<vblex><past><p1><sg>
 tzedɣeḍ	zdeɣ<vblex><past><p2><sg>
 yezdeɣ	zdeɣ<vblex><past><p3><sg><m>
-izdeɣ	zdeɣ<vblex><past><p3><sg><m>
 tezdeɣ	zdeɣ<vblex><past><p3><sg><f>
 nezdeɣ	zdeɣ<vblex><past><p1><pl>
 tzedɣem	zdeɣ<vblex><past><p2><pl><m>
