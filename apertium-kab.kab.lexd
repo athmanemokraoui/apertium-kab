@@ -847,7 +847,7 @@ ldi<vblex><prs><p3><pl><f>:ldint
 ldi<vblex><past><p1><sg>:ldiɣ
 ldi<vblex><past><p2><sg>:teldiḍ
 ldi<vblex><past><p3><sg><m>:yeldi
-ldi<vblex><past><p3><sg><m>:ildi
+ldi<vblex><past><p3><sg><m>:ildi # Dir/LR
 ldi<vblex><past><p3><sg><f>:teldi
 ldi<vblex><past><p1><pl>:neldi
 ldi<vblex><past><p2><pl><m>:teldim
@@ -1524,7 +1524,7 @@ err<vblex><pprs><past>:yerran
 err<vblex><pprs><past>:irran
 err<vblex><pprs><neg>:nerri
 efk<vblex><imp><p2><sg>:efk
-efk<vblex><imp><p2><sg>:fek
+efk<vblex><imp><p2><sg>:fek # Dir/LR
 efk<vblex><imp><p2><pl><m>:fket
 efk<vblex><imp><p2><pl><f>:fkemt
 efk<vblex><prs><p1><sg>:fkeɣ
@@ -1603,7 +1603,7 @@ eg<vblex><imp><p2><pl><f>:gemt
 eg<vblex><prs><p1><sg>:geɣ
 eg<vblex><prs><p2><sg>:tgeḍ
 eg<vblex><prs><p3><sg><m>:yeg
-eg<vblex><prs><p3><sg><m>:ig
+eg<vblex><prs><p3><sg><m>:ig # Dir/LR
 eg<vblex><prs><p3><sg><f>:teg
 eg<vblex><prs><p1><pl>:neg
 eg<vblex><prs><p2><pl><m>:tgem
@@ -1612,7 +1612,7 @@ eg<vblex><prs><p3><pl><m>:gen
 eg<vblex><prs><p3><pl><f>:gent
 eg<vblex><past><p1><sg>:giɣ
 eg<vblex><past><p2><sg>:tgiḍ
-eg<vblex><past><p3><sg><m>:iga
+eg<vblex><past><p3><sg><m>:iga # Dir/LR
 eg<vblex><past><p3><sg><f>:tga
 eg<vblex><past><p1><pl>:nga
 eg<vblex><past><p2><pl><m>:tgam
@@ -2107,7 +2107,7 @@ bdu<vblex><prs><p3><pl><f>:bdunt
 bdu<vblex><past><p1><sg>:bdiɣ
 bdu<vblex><past><p2><sg>:tebdiḍ
 bdu<vblex><past><p3><sg><m>:yebda
-bdu<vblex><past><p3><sg><m>:ibda
+bdu<vblex><past><p3><sg><m>:ibda # Dir/LR
 bdu<vblex><past><p3><sg><f>:tebda
 bdu<vblex><past><p1><pl>:nebda
 bdu<vblex><past><p2><pl><m>:tebdam
@@ -2177,7 +2177,7 @@ sew<vblex><prs><p3><pl><f>:swent
 sew<vblex><past><p1><sg>:swiɣ
 sew<vblex><past><p2><sg>:teswiḍ
 sew<vblex><past><p3><sg><m>:yeswa
-sew<vblex><past><p3><sg><m>:iswa
+sew<vblex><past><p3><sg><m>:iswa # Dir/LR
 sew<vblex><past><p3><sg><f>:teswa
 sew<vblex><past><p1><pl>:neswa
 sew<vblex><past><p2><pl><m>:teswam
@@ -2419,7 +2419,7 @@ kcem<vblex><imp><p2><pl><f>:kecmemt
 kcem<vblex><prs><p1><sg>:kecmeɣ
 kcem<vblex><prs><p2><sg>:tkecmeḍ
 kcem<vblex><prs><p3><sg><m>:yekcem
-kcem<vblex><prs><p3><sg><m>:ikcem
+kcem<vblex><prs><p3><sg><m>:ikcem # Dir/LR
 kcem<vblex><prs><p3><sg><f>:tekcem
 kcem<vblex><prs><p1><pl>:nekcem
 kcem<vblex><prs><p2><pl><m>:tkecmem
@@ -2429,7 +2429,7 @@ kcem<vblex><prs><p3><pl><f>:kecment
 kcem<vblex><past><p1><sg>:kecmeɣ
 kcem<vblex><past><p2><sg>:tkecmeḍ
 kcem<vblex><past><p3><sg><m>:yekcem
-kcem<vblex><past><p3><sg><m>:ikcem
+kcem<vblex><past><p3><sg><m>:ikcem # Dir/LR
 kcem<vblex><past><p3><sg><f>:tekcem
 kcem<vblex><past><p1><pl>:nekcem
 kcem<vblex><past><p2><pl><m>:tkecmem
@@ -2503,7 +2503,7 @@ kker<vblex><pprs><neg>:nekkir
 ḍru<vblex><past><p1><sg>:ḍriɣ
 ḍru<vblex><past><p2><sg>:teḍriḍ
 ḍru<vblex><past><p3><sg><m>:yeḍra
-ḍru<vblex><past><p3><sg><m>:iḍra
+ḍru<vblex><past><p3><sg><m>:iḍra # Dir/LR
 ḍru<vblex><past><p3><sg><f>:teḍra
 ḍru<vblex><past><p1><pl>:neḍra
 ḍru<vblex><past><p2><pl><m>:teḍram
@@ -2615,7 +2615,7 @@ swu<vblex><prs><p3><pl><f>:swunt
 swu<vblex><past><p1><sg>:swiɣ
 swu<vblex><past><p2><sg>:teswiḍ
 swu<vblex><past><p3><sg><m>:yeswa
-swu<vblex><past><p3><sg><m>:iswa
+swu<vblex><past><p3><sg><m>:iswa # Dir/LR
 swu<vblex><past><p3><sg><f>:teswa
 swu<vblex><past><p1><pl>:neswa
 swu<vblex><past><p2><pl><m>:teswam
@@ -3093,10 +3093,10 @@ bɣu<vblex><imp><p2><pl><m>:bɣut
 bɣu<vblex><prs><p1><sg>:bɣuɣ
 bɣu<vblex><impf>:ibeqqu
 bɣu<vblex><impf>:ibeqqun
-bɣu<vblex><past><p3><sg><m>:ibɣa
+bɣu<vblex><past><p3><sg><m>:ibɣa # Dir/LR
 bɣu<vblex><pprs><past>:ibɣan
-bɣu<vblex><neg><p3><sg><m>:ibɣi
-bɣu<vblex><prs><p3><sg><m>:ibɣu
+bɣu<vblex><neg><p3><sg><m>:ibɣi # Dir/LR
+bɣu<vblex><prs><p3><sg><m>:ibɣu # Dir/LR
 bɣu<vblex><pprs><prs>:ibɣun
 ili<vblex><imp><p2><sg>:ili
 ili<vblex><imp><p2><pl><f>:ilimt
@@ -13426,7 +13426,7 @@ zdeɣ<vblex><imp><p2><pl><f>:zedɣemt # live
 zdeɣ<vblex><prs><p1><sg>:zedɣeɣ # live
 zdeɣ<vblex><prs><p2><sg>:tzedɣeḍ # live
 zdeɣ<vblex><prs><p3><sg><m>:yezdeɣ # live
-zdeɣ<vblex><prs><p3><sg><m>:izdeɣ # live
+zdeɣ<vblex><prs><p3><sg><m>:izdeɣ # live Dir/LR
 zdeɣ<vblex><prs><p3><sg><f>:tezdeɣ # live
 zdeɣ<vblex><prs><p1><pl>:nezdeɣ # live
 zdeɣ<vblex><prs><p2><pl><m>:tzedɣem # live
@@ -13436,7 +13436,7 @@ zdeɣ<vblex><prs><p3><pl><f>:zedɣent # live
 zdeɣ<vblex><past><p1><sg>:zedɣeɣ # live
 zdeɣ<vblex><past><p2><sg>:tzedɣeḍ # live
 zdeɣ<vblex><past><p3><sg><m>:yezdeɣ # live
-zdeɣ<vblex><past><p3><sg><m>:izdeɣ # live
+zdeɣ<vblex><past><p3><sg><m>:izdeɣ # live Dir/LR
 zdeɣ<vblex><past><p3><sg><f>:tezdeɣ # live
 zdeɣ<vblex><past><p1><pl>:nezdeɣ # live
 zdeɣ<vblex><past><p2><pl><m>:tzedɣem # live
@@ -14313,7 +14313,7 @@ bdu<vblex><past><p2><sg>:tebdiḍ
 bdu<vblex><past><p3><pl><f>:bdant
 bdu<vblex><past><p3><pl><m>:bdan
 bdu<vblex><past><p3><sg><f>:tebda
-bdu<vblex><past><p3><sg><m>:ibda
+bdu<vblex><past><p3><sg><m>:ibda # Dir/LR
 bdu<vblex><past><p3><sg><m>:yebda
 bdu<vblex><pprs><neg>:nebdi
 bdu<vblex><pprs><past>:ibdan
@@ -14423,7 +14423,7 @@ bɣu<vblex><neg><p2><sg>:tebɣiḍ
 bɣu<vblex><neg><p3><pl><f>:bɣint
 bɣu<vblex><neg><p3><pl><m>:bɣin
 bɣu<vblex><neg><p3><sg><f>:tebɣi
-bɣu<vblex><neg><p3><sg><m>:ibɣi
+bɣu<vblex><neg><p3><sg><m>:ibɣi # Dir/LR
 bɣu<vblex><neg><p3><sg><m>:yebɣi
 bɣu<vblex><past><p1><pl>:nebɣa
 bɣu<vblex><past><p1><sg>:bɣiɣ
@@ -14433,7 +14433,7 @@ bɣu<vblex><past><p2><sg>:tebɣiḍ
 bɣu<vblex><past><p3><pl><f>:bɣant
 bɣu<vblex><past><p3><pl><m>:bɣan
 bɣu<vblex><past><p3><sg><f>:tebɣa
-bɣu<vblex><past><p3><sg><m>:ibɣa
+bɣu<vblex><past><p3><sg><m>:ibɣa # Dir/LR
 bɣu<vblex><past><p3><sg><m>:yebɣa
 bɣu<vblex><pprs><neg>:nebɣi
 bɣu<vblex><pprs><past>:ibɣan
@@ -14448,7 +14448,7 @@ bɣu<vblex><prs><p2><sg>:tebɣuḍ
 bɣu<vblex><prs><p3><pl><f>:bɣunt
 bɣu<vblex><prs><p3><pl><m>:bɣun
 bɣu<vblex><prs><p3><sg><f>:tebɣu
-bɣu<vblex><prs><p3><sg><m>:ibɣu
+bɣu<vblex><prs><p3><sg><m>:ibɣu # Dir/LR
 bɣu<vblex><prs><p3><sg><m>:yebɣu
 cfu<vblex><imp><p2><pl><f>:cfumt
 cfu<vblex><imp><p2><pl><m>:cfut
@@ -14562,7 +14562,7 @@ ddu<vblex><prs><p3><sg><m>:yeddu
 efk<vblex><imp><p2><pl><f>:fkemt
 efk<vblex><imp><p2><pl><m>:fket
 efk<vblex><imp><p2><sg>:efk
-efk<vblex><imp><p2><sg>:fek
+efk<vblex><imp><p2><sg>:fek # Dir/LR
 efk<vblex><neg><p1><pl>:nefki
 efk<vblex><neg><p1><sg>:fkiɣ
 efk<vblex><neg><p2><pl><f>:tefkimt
@@ -14620,7 +14620,7 @@ eg<vblex><past><p2><sg>:tgiḍ
 eg<vblex><past><p3><pl><f>:gant
 eg<vblex><past><p3><pl><m>:gan
 eg<vblex><past><p3><sg><f>:tga
-eg<vblex><past><p3><sg><m>:iga
+eg<vblex><past><p3><sg><m>:iga # Dir/LR
 eg<vblex><pprs><neg>:nga
 eg<vblex><pprs><past>:igan
 eg<vblex><pprs><prs>:igen
@@ -14632,7 +14632,7 @@ eg<vblex><prs><p2><sg>:tgeḍ
 eg<vblex><prs><p3><pl><f>:gent
 eg<vblex><prs><p3><pl><m>:gen
 eg<vblex><prs><p3><sg><f>:teg
-eg<vblex><prs><p3><sg><m>:ig
+eg<vblex><prs><p3><sg><m>:ig # Dir/LR
 eg<vblex><prs><p3><sg><m>:yeg
 ekk<vblex><imp><p2><pl><f>:kkemt
 ekk<vblex><imp><p2><pl><m>:kket
@@ -15304,7 +15304,7 @@ kcem<vblex><past><p2><sg>:tkecmeḍ
 kcem<vblex><past><p3><pl><f>:kecment
 kcem<vblex><past><p3><pl><m>:kecmen
 kcem<vblex><past><p3><sg><f>:tekcem
-kcem<vblex><past><p3><sg><m>:ikcem
+kcem<vblex><past><p3><sg><m>:ikcem # Dir/LR
 kcem<vblex><past><p3><sg><m>:yekcem
 kcem<vblex><pprs><neg>:nekcim
 kcem<vblex><pprs><past>:ikecmen
@@ -15317,7 +15317,7 @@ kcem<vblex><prs><p2><sg>:tkecmeḍ
 kcem<vblex><prs><p3><pl><f>:kecment
 kcem<vblex><prs><p3><pl><m>:kecmen
 kcem<vblex><prs><p3><sg><f>:tekcem
-kcem<vblex><prs><p3><sg><m>:ikcem
+kcem<vblex><prs><p3><sg><m>:ikcem # Dir/LR
 kcem<vblex><prs><p3><sg><m>:yekcem
 kemmel<vblex><imp><p2><pl><f>:kemmlemt
 kemmel<vblex><imp><p2><pl><m>:kemmlet
@@ -15486,7 +15486,7 @@ ldi<vblex><past><p2><sg>:teldiḍ
 ldi<vblex><past><p3><pl><f>:ldint
 ldi<vblex><past><p3><pl><m>:ldin
 ldi<vblex><past><p3><sg><f>:teldi
-ldi<vblex><past><p3><sg><m>:ildi
+ldi<vblex><past><p3><sg><m>:ildi # Dir/LR
 ldi<vblex><past><p3><sg><m>:yeldi
 ldi<vblex><pprs><neg>:neldi
 ldi<vblex><pprs><past>:ildin
@@ -16212,7 +16212,7 @@ sew<vblex><past><p2><sg>:teswiḍ
 sew<vblex><past><p3><pl><f>:swant
 sew<vblex><past><p3><pl><m>:swan
 sew<vblex><past><p3><sg><f>:teswa
-sew<vblex><past><p3><sg><m>:iswa
+sew<vblex><past><p3><sg><m>:iswa # Dir/LR
 sew<vblex><past><p3><sg><m>:yeswa
 sew<vblex><pprs><neg>:neswi
 sew<vblex><pprs><past>:iswan
@@ -16363,7 +16363,7 @@ swu<vblex><past><p2><sg>:teswiḍ
 swu<vblex><past><p3><pl><f>:swant
 swu<vblex><past><p3><pl><m>:swan
 swu<vblex><past><p3><sg><f>:teswa
-swu<vblex><past><p3><sg><m>:iswa
+swu<vblex><past><p3><sg><m>:iswa # Dir/LR
 swu<vblex><past><p3><sg><m>:yeswa
 swu<vblex><pprs><neg>:neswi
 swu<vblex><pprs><past>:iswan
@@ -16673,7 +16673,7 @@ zdeɣ<vblex><past><p2><sg>:tzedɣeḍ
 zdeɣ<vblex><past><p3><pl><f>:zedɣent
 zdeɣ<vblex><past><p3><pl><m>:zedɣen
 zdeɣ<vblex><past><p3><sg><f>:tezdeɣ
-zdeɣ<vblex><past><p3><sg><m>:izdeɣ
+zdeɣ<vblex><past><p3><sg><m>:izdeɣ # Dir/LR
 zdeɣ<vblex><past><p3><sg><m>:yezdeɣ
 zdeɣ<vblex><prs><p1><pl>:nezdeɣ
 zdeɣ<vblex><prs><p1><sg>:zedɣeɣ
@@ -16683,7 +16683,7 @@ zdeɣ<vblex><prs><p2><sg>:tzedɣeḍ
 zdeɣ<vblex><prs><p3><pl><f>:zedɣent
 zdeɣ<vblex><prs><p3><pl><m>:zedɣen
 zdeɣ<vblex><prs><p3><sg><f>:tezdeɣ
-zdeɣ<vblex><prs><p3><sg><m>:izdeɣ
+zdeɣ<vblex><prs><p3><sg><m>:izdeɣ # Dir/LR
 zdeɣ<vblex><prs><p3><sg><m>:yezdeɣ
 zmer<vblex><imp><p2><pl><f>:zemremt
 zmer<vblex><imp><p2><pl><m>:zemret
@@ -17032,7 +17032,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ḍru<vblex><past><p3><pl><f>:ḍrant
 ḍru<vblex><past><p3><pl><m>:ḍran
 ḍru<vblex><past><p3><sg><f>:teḍra
-ḍru<vblex><past><p3><sg><m>:iḍra
+ḍru<vblex><past><p3><sg><m>:iḍra # Dir/LR
 ḍru<vblex><past><p3><sg><m>:yeḍra
 ḍru<vblex><pprs><neg>:neḍri
 ḍru<vblex><pprs><past>:iḍran
