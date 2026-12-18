@@ -3,6 +3,7 @@
 # (free state is unmarked). Lines marked Dir/LR are analysed, not generated.
 
 PATTERNS
+Greetings
 Punctuation
 Unreviewed
 Verbes
@@ -82082,3 +82083,8 @@ as<prn><iobj><p3><sg>:as # Dir/LR
 s<prn><iobj><p3><sg>:s # Dir/LR
 asen<prn><iobj><p3><pl><m>:asen # Dir/LR
 asent<prn><iobj><p3><pl><f>:asent # Dir/LR
+
+LEXICON Greetings
+ṣṣbaḥ\ lxiṛ<ij>:ṣṣbaḥ\ lxiṛ
+ṣṣbaḥ\ lxir<ij>:ṣṣbaḥ\ lxir # Dir/LR
+azul<ij>:azul
