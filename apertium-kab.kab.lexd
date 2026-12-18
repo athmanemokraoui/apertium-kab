@@ -1612,7 +1612,7 @@ eg<vblex><prs><p3><pl><m>:gen
 eg<vblex><prs><p3><pl><f>:gent
 eg<vblex><past><p1><sg>:giɣ
 eg<vblex><past><p2><sg>:tgiḍ
-eg<vblex><past><p3><sg><m>:iga # Dir/LR
+eg<vblex><past><p3><sg><m>:iga
 eg<vblex><past><p3><sg><f>:tga
 eg<vblex><past><p1><pl>:nga
 eg<vblex><past><p2><pl><m>:tgam
@@ -14620,7 +14620,7 @@ eg<vblex><past><p2><sg>:tgiḍ
 eg<vblex><past><p3><pl><f>:gant
 eg<vblex><past><p3><pl><m>:gan
 eg<vblex><past><p3><sg><f>:tga
-eg<vblex><past><p3><sg><m>:iga # Dir/LR
+eg<vblex><past><p3><sg><m>:iga
 eg<vblex><pprs><neg>:nga
 eg<vblex><pprs><past>:igan
 eg<vblex><pprs><prs>:igen
