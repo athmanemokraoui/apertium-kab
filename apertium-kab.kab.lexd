@@ -791,7 +791,7 @@ cukk<vblex><pprs><prs>:icukken
 cukk<vblex><pprs><past>:icukken
 cukk<vblex><pprs><neg>:ncukk
 els<vblex><imp><p2><sg>:els
-els<vblex><imp><p2><sg>:les
+els<vblex><imp><p2><sg>:les # Dir/LR
 els<vblex><imp><p2><pl><m>:lset
 els<vblex><imp><p2><pl><f>:lsemt
 els<vblex><prs><p1><sg>:lseɣ
@@ -837,7 +837,7 @@ ldi<vblex><imp><p2><pl><f>:ldimt
 ldi<vblex><prs><p1><sg>:ldiɣ
 ldi<vblex><prs><p2><sg>:teldiḍ
 ldi<vblex><prs><p3><sg><m>:yeldi
-ldi<vblex><prs><p3><sg><m>:ildi
+ldi<vblex><prs><p3><sg><m>:ildi # Dir/LR
 ldi<vblex><prs><p3><sg><f>:teldi
 ldi<vblex><prs><p1><pl>:neldi
 ldi<vblex><prs><p2><pl><m>:teldim
@@ -857,7 +857,7 @@ ldi<vblex><past><p3><pl><f>:ldint
 ldi<vblex><neg><p1><sg>:ldiɣ
 ldi<vblex><neg><p2><sg>:teldiḍ
 ldi<vblex><neg><p3><sg><m>:yeldi
-ldi<vblex><neg><p3><sg><m>:ildi
+ldi<vblex><neg><p3><sg><m>:ildi # Dir/LR
 ldi<vblex><neg><p3><sg><f>:teldi
 ldi<vblex><neg><p1><pl>:neldi
 ldi<vblex><neg><p2><pl><m>:teldim
@@ -1679,7 +1679,7 @@ ečč<vblex><prs><p3><pl><f>:ččent
 ečč<vblex><past><p1><sg>:ččiɣ
 ečč<vblex><past><p2><sg>:teččiḍ
 ečč<vblex><past><p3><sg><m>:yečča
-ečč<vblex><past><p3><sg><m>:ičča
+ečč<vblex><past><p3><sg><m>:ičča # Dir/LR
 ečč<vblex><past><p3><sg><f>:tečča
 ečč<vblex><past><p1><pl>:nečča
 ečč<vblex><past><p2><pl><m>:teččam
@@ -1726,7 +1726,7 @@ issin<vblex><past><p3><pl><f>:ssnent
 issin<vblex><neg><p1><sg>:ssineɣ
 issin<vblex><neg><p2><sg>:tessineḍ
 issin<vblex><neg><p3><sg><m>:yessin
-issin<vblex><neg><p3><sg><m>:issin
+issin<vblex><neg><p3><sg><m>:issin # Dir/LR
 issin<vblex><neg><p3><sg><f>:tessin
 issin<vblex><neg><p1><pl>:nessin
 issin<vblex><neg><p2><pl><m>:tessinem
@@ -2097,7 +2097,7 @@ bdu<vblex><imp><p2><pl><f>:bdumt
 bdu<vblex><prs><p1><sg>:bduɣ
 bdu<vblex><prs><p2><sg>:tebduḍ
 bdu<vblex><prs><p3><sg><m>:yebdu
-bdu<vblex><prs><p3><sg><m>:ibdu
+bdu<vblex><prs><p3><sg><m>:ibdu # Dir/LR
 bdu<vblex><prs><p3><sg><f>:tebdu
 bdu<vblex><prs><p1><pl>:nebdu
 bdu<vblex><prs><p2><pl><m>:tebdum
@@ -2531,7 +2531,7 @@ kker<vblex><pprs><neg>:nekkir
 ɣli<vblex><prs><p1><sg>:ɣliɣ
 ɣli<vblex><prs><p2><sg>:teɣliḍ
 ɣli<vblex><prs><p3><sg><m>:yeɣli
-ɣli<vblex><prs><p3><sg><m>:iɣli
+ɣli<vblex><prs><p3><sg><m>:iɣli # Dir/LR
 ɣli<vblex><prs><p3><sg><f>:teɣli
 ɣli<vblex><prs><p1><pl>:neɣli
 ɣli<vblex><prs><p2><pl><m>:teɣlim
@@ -2541,7 +2541,7 @@ kker<vblex><pprs><neg>:nekkir
 ɣli<vblex><past><p1><sg>:ɣliɣ
 ɣli<vblex><past><p2><sg>:teɣliḍ
 ɣli<vblex><past><p3><sg><m>:yeɣli
-ɣli<vblex><past><p3><sg><m>:iɣli
+ɣli<vblex><past><p3><sg><m>:iɣli # Dir/LR
 ɣli<vblex><past><p3><sg><f>:teɣli
 ɣli<vblex><past><p1><pl>:neɣli
 ɣli<vblex><past><p2><pl><m>:teɣlim
@@ -2551,7 +2551,7 @@ kker<vblex><pprs><neg>:nekkir
 ɣli<vblex><neg><p1><sg>:ɣliɣ
 ɣli<vblex><neg><p2><sg>:teɣliḍ
 ɣli<vblex><neg><p3><sg><m>:yeɣli
-ɣli<vblex><neg><p3><sg><m>:iɣli
+ɣli<vblex><neg><p3><sg><m>:iɣli # Dir/LR
 ɣli<vblex><neg><p3><sg><f>:teɣli
 ɣli<vblex><neg><p1><pl>:neɣli
 ɣli<vblex><neg><p2><pl><m>:teɣlim
@@ -2681,7 +2681,7 @@ ssiwel<vblex><pprs><neg>:nessawel
 ɛreḍ<vblex><prs><p1><sg>:ɛerḍeɣ
 ɛreḍ<vblex><prs><p2><sg>:tɛerḍeḍ
 ɛreḍ<vblex><prs><p3><sg><m>:yeɛreḍ
-ɛreḍ<vblex><prs><p3><sg><m>:iɛreḍ
+ɛreḍ<vblex><prs><p3><sg><m>:iɛreḍ # Dir/LR
 ɛreḍ<vblex><prs><p3><sg><f>:teɛreḍ
 ɛreḍ<vblex><prs><p1><pl>:neɛreḍ
 ɛreḍ<vblex><prs><p2><pl><m>:tɛerḍem
@@ -2691,7 +2691,7 @@ ssiwel<vblex><pprs><neg>:nessawel
 ɛreḍ<vblex><past><p1><sg>:ɛerḍeɣ
 ɛreḍ<vblex><past><p2><sg>:tɛerḍeḍ
 ɛreḍ<vblex><past><p3><sg><m>:yeɛreḍ
-ɛreḍ<vblex><past><p3><sg><m>:iɛreḍ
+ɛreḍ<vblex><past><p3><sg><m>:iɛreḍ # Dir/LR
 ɛreḍ<vblex><past><p3><sg><f>:teɛreḍ
 ɛreḍ<vblex><past><p1><pl>:neɛreḍ
 ɛreḍ<vblex><past><p2><pl><m>:tɛerḍem
@@ -2789,7 +2789,7 @@ wet<vblex><imp><p2><pl><f>:wtemt
 wet<vblex><prs><p1><sg>:wteɣ
 wet<vblex><prs><p2><sg>:tewteḍ
 wet<vblex><prs><p3><sg><m>:yewt
-wet<vblex><prs><p3><sg><m>:iwet
+wet<vblex><prs><p3><sg><m>:iwet # Dir/LR
 wet<vblex><prs><p3><sg><f>:tewt
 wet<vblex><prs><p3><sg><f>:twet
 wet<vblex><prs><p1><pl>:newt
@@ -2801,7 +2801,7 @@ wet<vblex><prs><p3><pl><f>:wtent
 wet<vblex><past><p1><sg>:wteɣ
 wet<vblex><past><p2><sg>:tewteḍ
 wet<vblex><past><p3><sg><m>:yewt
-wet<vblex><past><p3><sg><m>:iwet
+wet<vblex><past><p3><sg><m>:iwet # Dir/LR
 wet<vblex><past><p3><sg><f>:tewt
 wet<vblex><past><p3><sg><f>:twet
 wet<vblex><past><p1><pl>:newt
@@ -3138,7 +3138,7 @@ ili<vblex><past><p3><pl><f>:llant
 ili<vblex><imp><p2><sg>:lli # Dir/LR
 ili<vblex><imp><p2><pl><f>:llimt
 ili<vblex><neg><p3><pl><m>:llin
-ili<vblex><past><p3><pl><m>:llin
+ili<vblex><past><p3><pl><m>:llin # Dir/LR
 ili<vblex><prs><p3><pl><m>:llin # Dir/LR
 ili<vblex><neg><p3><pl><f>:llint
 ili<vblex><past><p3><pl><f>:llint
@@ -13145,7 +13145,7 @@ zmer<vblex><prs><p3><pl><f>:zemrent # can
 zmer<vblex><past><p1><sg>:zemreɣ # can
 zmer<vblex><past><p2><sg>:tzemreḍ # can
 zmer<vblex><past><p3><sg><m>:yezmer # can
-zmer<vblex><past><p3><sg><m>:izmer # can
+zmer<vblex><past><p3><sg><m>:izmer # can Dir/LR
 zmer<vblex><past><p3><sg><f>:tezmer # can
 zmer<vblex><past><p1><pl>:nezmer # can
 zmer<vblex><past><p2><pl><m>:tzemrem # can
@@ -13217,7 +13217,7 @@ xdem<vblex><imp><p2><pl><f>:xedmemt # work
 xdem<vblex><prs><p1><sg>:xedmeɣ # work
 xdem<vblex><prs><p2><sg>:txedmeḍ # work
 xdem<vblex><prs><p3><sg><m>:yexdem # work
-xdem<vblex><prs><p3><sg><m>:ixdem # work
+xdem<vblex><prs><p3><sg><m>:ixdem # work Dir/LR
 xdem<vblex><prs><p3><sg><f>:texdem # work
 xdem<vblex><prs><p1><pl>:nexdem # work
 xdem<vblex><prs><p2><pl><m>:txedmem # work
@@ -13227,7 +13227,7 @@ xdem<vblex><prs><p3><pl><f>:xedment # work
 xdem<vblex><past><p1><sg>:xedmeɣ # work
 xdem<vblex><past><p2><sg>:txedmeḍ # work
 xdem<vblex><past><p3><sg><m>:yexdem # work
-xdem<vblex><past><p3><sg><m>:ixdem # work
+xdem<vblex><past><p3><sg><m>:ixdem # work Dir/LR
 xdem<vblex><past><p3><sg><f>:texdem # work
 xdem<vblex><past><p1><pl>:nexdem # work
 xdem<vblex><past><p2><pl><m>:txedmem # work
@@ -13259,7 +13259,7 @@ qqim<vblex><imp><p2><pl><f>:qqimemt # stay
 qqim<vblex><prs><p1><sg>:qqimeɣ # stay
 qqim<vblex><prs><p2><sg>:teqqimeḍ # stay
 qqim<vblex><prs><p3><sg><m>:yeqqim # stay
-qqim<vblex><prs><p3><sg><m>:iqqim # stay
+qqim<vblex><prs><p3><sg><m>:iqqim # stay Dir/LR
 qqim<vblex><prs><p3><sg><f>:teqqim # stay
 qqim<vblex><prs><p1><pl>:neqqim # stay
 qqim<vblex><prs><p2><pl><m>:teqqimem # stay
@@ -13269,7 +13269,7 @@ qqim<vblex><prs><p3><pl><f>:qqiment # stay
 qqim<vblex><past><p1><sg>:qqimeɣ # stay
 qqim<vblex><past><p2><sg>:teqqimeḍ # stay
 qqim<vblex><past><p3><sg><m>:yeqqim # stay
-qqim<vblex><past><p3><sg><m>:iqqim # stay
+qqim<vblex><past><p3><sg><m>:iqqim # stay Dir/LR
 qqim<vblex><past><p3><sg><f>:teqqim # stay
 qqim<vblex><past><p1><pl>:neqqim # stay
 qqim<vblex><past><p2><pl><m>:teqqimem # stay
@@ -13279,7 +13279,7 @@ qqim<vblex><past><p3><pl><f>:qqiment # stay
 qqim<vblex><neg><p1><sg>:qqimeɣ # stay
 qqim<vblex><neg><p2><sg>:teqqimeḍ # stay
 qqim<vblex><neg><p3><sg><m>:yeqqim # stay
-qqim<vblex><neg><p3><sg><m>:iqqim # stay
+qqim<vblex><neg><p3><sg><m>:iqqim # stay Dir/LR
 qqim<vblex><neg><p3><sg><f>:teqqim # stay
 qqim<vblex><neg><p1><pl>:neqqim # stay
 qqim<vblex><neg><p2><pl><m>:teqqimem # stay
@@ -13302,7 +13302,7 @@ ffeɣ<vblex><imp><p2><pl><f>:ffɣemt # go out
 ffeɣ<vblex><prs><p1><sg>:ffɣeɣ # go out
 ffeɣ<vblex><prs><p2><sg>:teffɣeḍ # go out
 ffeɣ<vblex><prs><p3><sg><m>:yeffeɣ # go out
-ffeɣ<vblex><prs><p3><sg><m>:iffeɣ # go out
+ffeɣ<vblex><prs><p3><sg><m>:iffeɣ # go out Dir/LR
 ffeɣ<vblex><prs><p3><sg><f>:teffeɣ # go out
 ffeɣ<vblex><prs><p1><pl>:neffeɣ # go out
 ffeɣ<vblex><prs><p2><pl><m>:teffɣem # go out
@@ -13594,7 +13594,7 @@ kkes<vblex><impf><p3><pl><f>:tekksent # remove
 ḥbes<vblex><prs><p1><sg>:ḥebseɣ # stop
 ḥbes<vblex><prs><p2><sg>:tḥebseḍ # stop
 ḥbes<vblex><prs><p3><sg><m>:yeḥbes # stop
-ḥbes<vblex><prs><p3><sg><m>:iḥbes # stop
+ḥbes<vblex><prs><p3><sg><m>:iḥbes # stop Dir/LR
 ḥbes<vblex><prs><p3><sg><f>:teḥbes # stop
 ḥbes<vblex><prs><p1><pl>:neḥbes # stop
 ḥbes<vblex><prs><p2><pl><m>:tḥebsem # stop
@@ -13604,7 +13604,7 @@ kkes<vblex><impf><p3><pl><f>:tekksent # remove
 ḥbes<vblex><past><p1><sg>:ḥebseɣ # stop
 ḥbes<vblex><past><p2><sg>:tḥebseḍ # stop
 ḥbes<vblex><past><p3><sg><m>:yeḥbes # stop
-ḥbes<vblex><past><p3><sg><m>:iḥbes # stop
+ḥbes<vblex><past><p3><sg><m>:iḥbes # stop Dir/LR
 ḥbes<vblex><past><p3><sg><f>:teḥbes # stop
 ḥbes<vblex><past><p1><pl>:neḥbes # stop
 ḥbes<vblex><past><p2><pl><m>:tḥebsem # stop
@@ -14328,7 +14328,7 @@ bdu<vblex><prs><p2><sg>:tebduḍ
 bdu<vblex><prs><p3><pl><f>:bdunt
 bdu<vblex><prs><p3><pl><m>:bdun
 bdu<vblex><prs><p3><sg><f>:tebdu
-bdu<vblex><prs><p3><sg><m>:ibdu
+bdu<vblex><prs><p3><sg><m>:ibdu # Dir/LR
 bdu<vblex><prs><p3><sg><m>:yebdu
 beddel<vblex><imp><p2><pl><f>:beddlemt
 beddel<vblex><imp><p2><pl><m>:beddlet
@@ -14674,7 +14674,7 @@ ekk<vblex><prs><p3><sg><m>:yekk
 els<vblex><imp><p2><pl><f>:lsemt
 els<vblex><imp><p2><pl><m>:lset
 els<vblex><imp><p2><sg>:els
-els<vblex><imp><p2><sg>:les
+els<vblex><imp><p2><sg>:les # Dir/LR
 els<vblex><neg><p1><pl>:nelsi
 els<vblex><neg><p1><sg>:lsiɣ
 els<vblex><neg><p2><pl><f>:telsimt
@@ -14811,7 +14811,7 @@ ečč<vblex><past><p2><sg>:teččiḍ
 ečč<vblex><past><p3><pl><f>:ččant
 ečč<vblex><past><p3><pl><m>:ččan
 ečč<vblex><past><p3><sg><f>:tečča
-ečč<vblex><past><p3><sg><m>:ičča
+ečč<vblex><past><p3><sg><m>:ičča # Dir/LR
 ečč<vblex><past><p3><sg><m>:yečča
 ečč<vblex><pprs><neg>:nečči
 ečč<vblex><pprs><past>:iččan
@@ -14975,7 +14975,7 @@ ffeɣ<vblex><prs><p2><sg>:teffɣeḍ
 ffeɣ<vblex><prs><p3><pl><f>:ffɣent
 ffeɣ<vblex><prs><p3><pl><m>:ffɣen
 ffeɣ<vblex><prs><p3><sg><f>:teffeɣ
-ffeɣ<vblex><prs><p3><sg><m>:iffeɣ
+ffeɣ<vblex><prs><p3><sg><m>:iffeɣ # Dir/LR
 ffeɣ<vblex><prs><p3><sg><m>:yeffeɣ
 fhem<vblex><imp><p2><pl><f>:fehmemt
 fhem<vblex><imp><p2><pl><m>:fehmet
@@ -15142,7 +15142,7 @@ ili<vblex><past><p2><sg>:telliḍ
 ili<vblex><past><p3><pl><f>:llant
 ili<vblex><past><p3><pl><f>:llint
 ili<vblex><past><p3><pl><m>:llan
-ili<vblex><past><p3><pl><m>:llin
+ili<vblex><past><p3><pl><m>:llin # Dir/LR
 ili<vblex><past><p3><sg><f>:tella
 ili<vblex><past><p3><sg><f>:telli # Dir/LR
 ili<vblex><past><p3><sg><m>:illa # Dir/LR
@@ -15258,7 +15258,7 @@ issin<vblex><neg><p2><sg>:tessineḍ
 issin<vblex><neg><p3><pl><f>:ssinent
 issin<vblex><neg><p3><pl><m>:ssinen
 issin<vblex><neg><p3><sg><f>:tessin
-issin<vblex><neg><p3><sg><m>:issin
+issin<vblex><neg><p3><sg><m>:issin # Dir/LR
 issin<vblex><neg><p3><sg><m>:yessin
 issin<vblex><past><p1><pl>:nessen
 issin<vblex><past><p1><sg>:ssneɣ
@@ -15476,7 +15476,7 @@ ldi<vblex><neg><p2><sg>:teldiḍ
 ldi<vblex><neg><p3><pl><f>:ldint
 ldi<vblex><neg><p3><pl><m>:ldin
 ldi<vblex><neg><p3><sg><f>:teldi
-ldi<vblex><neg><p3><sg><m>:ildi
+ldi<vblex><neg><p3><sg><m>:ildi # Dir/LR
 ldi<vblex><neg><p3><sg><m>:yeldi
 ldi<vblex><past><p1><pl>:neldi
 ldi<vblex><past><p1><sg>:ldiɣ
@@ -15501,7 +15501,7 @@ ldi<vblex><prs><p2><sg>:teldiḍ
 ldi<vblex><prs><p3><pl><f>:ldint
 ldi<vblex><prs><p3><pl><m>:ldin
 ldi<vblex><prs><p3><sg><f>:teldi
-ldi<vblex><prs><p3><sg><m>:ildi
+ldi<vblex><prs><p3><sg><m>:ildi # Dir/LR
 ldi<vblex><prs><p3><sg><m>:yeldi
 lhu<vblex><imp><p2><pl><f>:lhumt
 lhu<vblex><imp><p2><pl><m>:lhut
@@ -15980,7 +15980,7 @@ qqim<vblex><neg><p2><sg>:teqqimeḍ
 qqim<vblex><neg><p3><pl><f>:qqiment
 qqim<vblex><neg><p3><pl><m>:qqimen
 qqim<vblex><neg><p3><sg><f>:teqqim
-qqim<vblex><neg><p3><sg><m>:iqqim
+qqim<vblex><neg><p3><sg><m>:iqqim # Dir/LR
 qqim<vblex><neg><p3><sg><m>:yeqqim
 qqim<vblex><past><p1><pl>:neqqim
 qqim<vblex><past><p1><sg>:qqimeɣ
@@ -15990,7 +15990,7 @@ qqim<vblex><past><p2><sg>:teqqimeḍ
 qqim<vblex><past><p3><pl><f>:qqiment
 qqim<vblex><past><p3><pl><m>:qqimen
 qqim<vblex><past><p3><sg><f>:teqqim
-qqim<vblex><past><p3><sg><m>:iqqim
+qqim<vblex><past><p3><sg><m>:iqqim # Dir/LR
 qqim<vblex><past><p3><sg><m>:yeqqim
 qqim<vblex><prs><p1><pl>:neqqim
 qqim<vblex><prs><p1><sg>:qqimeɣ
@@ -16000,7 +16000,7 @@ qqim<vblex><prs><p2><sg>:teqqimeḍ
 qqim<vblex><prs><p3><pl><f>:qqiment
 qqim<vblex><prs><p3><pl><m>:qqimen
 qqim<vblex><prs><p3><sg><f>:teqqim
-qqim<vblex><prs><p3><sg><m>:iqqim
+qqim<vblex><prs><p3><sg><m>:iqqim # Dir/LR
 qqim<vblex><prs><p3><sg><m>:yeqqim
 rbeḥ<vblex><imp><p2><pl><f>:rebḥemt
 rbeḥ<vblex><imp><p2><pl><m>:rebḥet
@@ -16582,7 +16582,7 @@ wet<vblex><past><p3><pl><f>:wtent
 wet<vblex><past><p3><pl><m>:wten
 wet<vblex><past><p3><sg><f>:tewt
 wet<vblex><past><p3><sg><f>:twet
-wet<vblex><past><p3><sg><m>:iwet
+wet<vblex><past><p3><sg><m>:iwet # Dir/LR
 wet<vblex><past><p3><sg><m>:yewt
 wet<vblex><pprs><neg>:nwit
 wet<vblex><pprs><past>:iwten
@@ -16599,7 +16599,7 @@ wet<vblex><prs><p3><pl><f>:wtent
 wet<vblex><prs><p3><pl><m>:wten
 wet<vblex><prs><p3><sg><f>:tewt
 wet<vblex><prs><p3><sg><f>:twet
-wet<vblex><prs><p3><sg><m>:iwet
+wet<vblex><prs><p3><sg><m>:iwet # Dir/LR
 wet<vblex><prs><p3><sg><m>:yewt
 xdem<vblex><imp><p2><pl><f>:xedmemt
 xdem<vblex><imp><p2><pl><m>:xedmet
@@ -16631,7 +16631,7 @@ xdem<vblex><past><p2><sg>:txedmeḍ
 xdem<vblex><past><p3><pl><f>:xedment
 xdem<vblex><past><p3><pl><m>:xedmen
 xdem<vblex><past><p3><sg><f>:texdem
-xdem<vblex><past><p3><sg><m>:ixdem
+xdem<vblex><past><p3><sg><m>:ixdem # Dir/LR
 xdem<vblex><past><p3><sg><m>:yexdem
 xdem<vblex><prs><p1><pl>:nexdem
 xdem<vblex><prs><p1><sg>:xedmeɣ
@@ -16641,7 +16641,7 @@ xdem<vblex><prs><p2><sg>:txedmeḍ
 xdem<vblex><prs><p3><pl><f>:xedment
 xdem<vblex><prs><p3><pl><m>:xedmen
 xdem<vblex><prs><p3><sg><f>:texdem
-xdem<vblex><prs><p3><sg><m>:ixdem
+xdem<vblex><prs><p3><sg><m>:ixdem # Dir/LR
 xdem<vblex><prs><p3><sg><m>:yexdem
 zdeɣ<vblex><imp><p2><pl><f>:zedɣemt
 zdeɣ<vblex><imp><p2><pl><m>:zedɣet
@@ -16715,7 +16715,7 @@ zmer<vblex><past><p2><sg>:tzemreḍ
 zmer<vblex><past><p3><pl><f>:zemrent
 zmer<vblex><past><p3><pl><m>:zemren
 zmer<vblex><past><p3><sg><f>:tezmer
-zmer<vblex><past><p3><sg><m>:izmer
+zmer<vblex><past><p3><sg><m>:izmer # Dir/LR
 zmer<vblex><past><p3><sg><m>:yezmer
 zmer<vblex><prs><p1><pl>:nezmer
 zmer<vblex><prs><p1><sg>:zemreɣ
@@ -16847,7 +16847,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ɛreḍ<vblex><past><p3><pl><f>:ɛerḍent
 ɛreḍ<vblex><past><p3><pl><m>:ɛerḍen
 ɛreḍ<vblex><past><p3><sg><f>:teɛreḍ
-ɛreḍ<vblex><past><p3><sg><m>:iɛreḍ
+ɛreḍ<vblex><past><p3><sg><m>:iɛreḍ # Dir/LR
 ɛreḍ<vblex><past><p3><sg><m>:yeɛreḍ
 ɛreḍ<vblex><pprs><neg>:neɛriḍ
 ɛreḍ<vblex><pprs><past>:iɛerḍen
@@ -16860,7 +16860,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ɛreḍ<vblex><prs><p3><pl><f>:ɛerḍent
 ɛreḍ<vblex><prs><p3><pl><m>:ɛerḍen
 ɛreḍ<vblex><prs><p3><sg><f>:teɛreḍ
-ɛreḍ<vblex><prs><p3><sg><m>:iɛreḍ
+ɛreḍ<vblex><prs><p3><sg><m>:iɛreḍ # Dir/LR
 ɛreḍ<vblex><prs><p3><sg><m>:yeɛreḍ
 ɛyu<vblex><imp><p2><pl><f>:ɛyumt
 ɛyu<vblex><imp><p2><pl><m>:ɛyut
@@ -16984,7 +16984,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ɣli<vblex><neg><p3><pl><f>:ɣlint
 ɣli<vblex><neg><p3><pl><m>:ɣlin
 ɣli<vblex><neg><p3><sg><f>:teɣli
-ɣli<vblex><neg><p3><sg><m>:iɣli
+ɣli<vblex><neg><p3><sg><m>:iɣli # Dir/LR
 ɣli<vblex><neg><p3><sg><m>:yeɣli
 ɣli<vblex><past><p1><pl>:neɣli
 ɣli<vblex><past><p1><sg>:ɣliɣ
@@ -16994,7 +16994,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ɣli<vblex><past><p3><pl><f>:ɣlint
 ɣli<vblex><past><p3><pl><m>:ɣlin
 ɣli<vblex><past><p3><sg><f>:teɣli
-ɣli<vblex><past><p3><sg><m>:iɣli
+ɣli<vblex><past><p3><sg><m>:iɣli # Dir/LR
 ɣli<vblex><past><p3><sg><m>:yeɣli
 ɣli<vblex><pprs><neg>:neɣli
 ɣli<vblex><pprs><past>:iɣlin
@@ -17009,7 +17009,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ɣli<vblex><prs><p3><pl><f>:ɣlint
 ɣli<vblex><prs><p3><pl><m>:ɣlin
 ɣli<vblex><prs><p3><sg><f>:teɣli
-ɣli<vblex><prs><p3><sg><m>:iɣli
+ɣli<vblex><prs><p3><sg><m>:iɣli # Dir/LR
 ɣli<vblex><prs><p3><sg><m>:yeɣli
 ḍru<vblex><imp><p2><pl><f>:ḍrumt
 ḍru<vblex><imp><p2><pl><m>:ḍrut
@@ -17079,7 +17079,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ḥbes<vblex><past><p3><pl><f>:ḥebsent
 ḥbes<vblex><past><p3><pl><m>:ḥebsen
 ḥbes<vblex><past><p3><sg><f>:teḥbes
-ḥbes<vblex><past><p3><sg><m>:iḥbes
+ḥbes<vblex><past><p3><sg><m>:iḥbes # Dir/LR
 ḥbes<vblex><past><p3><sg><m>:yeḥbes
 ḥbes<vblex><prs><p1><pl>:neḥbes
 ḥbes<vblex><prs><p1><sg>:ḥebseɣ
@@ -17089,7 +17089,7 @@ zmer<vblex><prs><p3><sg><m>:yezmer
 ḥbes<vblex><prs><p3><pl><f>:ḥebsent
 ḥbes<vblex><prs><p3><pl><m>:ḥebsen
 ḥbes<vblex><prs><p3><sg><f>:teḥbes
-ḥbes<vblex><prs><p3><sg><m>:iḥbes
+ḥbes<vblex><prs><p3><sg><m>:iḥbes # Dir/LR
 ḥbes<vblex><prs><p3><sg><m>:yeḥbes
 ḥemmel<vblex><imp><p2><pl><f>:ḥemmlemt
 ḥemmel<vblex><imp><p2><pl><m>:ḥemmlet

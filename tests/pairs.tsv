@@ -261,7 +261,6 @@ llan	ili<vblex><past><p3><pl><m>
 llant	ili<vblex><past><p3><pl><f>
 llimt	ili<vblex><imp><p2><pl><f>
 llin	ili<vblex><neg><p3><pl><m>
-llin	ili<vblex><past><p3><pl><m>
 llint	ili<vblex><neg><p3><pl><f>
 llint	ili<vblex><past><p3><pl><f>
 llint	ili<vblex><prs><p3><pl><f>
@@ -10237,7 +10236,6 @@ zemrent	zmer<vblex><prs><p3><pl><f>
 zemreɣ	zmer<vblex><past><p1><sg>
 tzemreḍ	zmer<vblex><past><p2><sg>
 yezmer	zmer<vblex><past><p3><sg><m>
-izmer	zmer<vblex><past><p3><sg><m>
 tezmer	zmer<vblex><past><p3><sg><f>
 nezmer	zmer<vblex><past><p1><pl>
 tzemrem	zmer<vblex><past><p2><pl><m>
@@ -10308,7 +10306,6 @@ xedmemt	xdem<vblex><imp><p2><pl><f>
 xedmeɣ	xdem<vblex><prs><p1><sg>
 txedmeḍ	xdem<vblex><prs><p2><sg>
 yexdem	xdem<vblex><prs><p3><sg><m>
-ixdem	xdem<vblex><prs><p3><sg><m>
 texdem	xdem<vblex><prs><p3><sg><f>
 nexdem	xdem<vblex><prs><p1><pl>
 txedmem	xdem<vblex><prs><p2><pl><m>
@@ -10318,7 +10315,6 @@ xedment	xdem<vblex><prs><p3><pl><f>
 xedmeɣ	xdem<vblex><past><p1><sg>
 txedmeḍ	xdem<vblex><past><p2><sg>
 yexdem	xdem<vblex><past><p3><sg><m>
-ixdem	xdem<vblex><past><p3><sg><m>
 texdem	xdem<vblex><past><p3><sg><f>
 nexdem	xdem<vblex><past><p1><pl>
 txedmem	xdem<vblex><past><p2><pl><m>
@@ -10350,7 +10346,6 @@ qqimemt	qqim<vblex><imp><p2><pl><f>
 qqimeɣ	qqim<vblex><prs><p1><sg>
 teqqimeḍ	qqim<vblex><prs><p2><sg>
 yeqqim	qqim<vblex><prs><p3><sg><m>
-iqqim	qqim<vblex><prs><p3><sg><m>
 teqqim	qqim<vblex><prs><p3><sg><f>
 neqqim	qqim<vblex><prs><p1><pl>
 teqqimem	qqim<vblex><prs><p2><pl><m>
@@ -10360,7 +10355,6 @@ qqiment	qqim<vblex><prs><p3><pl><f>
 qqimeɣ	qqim<vblex><past><p1><sg>
 teqqimeḍ	qqim<vblex><past><p2><sg>
 yeqqim	qqim<vblex><past><p3><sg><m>
-iqqim	qqim<vblex><past><p3><sg><m>
 teqqim	qqim<vblex><past><p3><sg><f>
 neqqim	qqim<vblex><past><p1><pl>
 teqqimem	qqim<vblex><past><p2><pl><m>
@@ -10370,7 +10364,6 @@ qqiment	qqim<vblex><past><p3><pl><f>
 qqimeɣ	qqim<vblex><neg><p1><sg>
 teqqimeḍ	qqim<vblex><neg><p2><sg>
 yeqqim	qqim<vblex><neg><p3><sg><m>
-iqqim	qqim<vblex><neg><p3><sg><m>
 teqqim	qqim<vblex><neg><p3><sg><f>
 neqqim	qqim<vblex><neg><p1><pl>
 teqqimem	qqim<vblex><neg><p2><pl><m>
@@ -10393,7 +10386,6 @@ ffɣemt	ffeɣ<vblex><imp><p2><pl><f>
 ffɣeɣ	ffeɣ<vblex><prs><p1><sg>
 teffɣeḍ	ffeɣ<vblex><prs><p2><sg>
 yeffeɣ	ffeɣ<vblex><prs><p3><sg><m>
-iffeɣ	ffeɣ<vblex><prs><p3><sg><m>
 teffeɣ	ffeɣ<vblex><prs><p3><sg><f>
 neffeɣ	ffeɣ<vblex><prs><p1><pl>
 teffɣem	ffeɣ<vblex><prs><p2><pl><m>
@@ -10682,7 +10674,6 @@ teṭṭfent	ṭṭef<vblex><impf><p3><pl><f>
 ḥebseɣ	ḥbes<vblex><prs><p1><sg>
 tḥebseḍ	ḥbes<vblex><prs><p2><sg>
 yeḥbes	ḥbes<vblex><prs><p3><sg><m>
-iḥbes	ḥbes<vblex><prs><p3><sg><m>
 teḥbes	ḥbes<vblex><prs><p3><sg><f>
 neḥbes	ḥbes<vblex><prs><p1><pl>
 tḥebsem	ḥbes<vblex><prs><p2><pl><m>
@@ -10692,7 +10683,6 @@ tḥebsemt	ḥbes<vblex><prs><p2><pl><f>
 ḥebseɣ	ḥbes<vblex><past><p1><sg>
 tḥebseḍ	ḥbes<vblex><past><p2><sg>
 yeḥbes	ḥbes<vblex><past><p3><sg><m>
-iḥbes	ḥbes<vblex><past><p3><sg><m>
 teḥbes	ḥbes<vblex><past><p3><sg><f>
 neḥbes	ḥbes<vblex><past><p1><pl>
 tḥebsem	ḥbes<vblex><past><p2><pl><m>
