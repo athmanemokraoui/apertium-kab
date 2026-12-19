@@ -43,6 +43,7 @@ imensi<n><m><sg>:imensi
 imensi<n><m><sg><ann>:yemensi
 aḍar<n><m><sg>:aḍar
 aḍar<n><m><sg><ann>:uḍar
+aḍar<n><m><pl>:iḍarren # feet
 tayri<n><f><sg>:tayri
 tayri<n><f><sg><ann>:tayri
 ssebba<n><f><sg>:ssebba
@@ -800,6 +801,13 @@ els<vblex><imp><p2><sg>:les # Dir/LR
 els<vblex><imp><p2><pl><m>:lset
 els<vblex><imp><p2><pl><f>:lsemt
 els<vblex><prs><p1><sg>:lseɣ
+els<vblex><impf><p1><sg>:ttlusuɣ
+els<vblex><impf><p2><sg>:tettlusuḍ
+els<vblex><impf><p3><sg><m>:yettlusu
+els<vblex><impf><p3><sg><f>:tettlusu
+els<vblex><impf><p2><pl><m>:tettlusum
+els<vblex><impf><p2><pl><f>:tettlusumt
+els<vblex><impf><p3><pl><f>:ttlusunt
 els<vblex><prs><p2><sg>:telseḍ
 els<vblex><prs><p3><sg><m>:yels
 els<vblex><prs><p3><sg><m>:iles
@@ -17383,6 +17391,18 @@ tama<n><f><sg>:tama
 tama<n><f><sg><ann>:tama
 tawacult<n><f><sg>:tawacult
 tawacult<n><f><sg><ann>:twacult
+tawacult<n><f><sg><px><p1><sg>:tawacult-iw
+tawacult<n><f><sg><px><p3><sg><m>:tawacult-is
+tawacult<n><f><sg><px><p3><sg><f>:tawacult-is
+tawacult<n><f><sg><px><p1><pl>:tawacult-nneɣ
+tawacult<n><f><sg><ann><px><p1><sg>:twacult-iw
+tawacult<n><f><sg><ann><px><p2><sg><m>:twacult-ik
+tawacult<n><f><sg><ann><px><p2><sg><f>:twacult-im
+tawacult<n><f><sg><ann><px><p3><sg><m>:twacult-is
+tawacult<n><f><sg><ann><px><p3><sg><f>:twacult-is
+tawacult<n><f><sg><ann><px><p1><pl>:twacult-nneɣ
+tawacult<n><f><sg><ann><px><p2><pl><m>:twacult-nwen
+tawacult<n><f><sg><ann><px><p2><pl><f>:twacult-nkent
 idrimen<n><m><pl>:idrimen
 idrimen<n><m><pl><ann>:yidrimen
 arraw<n><m><pl>:arraw
@@ -81719,6 +81739,8 @@ sel<vblex><impf><p1><sg>:selleɣ
 sel<vblex><impf><p3><sg><m>:isell
 sel<vblex><impf><p3><pl><m>:sellen
 ssiwel<vblex><impf><p3><sg><m>:yessawal
+ssiwel<vblex><impf><p2><sg>:tessawaleḍ
+ssiwel<vblex><impf><p2><pl><m>:tessawalem
 ssiwel<vblex><impf><p3><sg><f>:tessawal
 ssiwel<vblex><impf><p3><pl><m>:ssawalen
 ssiwel<vblex><impf><p2><pl><f>:tessawalemt
@@ -81736,6 +81758,8 @@ urar<vblex><impf><p3><pl><m>:tturaren
 ɣer<vblex><impf><p3><pl><m>:qqaṛen
 ɛreḍ<vblex><impf><p1><sg>:ɛerrḍeɣ
 ɛreḍ<vblex><impf><p3><sg><m>:iɛerreḍ
+ɛreḍ<vblex><impf><p3><sg><f>:tɛerreḍ
+ɛreḍ<vblex><impf><p3><pl><m>:ɛerrḍen
 issin<vblex><impf><p1><sg>:ttissineɣ
 issin<vblex><impf><p1><pl>:nettissin
 zmer<vblex><pprs><past>:izemren
