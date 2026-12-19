@@ -230,6 +230,7 @@ amcic<n><m><pl>:imcac
 amdan<n><m><sg>:amdan
 amdan<n><m><pl>:imdanen
 ameddakel<n><m><sg>:ameddakel
+ameddakel<n><m><sg><ann>:umeddakel
 ameddakel<n><m><pl>:imeddukal
 amedya<n><m><sg>:amedya
 amedya<n><m><pl>:imedyaten
@@ -281,6 +282,7 @@ tamdint<n><f><pl>:timdinin
 tamellalt<n><f><sg>:tamellalt
 tamellalt<n><f><pl>:timellalin
 tanedlist<n><f><sg>:tanedlist
+tanedlist<n><f><sg><ann>:tnedlist
 tanedlist<n><f><pl>:tinedlisin
 taqbaylit<n><f><sg>:taqbaylit
 tasarut<n><f><sg>:tasarut
