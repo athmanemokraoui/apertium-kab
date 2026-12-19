@@ -432,6 +432,7 @@ kem<prn><pers><p2><f><sg>:kemm # Dir/LR
 netta<prn><pers><p3><m><sg>:netta
 nettat<prn><pers><p3><f><sg>:nettat
 nekni<prn><pers><p1><mf><pl>:nekni
+nekkenti<prn><pers><p1><f><pl>:nekkenti
 kunwi<prn><pers><p2><m><pl>:kunwi
 kunemti<prn><pers><p2><f><pl>:kunemti
 nutni<prn><pers><p3><m><pl>:nutni
@@ -81723,6 +81724,7 @@ urar<vblex><impf><p3><pl><m>:tturaren
 ɛreḍ<vblex><impf><p1><sg>:ɛerrḍeɣ
 ɛreḍ<vblex><impf><p3><sg><m>:iɛerreḍ
 issin<vblex><impf><p1><sg>:ttissineɣ
+issin<vblex><impf><p1><pl>:nettissin
 zmer<vblex><pprs><past>:izemren
 ḥemmel<vblex><pprs><past>:iḥemmlen
 xdem<vblex><pprs><past>:ixedmen
@@ -81946,7 +81948,10 @@ ajdid<n><m><sg><ann>:<EA>ajdid
 idammen<n><m><pl><ann>:<EA>idammen
 amahil<n><m><sg><ann>:<EA>amahil
 imalas<n><m><sg><ann>:<EA>imalas
-anelmad<n><m><sg><ann>:<EA>anelmad
+anelmad<n><m><sg><ann>:<EA>anelmad # Dir/LR
+anelmad<n><m><sg><ann>:unelmad
+anelmad<n><m><pl>:inelmaden
+anelmad<n><f><sg>:tanelmadt
 asawen<n><m><sg><ann>:<EA>asawen
 tizlit<n><f><sg><ann>:<EA>tizlit
 aẓawan<n><m><sg><ann>:<EA>aẓawan
@@ -81964,7 +81969,8 @@ aqdim<n><m><sg><ann>:<EA>aqdim
 taswiɛt<n><f><sg><ann>:<EA>taswiɛt
 ayefki<n><m><sg><ann>:<EA>ayefki
 tazmert<n><f><sg><ann>:<EA>tazmert
-addal<n><m><sg><ann>:<EA>addal
+addal<n><m><sg><ann>:<EA>addal # Dir/LR
+addal<n><m><sg><ann>:waddal
 timlilit<n><f><sg><ann>:<EA>timlilit
 acebbub<n><m><sg><ann>:<EA>acebbub
 adfel<n><m><sg><ann>:<EA>adfel
