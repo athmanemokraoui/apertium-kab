@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Prototype families.xml (proposal §13.4, kabyle-apertium-spec v0.5.4)
+  Distinguishes non-translatable language families from _variant sub-modes.
+-->
+<families>
+  <family id="ber" translatable="false">
+    <name xml:lang="en">Tamazight (Amazigh languages)</name>
+    <name xml:lang="fr">Tamazight (langues amazighes)</name>
+    <name xml:lang="kab">Tamaziɣt</name>
+    <members>
+      <lang code="kab" default-script="Latn" repo="apertium-kab">
+        <name xml:lang="kab">Taqbaylit</name>
+        <name xml:lang="fr">Kabyle</name>
+        <name xml:lang="en">Kabyle</name>
+        <variants>
+          <variant id="kab_Latn" default="true"/>
+          <variant id="kab_Tfng" status="planned"/>
+        </variants>
+      </lang>
+      <lang code="shy" default-script="Latn" repo="apertium-shy">
+        <name xml:lang="fr">Chaoui</name>
+        <name xml:lang="en">Shawiya</name>
+      </lang>
+      <lang code="shi" default-script="Latn" repo="apertium-shi">
+        <name xml:lang="fr">Tachelhit</name>
+        <name xml:lang="en">Tachelhit</name>
+      </lang>
+      <lang code="rif" default-script="Latn" repo="apertium-rif">
+        <name xml:lang="fr">Tarifit</name>
+        <name xml:lang="en">Tarifit</name>
+      </lang>
+      <lang code="zgh" default-script="Tfng" repo="apertium-zgh" status="planned">
+        <name xml:lang="fr">Amazighe standard marocain</name>
+        <name xml:lang="en">Standard Moroccan Tamazight</name>
+      </lang>
+      <lang code="tzm" default-script="Latn" status="planned">
+        <name xml:lang="fr">Tamazight du Maroc central</name>
+        <name xml:lang="en">Central Atlas Tamazight</name>
+      </lang>
+    </members>
+  </family>
+</families>
