@@ -3177,6 +3177,7 @@ ini<vblex><neg><p1><sg>:nniɣ
 ini<vblex><past><p1><sg>:nniɣ
 ili<vblex><impf>:ntelli
 ini<vblex><impf>:qqar
+ini<vblex><impf><imp><p2><sg>:qqar # prohibitive
 ini<vblex><impf>:qqaremt
 ini<vblex><impf>:qqaren
 ini<vblex><impf><p3><pl><f>:qqarent
@@ -3252,6 +3253,7 @@ ili<vblex><impf><p2><pl><m>:ttellim
 ili<vblex><impf><p2><pl><f>:ttellimt
 ili<vblex><impf>:ttelliḍ
 ili<vblex><impf>:ttili
+ili<vblex><impf><imp><p2><sg>:ttili # prohibitive
 ili<vblex><impf><p2><pl><f>:ttilimt
 ili<vblex><impf>:ttilin
 ili<vblex><impf>:ttilint
@@ -13292,6 +13294,7 @@ qqim<vblex><neg><p2><pl><f>:teqqimemt # stay
 qqim<vblex><neg><p3><pl><m>:qqimen # stay
 qqim<vblex><neg><p3><pl><f>:qqiment # stay
 qqim<vblex><impf><p1><sg>:ttɣimiɣ # stay
+qqim<vblex><impf><imp><p2><sg>:ttɣimi # prohibitive
 qqim<vblex><impf><p2><sg>:tettɣimiḍ # stay
 qqim<vblex><impf><p3><sg><m>:yettɣimi # stay
 qqim<vblex><impf><p3><sg><m>:ittɣimi # stay
@@ -13416,6 +13419,7 @@ ruḥ<vblex><neg><p2><pl><f>:truḥemt # go
 ruḥ<vblex><neg><p3><pl><m>:ruḥen # go
 ruḥ<vblex><neg><p3><pl><f>:ruḥent # go
 ruḥ<vblex><impf><p1><sg>:ttruḥuɣ # go
+ruḥ<vblex><impf><imp><p2><sg>:ttruḥu # prohibitive
 ruḥ<vblex><impf><p2><sg>:tettruḥuḍ # go
 ruḥ<vblex><impf><p3><sg><m>:yettruḥu # go
 ruḥ<vblex><impf><p3><sg><m>:ittruḥu # go
@@ -13501,6 +13505,7 @@ ttu<vblex><neg><p2><pl><f>:tettumt # forget
 ttu<vblex><neg><p3><pl><m>:ttun # forget
 ttu<vblex><neg><p3><pl><f>:ttunt # forget
 ttu<vblex><impf><p1><sg>:tettuɣ # forget
+ttu<vblex><impf><imp><p2><sg>:tettu # prohibitive
 ttu<vblex><impf><p2><sg>:ttettuḍ # forget
 ttu<vblex><impf><p3><sg><m>:itettu # forget
 ttu<vblex><impf><p3><sg><f>:ttettu # forget
@@ -19743,6 +19748,7 @@ muqel<vblex><neg><p2><pl><f>:tmuqlemt
 muqel<vblex><neg><p3><pl><m>:muqlen
 muqel<vblex><neg><p3><pl><f>:muqlent
 muqel<vblex><impf><p1><sg>:ttmuquleɣ
+muqel<vblex><impf><imp><p2><pl><f>:ttmuqulemt # prohibitive
 muqel<vblex><impf><p2><sg>:tettmuquleḍ
 muqel<vblex><impf><p3><sg><m>:yettmuqul
 muqel<vblex><impf><p3><sg><m>:ittmuqul # Dir/LR
@@ -32162,6 +32168,8 @@ nnal<vblex><neg><p2><pl><f>:tennulemt
 nnal<vblex><neg><p3><pl><m>:nnulen
 nnal<vblex><neg><p3><pl><f>:nnulent
 nnal<vblex><impf><p1><sg>:ttnaleɣ
+nnal<vblex><impf><imp><p2><sg>:ttnal # prohibitive
+nnal<vblex><impf><imp><p2><pl><f>:ttnalemt # prohibitive
 nnal<vblex><impf><p2><sg>:tettnaleḍ
 nnal<vblex><impf><p3><sg><m>:yettnal
 nnal<vblex><impf><p3><sg><m>:ittnal # Dir/LR
@@ -81638,6 +81646,7 @@ efk<vblex><impf><p3><sg><f>:tettak
 efk<vblex><impf><p2><pl><m>:tettakkem
 efk<vblex><impf><p3><pl><m>:ttaken
 aru<vblex><impf><p1><sg>:ttaruɣ
+aru<vblex><impf><imp><p2><sg>:ttaru # prohibitive
 aru<vblex><impf><p3><sg><m>:yettaru
 aru<vblex><impf><p3><sg><f>:tettaru
 aru<vblex><impf><p2><pl><m>:tettarum
@@ -81650,12 +81659,14 @@ af<vblex><impf><p3><sg><f>:tettaf
 af<vblex><impf><p1><pl>:nettaf
 af<vblex><impf><p3><pl><m>:ttafen
 err<vblex><impf><p1><sg>:ttarraɣ
+err<vblex><impf><imp><p2><sg>:ttarra # prohibitive
 err<vblex><impf><p2><sg>:tettarraḍ
 err<vblex><impf><p3><sg><m>:yettarra
 err<vblex><impf><p3><sg><f>:tettarra
 err<vblex><impf><p1><pl>:nettarra
 err<vblex><impf><p3><pl><m>:ttarran
 eǧǧ<vblex><impf><p1><sg>:ttaǧǧaɣ
+eǧǧ<vblex><impf><imp><p2><sg>:ttaǧǧa # prohibitive
 eǧǧ<vblex><impf><p3><sg><m>:yettaǧǧa
 eǧǧ<vblex><impf><p3><sg><f>:tettaǧǧa
 eǧǧ<vblex><impf><p2><pl><f>:ttaǧǧamt
