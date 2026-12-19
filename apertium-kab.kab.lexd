@@ -81707,6 +81707,19 @@ sel<vblex><impf><p3><pl><m>:sellen
 ssiwel<vblex><impf><p3><sg><m>:yessawal
 ssiwel<vblex><impf><p3><sg><f>:tessawal
 ssiwel<vblex><impf><p3><pl><m>:ssawalen
+ssiwel<vblex><impf><p2><pl><f>:tessawalemt
+# Attested <impf> forms (Tatoeba train[:25000], freq >= 2)
+urar<vblex><impf><p1><sg>:tturareɣ
+urar<vblex><impf><p2><sg>:tetturareḍ
+urar<vblex><impf><p3><sg><m>:yetturar
+urar<vblex><impf><p3><sg><f>:tetturar
+urar<vblex><impf><p3><pl><m>:tturaren
+ɣer<vblex><impf><p1><sg>:qqaṛeɣ
+ɣer<vblex><impf><p2><sg>:teqqaṛeḍ
+ɣer<vblex><impf><p3><sg><m>:yeqqaṛ
+ɣer<vblex><impf><p3><sg><f>:teqqaṛ
+ɣer<vblex><impf><p2><pl><f>:teqqaṛemt
+ɣer<vblex><impf><p3><pl><m>:qqaṛen
 ɛreḍ<vblex><impf><p1><sg>:ɛerrḍeɣ
 ɛreḍ<vblex><impf><p3><sg><m>:iɛerreḍ
 issin<vblex><impf><p1><sg>:ttissineɣ
