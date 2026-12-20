@@ -148,7 +148,7 @@ taseftit<n><f><sg>:taseftit
 uday<n><m><sg>:uday
 yemma<n><f><pl>:tiyemmatin
 acengu<n><m><sg>:acengu
-tameṭṭut<n><f><pl>:timeṭṭutan
+tameṭṭut<n><f><pl>:timeṭṭutan # Dir/LR
 abagus<n><m><sg>:abagus
 abagus<n><m><pl>:ibugas
 adar<n><m><sg>:adar
@@ -10193,19 +10193,19 @@ timenɣiwt<n><f><sg><dem><dist>:timenɣiwt-nni
 timenɣiwt<n><f><sg><px><p3><pl>:timenɣiwt-nsen
 timenɣiwt<n><f><sg><px><p2><pl><m>:timenɣiwt-nwen
 timenɣiwt<n><f><sg><px><p2><pl><f>:timenɣiwt-nwent
-tameṭṭut<n><f><pl><dem><prox>:timeṭṭutan-a
-tameṭṭut<n><f><pl><dem><prox>:timeṭṭutan-agi
-tameṭṭut<n><f><pl><dem><dist>:timeṭṭutan-ihin
-tameṭṭut<n><f><pl><px><p2><sg><m>:timeṭṭutan-ik
-tameṭṭut<n><f><pl><px><p2><sg><f>:timeṭṭutan-im
-tameṭṭut<n><f><pl><dem><dist>:timeṭṭutan-ina
-tameṭṭut<n><f><pl><px><p3><sg>:timeṭṭutan-is
-tameṭṭut<n><f><pl><px><p1><sg>:timeṭṭutan-iw
-tameṭṭut<n><f><pl><px><p1><pl>:timeṭṭutan-nneɣ
-tameṭṭut<n><f><pl><dem><dist>:timeṭṭutan-nni
-tameṭṭut<n><f><pl><px><p3><pl>:timeṭṭutan-nsen
-tameṭṭut<n><f><pl><px><p2><pl><m>:timeṭṭutan-nwen
-tameṭṭut<n><f><pl><px><p2><pl><f>:timeṭṭutan-nwent
+tameṭṭut<n><f><pl><dem><prox>:timeṭṭutan-a # Dir/LR
+tameṭṭut<n><f><pl><dem><prox>:timeṭṭutan-agi # Dir/LR
+tameṭṭut<n><f><pl><dem><dist>:timeṭṭutan-ihin # Dir/LR
+tameṭṭut<n><f><pl><px><p2><sg><m>:timeṭṭutan-ik # Dir/LR
+tameṭṭut<n><f><pl><px><p2><sg><f>:timeṭṭutan-im # Dir/LR
+tameṭṭut<n><f><pl><dem><dist>:timeṭṭutan-ina # Dir/LR
+tameṭṭut<n><f><pl><px><p3><sg>:timeṭṭutan-is # Dir/LR
+tameṭṭut<n><f><pl><px><p1><sg>:timeṭṭutan-iw # Dir/LR
+tameṭṭut<n><f><pl><px><p1><pl>:timeṭṭutan-nneɣ # Dir/LR
+tameṭṭut<n><f><pl><dem><dist>:timeṭṭutan-nni # Dir/LR
+tameṭṭut<n><f><pl><px><p3><pl>:timeṭṭutan-nsen # Dir/LR
+tameṭṭut<n><f><pl><px><p2><pl><m>:timeṭṭutan-nwen # Dir/LR
+tameṭṭut<n><f><pl><px><p2><pl><f>:timeṭṭutan-nwent # Dir/LR
 tamart<n><f><pl><dem><prox>:timira-a
 tamart<n><f><pl><dem><prox>:timira-agi
 tamart<n><f><pl><dem><dist>:timira-ihin
@@ -13827,7 +13827,7 @@ tamdint<n><f><sg>:tamdint
 tameddit<n><f><sg>:tameddit
 tamellalt<n><f><pl>:timellalin
 tamellalt<n><f><sg>:tamellalt
-tameṭṭut<n><f><pl>:timeṭṭutan
+tameṭṭut<n><f><pl>:timeṭṭutan # Dir/LR
 tameṭṭut<n><f><sg>:tameṭṭut
 tamurt<n><f><pl>:timura
 tamurt<n><f><sg>:tamurt
@@ -81862,7 +81862,7 @@ taqbaylit<n><f><pl><ann>:<EA>tiqbayliyin
 taseftit<n><f><sg><ann>:<EA>taseftit
 uday<n><m><sg><ann>:<EA>uday
 acengu<n><m><sg><ann>:<EA>acengu
-tameṭṭut<n><f><pl><ann>:<EA>timeṭṭutan
+tameṭṭut<n><f><pl><ann>:<EA>timeṭṭutan # Dir/LR
 abagus<n><m><sg><ann>:<EA>abagus
 abagus<n><m><pl><ann>:<EA>ibugas
 afaylu<n><m><pl><ann>:<EA>ifuyla
