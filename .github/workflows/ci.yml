@@ -1,0 +1,37 @@
+name: CI apertium-kab
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Apertium nightly
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq curl gnupg ca-certificates build-essential automake autoconf pkg-config python3
+          curl -sS https://apertium.projectjj.com/apt/install-nightly.sh | sudo bash
+          sudo apt-get install -y -qq apertium-all-dev
+
+      - name: Build
+        run: |
+          ./autogen.sh
+          make -j$(nproc)
+
+      - name: Run tests
+        run: |
+          python3 tests/run.py | tee /tmp/run.log
+          python3 tests/run_extra.py | tee /tmp/run_extra.log
+          if [ -n "$GITHUB_STEP_SUMMARY" ]; then
+            echo "## Résultats apertium-kab" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            tail -n 20 /tmp/run.log >> "$GITHUB_STEP_SUMMARY"
+            tail -n 20 /tmp/run_extra.log >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
