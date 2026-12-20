@@ -80578,7 +80578,7 @@ ttawil<n><m><sg>:ttawil
 azegzaw<n><m><sg>:azegzaw
 azegzaw<adj><m><sg>:azegzaw
 ajdid<n><m><sg>:ajdid
-tikli<n><m><sg>:tikli
+tikli<n><f><sg>:tikli
 laẓ<n><m><sg>:laẓ
 taɣect<n><f><sg>:taɣect
 tasa<n><m><sg>:tasa
@@ -81105,7 +81105,6 @@ ssmana<n><m><sg>:ssmana
 ttawil<n><m><sg>:ttawil
 azegzaw<n><m><sg>:azegzaw
 ajdid<n><m><sg>:ajdid
-tikli<n><m><sg>:tikli
 laẓ<n><m><sg>:laẓ
 taɣect<n><f><sg>:taɣect
 tasa<n><m><sg>:tasa
@@ -82317,3 +82316,9 @@ azul<ij>:azul
 # Portal suggestion (#8)
 ### Lexical data<n><f><sg>:### Lexical data
 ### Lexical data<n><f><pl>:tiliwa
+cfu<vblex><impf><p1><sg>:ceffuɣ
+cfu<vblex><impf><p3><sg><m>:iceffu
+cfu<vblex><impf><p1><pl>:nceffu
+cfu<vblex><impf><p3><pl><m>:ceffun
+awessar<adj><f><sg>:tawessart
+tawacult<n><f><sg><ann><px><p3><sg>:twacult-is
