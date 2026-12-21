@@ -80639,6 +80639,7 @@ dduṛt<n><m><sg>:dduṛt
 lbanka<n><m><sg>:lbanka
 llufan<n><m><sg>:llufan
 lqaɛa<n><m><sg>:lqaɛa
+lqaɛa<n><m><sg><ann>:lqaɛa
 lɣaci<n><m><sg>:lɣaci
 iman<n><m><sg>:iman
 tamsalt<n><f><sg>:tamsalt
@@ -80727,6 +80728,7 @@ nnefs<n><m><sg>:nnefs
 tansa<n><m><sg>:tansa
 rebɛa<n><m><sg>:rebɛa
 sbiṭar<n><m><sg>:sbiṭar
+sbiṭar<n><m><sg><ann>:sbiṭar
 seksu<n><m><sg>:seksu
 ssmaḥ<n><m><sg>:ssmaḥ
 ssqef<n><m><sg>:ssqef
@@ -82089,6 +82091,8 @@ amezruy<n><m><sg><ann>:<EA>amezruy
 tiremt<n><f><sg><ann>:<EA>tiremt
 aɣmis<n><m><sg><ann>:<EA>aɣmis
 aseklu<n><m><sg><ann>:<EA>aseklu
+aseklu<n><m><pl>:isekla
+aseklu<n><m><pl><ann>:yisekla
 tasiwant<n><f><sg><ann>:<EA>tasiwant
 assaɣ<n><m><sg><ann>:<WA>assaɣ
 azref<n><m><sg><ann>:<EA>azref
