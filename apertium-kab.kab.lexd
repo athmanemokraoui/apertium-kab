@@ -22,6 +22,14 @@ mmi<n><m><sg>:mmi
 mmi<n><m><sg><ann>:mmi
 gma<n><m><sg>:gma
 gma<n><m><sg><ann>:gma
+gma<n><m><sg><px><p2><sg><m>:gma-k
+gma<n><m><sg><px><p2><sg><f>:gma-m
+gma<n><m><sg><px><p3><sg>:gma-s
+gma<n><m><sg><px><p1><pl>:gma-tneɣ
+gma<n><m><sg><px><p2><pl><m>:gma-twen
+gma<n><m><sg><px><p2><pl><f>:gma-tkent
+gma<n><m><sg><px><p3><pl>:gma-tsen
+gma<n><m><sg><px><p3><pl><f>:gma-tsent
 tafat<n><f><sg>:tafat
 azal<n><m><sg>:azal
 azal<n><m><sg><ann>:wazal
@@ -17390,17 +17398,19 @@ aql<prt><prn><p3><pl><m>:aql-iten
 aql<prt><prn><p3><pl><f>:aql-itent
 tama<n><f><sg>:tama
 tama<n><f><sg><ann>:tama
+tama<n><f><sg><px><p1><sg>:tama-w
+tama<n><f><sg><px><p2><sg><m>:tama-k
+tama<n><f><sg><px><p2><sg><f>:tama-m
+tama<n><f><sg><px><p3><sg>:tama-s
+tama<n><f><sg><px><p1><pl>:tama-nneɣ
 tawacult<n><f><sg>:tawacult
 tawacult<n><f><sg><ann>:twacult
 tawacult<n><f><sg><px><p1><sg>:tawacult-iw
-tawacult<n><f><sg><px><p3><sg><m>:tawacult-is
-tawacult<n><f><sg><px><p3><sg><f>:tawacult-is
+tawacult<n><f><sg><px><p3><sg>:tawacult-is
 tawacult<n><f><sg><px><p1><pl>:tawacult-nneɣ
 tawacult<n><f><sg><ann><px><p1><sg>:twacult-iw
 tawacult<n><f><sg><ann><px><p2><sg><m>:twacult-ik
 tawacult<n><f><sg><ann><px><p2><sg><f>:twacult-im
-tawacult<n><f><sg><ann><px><p3><sg><m>:twacult-is
-tawacult<n><f><sg><ann><px><p3><sg><f>:twacult-is
 tawacult<n><f><sg><ann><px><p1><pl>:twacult-nneɣ
 tawacult<n><f><sg><ann><px><p2><pl><m>:twacult-nwen
 tawacult<n><f><sg><ann><px><p2><pl><f>:twacult-nkent
@@ -80530,6 +80540,7 @@ ddabex<n><m><sg>:ddabex
 taggara<n><f><sg>:taggara
 tazwara<n><m><sg>:tazwara
 izen<n><m><sg><ann>:izen
+izen<n><m><sg>:izen
 udem<n><m><sg>:udem
 leɛmeṛ<n><m><sg>:leɛmeṛ
 amaynut<n><m><sg>:amaynut
@@ -81690,6 +81701,7 @@ eǧǧ<vblex><impf><p3><sg><m>:yettaǧǧa
 eǧǧ<vblex><impf><p3><sg><f>:tettaǧǧa
 eǧǧ<vblex><impf><p2><pl><f>:ttaǧǧamt
 ečč<vblex><impf><p1><sg>:ttetteɣ
+ečč<vblex><impf><p3><sg><m>:itett
 ečč<vblex><impf><p2><sg>:ttetteḍ
 ečč<vblex><impf><p3><sg><f>:tettett
 ečč<vblex><impf><p2><pl><m>:ttettem
@@ -81738,6 +81750,7 @@ sel<vblex><impf><p1><sg>:selleɣ
 sel<vblex><impf><p3><sg><m>:isell
 sel<vblex><impf><p3><pl><m>:sellen
 ssiwel<vblex><impf><p3><sg><m>:yessawal
+ssiwel<vblex><impf><p1><sg>:ssawaleɣ
 ssiwel<vblex><impf><p2><sg>:tessawaleḍ
 ssiwel<vblex><impf><p2><pl><m>:tessawalem
 ssiwel<vblex><impf><p3><sg><f>:tessawal
@@ -82317,6 +82330,8 @@ azul<ij>:azul
 ### Lexical data<n><f><sg>:### Lexical data
 ### Lexical data<n><f><pl>:tiliwa
 cfu<vblex><impf><p1><sg>:ceffuɣ
+cfu<vblex><impf><p2><sg>:tceffuḍ
+cfu<vblex><impf><p3><sg><f>:tceffu
 cfu<vblex><impf><p3><sg><m>:iceffu
 cfu<vblex><impf><p1><pl>:nceffu
 cfu<vblex><impf><p3><pl><m>:ceffun
