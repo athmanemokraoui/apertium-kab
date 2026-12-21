@@ -68,6 +68,8 @@ idrimen<n><m><pl>:idrimen
 idrimen<n><m><pl><ann>:yedrimen
 taxxamt<n><f><sg>:taxxamt
 taxxamt<n><f><sg><ann>:texxamt
+taxxamt<n><f><pl>:tixxamin
+taxxamt<n><f><pl><ann>:texxamin
 tudert<n><f><sg>:tudert
 tudert<n><f><sg><ann>:tudert
 axeddim<n><m><sg>:axeddim
@@ -218,6 +220,7 @@ taɣawsa<n><f><pl>:tiɣawsiwin
 tafsut<n><f><sg>:tafsut
 itri<n><m><sg>:itri
 itri<n><m><pl>:itran
+itri<n><m><pl><ann>:yitran
 aberkan<n><m><pl>:iberkanen
 adlis<n><m><sg>:adlis
 adlis<n><m><pl>:idlisen
@@ -17408,6 +17411,10 @@ tawacult<n><f><sg><ann>:twacult
 tawacult<n><f><sg><px><p1><sg>:tawacult-iw
 tawacult<n><f><sg><px><p3><sg>:tawacult-is
 tawacult<n><f><sg><px><p1><pl>:tawacult-nneɣ
+tawacult<n><f><sg><px><p2><sg><m>:tawacult-ik
+tawacult<n><f><sg><px><p2><sg><f>:tawacult-im
+tawacult<n><f><sg><px><p2><pl><m>:tawacult-nwen
+tawacult<n><f><sg><px><p2><pl><f>:tawacult-nkent
 tawacult<n><f><sg><ann><px><p1><sg>:twacult-iw
 tawacult<n><f><sg><ann><px><p2><sg><m>:twacult-ik
 tawacult<n><f><sg><ann><px><p2><sg><f>:twacult-im
@@ -81827,6 +81834,8 @@ amiḍan<n><m><sg><px><p2><sg><m>:amiḍan-ik
 amiḍan<n><m><pl>:imiḍanen
 imayl<n><m><sg>:imayl
 asfaylu<n><m><sg>:asfaylu
+asfaylu<n><m><pl>:isfuyla
+asfaylu<n><m><pl><ann>:yisfuyla
 tunigin<n><f><sg>:tunigin
 tunigin<n><f><sg><ann>:tunigin
 uslig<adj><m><sg>:uslig
@@ -82338,3 +82347,21 @@ cfu<vblex><impf><p3><pl><m>:ceffun
 awessar<adj><f><sg>:tawessart
 tawacult<n><f><sg><ann><px><p3><sg>:twacult-is
 nniḍen<adv>:nniḍen # else
+wali<vblex><impf><p1><sg>:ttwaliɣ
+wali<vblex><impf><p2><sg>:ttwaliḍ
+wali<vblex><impf><p3><sg><m>:yettwali
+wali<vblex><impf><p3><sg><f>:tettwali
+wali<vblex><impf><p1><pl>:nettwali
+wali<vblex><impf><p2><pl><m>:tettwalim
+wali<vblex><impf><p2><pl><f>:tettwalimt
+wali<vblex><impf><p3><pl><m>:ttwalin
+wali<vblex><impf><p3><pl><f>:ttwalint
+amen<vblex><impf><p1><sg>:ttamneɣ
+amen<vblex><impf><p2><sg>:ttamneḍ
+amen<vblex><impf><p3><sg><m>:yettamen
+amen<vblex><impf><p3><sg><f>:tettamen
+amen<vblex><impf><p1><pl>:nettamen
+amen<vblex><impf><p2><pl><m>:tettamnem
+amen<vblex><impf><p2><pl><f>:tettamnemt
+amen<vblex><impf><p3><pl><m>:ttamnen
+amen<vblex><impf><p3><pl><f>:ttamnent
