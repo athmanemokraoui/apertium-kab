@@ -81913,6 +81913,12 @@ as<vblex><impf><p2><pl><f>:tettasemt
 as<vblex><impf><p3><pl><m>:ttasen
 as<vblex><impf><p3><pl><f>:ttasent
 amaynut<adj><m><sg>:amaynut
+amaynut<adj><m><pl>:imaynuten
+amaynut<adj><f><pl>:timaynutin
+amellal<adj><m><sg>:amellal
+amellal<adj><f><sg>:tamellalt
+amellal<adj><m><pl>:imellalen
+amellal<adj><f><pl>:timellalin
 aneggaru<adj><m><sg>:aneggaru
 aneggaru<adj><m><pl>:ineggura
 Tom<np><ant><m><sg>:Tom
