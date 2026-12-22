@@ -82369,3 +82369,41 @@ amen<vblex><impf><p2><pl><m>:tettamnem
 amen<vblex><impf><p2><pl><f>:tettamnemt
 amen<vblex><impf><p3><pl><m>:ttamnen
 amen<vblex><impf><p3><pl><f>:ttamnent
+kenwi<prn><pers><p2><m><pl>:kenwi # Dir/LR
+kennemti<prn><pers><p2><f><pl>:kennemti
+wa<prn><dem><m><sg>:wagi # Dir/LR
+ansi<adv>:ansi
+alamma<cnjsub>:alamma
+axir<adv>:axir
+argaz<n><m><sg><ann>:urgaz # Dir/LR
+tiṭ<n><f><pl><ann>:wallen
+weltma<n><f><sg>:weltma
+aceṭṭiḍ<n><m><pl>:iceṭṭiḍen
+nwi<vblex><past><p1><sg>:nwiɣ
+wet<vblex><impf><p1><sg>:kkateɣ
+wet<vblex><impf><p2><sg>:tkkateḍ
+wet<vblex><impf><p3><sg><m>:yekkat
+wet<vblex><impf><p3><sg><f>:tekkat
+wet<vblex><impf><p1><pl>:nekkat
+wet<vblex><impf><p2><pl><m>:tkkatem
+wet<vblex><impf><p2><pl><f>:tkkatemt
+wet<vblex><impf><p3><pl><m>:kkaten
+wet<vblex><impf><p3><pl><f>:kkatent
+ban<vblex><impf><p1><sg>:ttbaneɣ
+ban<vblex><impf><p2><sg>:tettbaneḍ
+ban<vblex><impf><p3><sg><m>:yettban
+ban<vblex><impf><p3><sg><f>:tettban
+ban<vblex><impf><p1><pl>:nettban
+ban<vblex><impf><p2><pl><m>:tettbanem
+ban<vblex><impf><p2><pl><f>:tettbanemt
+ban<vblex><impf><p3><pl><m>:ttbanen
+ban<vblex><impf><p3><pl><f>:ttbanent
+meslay<vblex><impf><p1><sg>:ttmeslayeɣ
+meslay<vblex><impf><p2><sg>:tettmeslayeḍ
+meslay<vblex><impf><p3><sg><m>:yettmeslay
+meslay<vblex><impf><p3><sg><f>:tettmeslay
+meslay<vblex><impf><p1><pl>:nettmeslay
+meslay<vblex><impf><p2><pl><m>:tettmeslayem
+meslay<vblex><impf><p2><pl><f>:tettmeslayemt
+meslay<vblex><impf><p3><pl><m>:ttmeslayen
+meslay<vblex><impf><p3><pl><f>:ttmeslayent
