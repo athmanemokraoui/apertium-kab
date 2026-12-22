@@ -98,6 +98,17 @@ tidet<n><f><sg>:tidet
 tidet<n><f><sg><ann>:tidet
 axxam<n><m><sg><ann>:uxxam
 argaz<n><m><sg><ann>:wergaz
+aggur<n><m><pl>:agguren
+aggur<n><m><pl><ann>:wagguren
+weltma<n><f><sg><px><p1><sg>:weltma
+weltma<n><f><sg><px><p2><sg><m>:weltma-k
+weltma<n><f><sg><px><p2><sg><f>:weltma-m
+weltma<n><f><sg><px><p3><sg>:weltma-s
+weltma<n><f><sg><px><p1><pl>:weltma-tneɣ
+weltma<n><f><sg><px><p2><pl><m>:weltma-twen
+weltma<n><f><sg><px><p2><pl><f>:weltma-tkent
+weltma<n><f><sg><px><p3><pl><m>:weltma-tsen
+weltma<n><f><sg><px><p3><pl><f>:weltma-tsent
 tameddit<n><f><sg><dem><prox>:tameddit-a
 tameddit<n><f><sg><dem><prox>:tameddit-agi
 tameddit<n><f><sg><dem><dist>:tameddit-nni
