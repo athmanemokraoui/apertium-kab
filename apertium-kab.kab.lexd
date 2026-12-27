@@ -80636,6 +80636,7 @@ taggara<n><f><sg>:taggara
 tazwara<n><m><sg>:tazwara
 izen<n><m><sg><ann>:izen
 izen<n><m><sg>:izen
+izen<n><m><pl>:iznan
 udem<n><m><sg>:udem
 leɛmeṛ<n><m><sg>:leɛmeṛ
 amaynut<n><m><sg>:amaynut
@@ -81161,7 +81162,8 @@ abuqal<n><m><sg>:abuqal
 cceḥna<n><m><sg>:cceḥna
 tadamsa<n><m><sg>:tadamsa
 dderz<n><m><sg>:dderz
-tiddi<n><m><sg>:tiddi
+tiddi<n><f><sg>:tiddi
+tiddi<n><f><pl>:tiddiwin
 ddiq<n><m><sg>:ddiq
 adif<n><m><sg>:adif
 udmawan<n><m><sg>:udmawan
@@ -81672,7 +81674,7 @@ abuqal<n><m><sg>:abuqal
 cceḥna<n><m><sg>:cceḥna
 tadamsa<n><m><sg>:tadamsa
 dderz<n><m><sg>:dderz
-tiddi<n><m><sg>:tiddi
+tiddi<n><f><sg>:tiddi
 ddiq<n><m><sg>:ddiq
 adif<n><m><sg>:adif
 udmawan<n><m><sg>:udmawan
