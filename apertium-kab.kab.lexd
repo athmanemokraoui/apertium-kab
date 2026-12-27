@@ -2417,6 +2417,35 @@ nneḍ<vblex><pprs><neg>:nenniḍ
 ɛiwen<vblex><pprs><past>:iɛawnen
 ɛiwen<vblex><pprs><neg>:nɛawen
 ezg<vblex><imp><p2><sg>:ezg
+ssuter<vblex><impf><p1><sg>:ssutureɣ
+ssuter<vblex><impf><p2><sg>:tessutureḍ
+ssuter<vblex><impf><p3><sg><m>:yessutur
+ssuter<vblex><impf><p3><sg><m>:issutur # Dir/LR
+ssuter<vblex><impf><p3><sg><f>:tessutur
+ssuter<vblex><impf><p1><pl>:nessutur
+ssuter<vblex><impf><p2><pl><m>:tessuturem
+ssuter<vblex><impf><p2><pl><f>:tessuturemt
+ssuter<vblex><impf><p3><pl><m>:ssuturen
+ssuter<vblex><impf><p3><pl><f>:ssuturent
+aɣ<vblex><impf><p1><sg>:ttaɣeɣ
+aɣ<vblex><impf><p2><sg>:tettaɣeḍ
+aɣ<vblex><impf><p3><sg><m>:yettaɣ
+aɣ<vblex><impf><p3><sg><m>:ittaɣ # Dir/LR
+aɣ<vblex><impf><p3><sg><f>:tettaɣ
+aɣ<vblex><impf><p1><pl>:nettaɣ
+aɣ<vblex><impf><p2><pl><m>:tettaɣem
+aɣ<vblex><impf><p2><pl><f>:tettaɣemt
+aɣ<vblex><impf><p3><pl><m>:ttaɣen
+aɣ<vblex><impf><p3><pl><f>:ttaɣent
+ezg<vblex><impf><p1><sg>:zeggeɣ
+ezg<vblex><impf><p2><sg>:tzeggeḍ
+ezg<vblex><impf><p3><sg><m>:izegg
+ezg<vblex><impf><p3><sg><f>:tzegg
+ezg<vblex><impf><p1><pl>:nzegg
+ezg<vblex><impf><p2><pl><m>:tzeggem
+ezg<vblex><impf><p2><pl><f>:tzeggemt
+ezg<vblex><impf><p3><pl><m>:zeggen
+ezg<vblex><impf><p3><pl><f>:zeggent
 ezg<vblex><imp><p2><sg>:zeg
 ezg<vblex><imp><p2><pl><m>:zget
 ezg<vblex><imp><p2><pl><f>:zgemt
