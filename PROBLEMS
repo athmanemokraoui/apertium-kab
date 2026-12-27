@@ -1,0 +1,12 @@
+# Known Problems (`apertium-kab`)
+
+Last updated: 2026-12-27 (`master` `c4b4d97`).
+
+- **Stative verbs emitted as `<adj>`**: Entries such as `mecṭuḥ` and `ḥmu` are modeled as `<vblex>` in `apertium-kab.kab.lexd`; pairs emitting `<adj>` produce generation errors (`#`).
+- **Missing `<prn><obj>` clitics on `Verbs_HF`**: Verbs imported from `taqbaylit/kabyle-verbs` into `LEXICON Verbs_HF` (e.g. `nder`) do not yet attach object/indirect-object clitic paradigms.
+- **Incomplete `<impf>` coverage**: Only attested imperfective paradigms are added as verified against `taqbaylit/kabyle-verbs` (recent additions: `ssuter`, `aɣ`, `ezg`, `nwu`, `sɛu`, `agi`, `ldi`, `kcem`, `bdu`, `swu`, `nneḍ`). Other verbs remain `<impf>`-less until verified.
+- **Uncountable nouns**: `tudert` and `tayri` intentionally have no plural forms.
+- **Fixed POS / gender issues (keep in regression scope)**: `ɣas` (`<cnjsub>`), `nezzeh` (`<adv>`), `tuccḍa` (`<f>`), `tansa` (`<f>`), `tiddi` (`<f>`).
+- **Pluralia tantum**: `tira` is currently entered as `tira<n><m><pl>` only.
+- **Tagset roadmap**: Planned alignment with `amazigh-tagset` v0.6 (`<prn><iobj>` -> `<prn><io>`, etc.) is documented separately and does not block v0.5.x usage.
+- **`testvoc` and `apertium-regtest`**: Not yet clean/configured (planned for Staging readiness).

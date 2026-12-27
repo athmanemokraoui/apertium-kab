@@ -103,9 +103,9 @@ The current development branch has passed the following tests:
 
 | Test | Result |
 |---|---:|
-| Main regression pairs | 13,566 passed |
+| Main regression pairs | 10,703 passed |
 | Gold examples | 27 passed |
-| Analysis-only forms | 9,748 passed |
+| Analysis-only forms | 33 passed |
 | Forbidden forms | 11 passed |
 
 These figures describe the current test fixtures and may change as the lexicon and test coverage evolve.
